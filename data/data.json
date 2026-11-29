@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-11-28T12:32:21.616Z",
+  "lastFetch": "2026-11-29T00:53:20.447Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3389,
-        "combatPower": 247088,
+        "itemLevel": 3394,
+        "combatPower": 248178,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -266,7 +266,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "41.1",
+              "soulBind": "35.1",
               "main": [
                 {
                   "name": "Defense",
@@ -293,8 +293,8 @@
                   "added": false
                 },
                 {
-                  "name": "Block",
-                  "value": "26",
+                  "name": "Accuracy",
+                  "value": "39",
                   "added": false
                 }
               ],
@@ -533,7 +533,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "35.4",
+              "soulBind": "55.4",
               "main": [
                 {
                   "name": "Defense",
@@ -550,11 +550,6 @@
               ],
               "sub": [
                 {
-                  "name": "Constitution",
-                  "value": "15",
-                  "added": false
-                },
-                {
                   "name": "Status Effect Resist",
                   "value": "6.3%",
                   "added": false
@@ -570,7 +565,14 @@
                   "added": false
                 }
               ],
-              "subSkills": [],
+              "subSkills": [
+                {
+                  "name": "Fire Mark",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_002.png",
+                  "added": false
+                }
+              ],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
@@ -1156,7 +1158,7 @@
             "name": "Enraged Kromede Ring",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 3,
+            "exceed": 4,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
             "detail": {
@@ -1486,7 +1488,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "23.5",
+              "soulBind": "21",
               "main": [
                 {
                   "name": "Defense",
@@ -1518,8 +1520,8 @@
                   "added": false
                 },
                 {
-                  "name": "Constitution",
-                  "value": "11",
+                  "name": "Dexterity",
+                  "value": "16",
                   "added": false
                 }
               ],
@@ -2338,7 +2340,7 @@
             "id": 15710000,
             "name": "Fire Mark",
             "category": "Passive",
-            "level": 8,
+            "level": 9,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_002.png",
             "equip": false,
             "acquired": true
@@ -2543,9 +2545,9 @@
           }
         ],
         "pet": {
-          "name": "Basilisk",
+          "name": "Varg Berserker",
           "level": 3,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Basilisk_01.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Varg_03.png"
         },
         "wing": {
           "name": "Abyssal Waves Wings",
@@ -2559,7 +2561,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-11-28T12:31:22.934Z"
+        "updatedAt": "2026-11-29T00:52:20.671Z"
       },
       "energy": {
         "value": 290,
@@ -2890,8 +2892,8 @@
       "game": {
         "class": "Gladiator",
         "level": 45,
-        "itemLevel": 2184,
-        "combatPower": 106382,
+        "itemLevel": 2205,
+        "combatPower": 106376,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -3771,7 +3773,32 @@
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [],
+              "magicStones": [
+                {
+                  "name": "Accuracy Bonus",
+                  "value": "+9",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                },
+                {
+                  "name": "HP",
+                  "value": "+45",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                },
+                {
+                  "name": "MP",
+                  "value": "+65",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                },
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "+13",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                }
+              ],
               "godSlots": 0,
               "godStones": []
             }
@@ -3869,46 +3896,47 @@
           {
             "slot": "Ring 1",
             "slotPos": 13,
-            "id": 310330052,
-            "name": "Aulamus Ring",
+            "id": 310330053,
+            "name": "Enraged Kromede Ring",
             "grade": "Unique",
-            "enchant": 5,
+            "enchant": 0,
             "exceed": 0,
-            "itemLevel": 70,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+            "itemLevel": 86,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
             "detail": {
               "category": "Ring",
               "equipLevel": 45,
               "maxEnchant": 15,
-              "maxExceed": 3,
-              "soulBind": "77.3",
+              "maxExceed": 5,
+              "soulBind": "78.5",
               "main": [
                 {
                   "name": "Attack",
-                  "value": "72",
-                  "extra": "19",
+                  "value": "88",
+                  "extra": null,
                   "min": null
                 },
                 {
                   "name": "Defense",
-                  "value": "172",
-                  "extra": "49",
+                  "value": "212",
+                  "extra": null,
                   "min": null
                 }
               ],
               "sub": [
                 {
-                  "name": "Attack",
-                  "value": "19",
-                  "added": false
-                },
-                {
-                  "name": "Critical Hit Resist",
-                  "value": "44",
+                  "name": "Accuracy",
+                  "value": "38",
                   "added": false
                 }
               ],
               "subSkills": [
+                {
+                  "name": "Sword Aura Rampage",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
+                  "added": false
+                },
                 {
                   "name": "Rush Strike",
                   "level": 1,
@@ -3928,15 +3956,15 @@
               "magicSlots": 4,
               "magicStones": [
                 {
-                  "name": "MP",
-                  "value": "+40",
+                  "name": "Critical Hit",
+                  "value": "+9",
                   "grade": "Rare",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
                 },
                 {
-                  "name": "Evasion Bonus",
-                  "value": "+9",
-                  "grade": "Rare",
+                  "name": "HP",
+                  "value": "+45",
+                  "grade": "Common",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
                 },
                 {
@@ -3946,9 +3974,9 @@
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
                 },
                 {
-                  "name": "Critical Hit Resist",
-                  "value": "+6",
-                  "grade": "Common",
+                  "name": "MP",
+                  "value": "+65",
+                  "grade": "Legend",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
                 }
               ],
@@ -5024,7 +5052,7 @@
             "id": 11280000,
             "name": "Sword Aura Rampage",
             "category": "Active",
-            "level": 2,
+            "level": 3,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
             "equip": true,
             "acquired": true
@@ -5292,9 +5320,9 @@
           }
         ],
         "pet": {
-          "name": "Krall Laborer",
+          "name": "Varg Berserker",
           "level": 3,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_KrallReg_01.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Varg_03.png"
         },
         "wing": {
           "name": "Ultimate Daeva Wings",
@@ -5308,7 +5336,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-11-28T02:19:06.572Z"
+        "updatedAt": "2026-11-29T00:52:35.642Z"
       },
       "energy": null,
       "ref": {
@@ -5324,8 +5352,8 @@
       "game": {
         "class": "Chanter",
         "level": 45,
-        "itemLevel": 2116,
-        "combatPower": 117170,
+        "itemLevel": 2125,
+        "combatPower": 117098,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -6054,86 +6082,63 @@
           {
             "slot": "Necklace",
             "slotPos": 10,
-            "id": 310130050,
-            "name": "Aulamus Necklace",
+            "id": 310130051,
+            "name": "Enraged Kromede Necklace",
             "grade": "Unique",
-            "enchant": 5,
+            "enchant": 0,
             "exceed": 0,
-            "itemLevel": 70,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0072.png",
+            "itemLevel": 86,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
             "detail": {
               "category": "Necklace",
               "equipLevel": 45,
               "maxEnchant": 15,
-              "maxExceed": 3,
-              "soulBind": "16.4",
+              "maxExceed": 5,
+              "soulBind": "47.7",
               "main": [
                 {
                   "name": "Attack",
-                  "value": "108",
-                  "extra": "19",
+                  "value": "133",
+                  "extra": null,
                   "min": null
                 },
                 {
                   "name": "Defense",
-                  "value": "259",
-                  "extra": "49",
+                  "value": "318",
+                  "extra": null,
                   "min": null
                 }
               ],
               "sub": [
                 {
+                  "name": "Natural HP Regen",
+                  "value": "59",
+                  "added": false
+                },
+                {
+                  "name": "Defense",
+                  "value": "317",
+                  "added": false
+                },
+                {
                   "name": "Critical Hit Resist",
-                  "value": "50",
-                  "added": false
-                },
-                {
-                  "name": "Attack",
-                  "value": "24",
-                  "added": false
-                },
-                {
-                  "name": "Flight Power",
-                  "value": "273",
-                  "added": false
-                },
-                {
-                  "name": "Critical Hit",
-                  "value": "38",
+                  "value": "60",
                   "added": false
                 }
               ],
-              "subSkills": [],
+              "subSkills": [
+                {
+                  "name": "Protection Circle",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_003.png",
+                  "added": false
+                }
+              ],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [
-                {
-                  "name": "Critical Hit",
-                  "value": "+9",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
-                },
-                {
-                  "name": "Block",
-                  "value": "+18",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
-                },
-                {
-                  "name": "Accuracy Bonus",
-                  "value": "+9",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
-                },
-                {
-                  "name": "Block",
-                  "value": "+9",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
-                }
-              ],
+              "magicStones": [],
               "godSlots": 0,
               "godStones": []
             }
@@ -7512,7 +7517,7 @@
             "id": 18730000,
             "name": "Protection Circle",
             "category": "Passive",
-            "level": 7,
+            "level": 8,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_001.png",
             "equip": false,
             "acquired": true
@@ -7715,7 +7720,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-11-28T12:31:52.430Z"
+        "updatedAt": "2026-11-29T00:52:50.527Z"
       },
       "energy": {
         "value": 425,
