@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-11-29T12:45:59.637Z",
+  "lastFetch": "2026-11-30T01:41:52.019Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3404,
-        "combatPower": 240150,
+        "itemLevel": 3415,
+        "combatPower": 249024,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -703,7 +703,7 @@
             "name": "Nuakum Boots",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 3,
+            "exceed": 4,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
             "detail": {
@@ -1154,19 +1154,19 @@
           {
             "slot": "Ring 2",
             "slotPos": 14,
-            "id": 310330053,
-            "name": "Enraged Kromede Ring",
+            "id": 310330114,
+            "name": "Splendent White Dragon Lord Ring",
             "grade": "Unique",
             "enchant": 15,
             "exceed": 4,
             "itemLevel": 86,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0035.png",
             "detail": {
               "category": "Ring",
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "62.8",
+              "soulBind": "57.8",
               "main": [
                 {
                   "name": "Attack",
@@ -1191,6 +1191,11 @@
                   "name": "Attack",
                   "value": "19",
                   "added": false
+                },
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "41",
+                  "added": false
                 }
               ],
               "subSkills": [
@@ -1207,34 +1212,34 @@
                   "added": false
                 }
               ],
-              "subSkillMax": 4,
+              "subSkillMax": 5,
               "desc": null,
               "set": null,
               "magicSlots": 4,
               "magicStones": [
                 {
+                  "name": "Accuracy Bonus",
+                  "value": "+6",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                },
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "+6",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                },
+                {
+                  "name": "Critical Hit",
+                  "value": "+9",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                },
+                {
                   "name": "Attack",
-                  "value": "+10",
-                  "grade": "Unique",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
-                },
-                {
-                  "name": "HP",
-                  "value": "+50",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
-                },
-                {
-                  "name": "Critical Hit Resist",
-                  "value": "+10",
+                  "value": "+8",
                   "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
-                },
-                {
-                  "name": "Critical Hit Resist",
-                  "value": "+7",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
                 }
               ],
               "godSlots": 0,
@@ -1563,13 +1568,13 @@
           {
             "slot": "Amulet",
             "slotPos": 22,
-            "id": 311030002,
-            "name": "Fierce Battle Amulet",
+            "id": 311030001,
+            "name": "Revelation Amulet",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 10,
             "exceed": 0,
             "itemLevel": 65,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_EB_EmblemD_MI_abyssshop_L_u_003.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
             "detail": {
               "category": "Amulet",
               "equipLevel": 1,
@@ -1580,18 +1585,18 @@
                 {
                   "name": "Penetration",
                   "value": "700",
-                  "extra": null,
+                  "extra": "300",
                   "min": null
                 },
                 {
                   "name": "Power Shard Damage Bonus",
                   "value": "40",
-                  "extra": null,
+                  "extra": "30",
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Boost",
-                  "value": "20%",
+                  "name": "Weapon Damage Boost",
+                  "value": "10%",
                   "extra": "0%",
                   "min": null
                 },
@@ -1605,7 +1610,7 @@
               "sub": [],
               "subSkills": [],
               "subSkillMax": 0,
-              "desc": "An amulet bestowed only upon conquerors forged in the heart of fierce battle.\nCan be enhanced with Amulet Enhance Scrolls acquired through Abyss Shop.",
+              "desc": "An amulet attainable only by those who have truly understood the revelation.\nCan be enhanced with Amulet Enhance Scrolls acquired through Monolith Resonance.",
               "set": null,
               "magicSlots": 0,
               "magicStones": [],
@@ -2550,10 +2555,10 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Varg_03.png"
         },
         "wing": {
-          "name": "Talisra Wings",
+          "name": "Abyssal Waves Wings",
           "grade": "Unique",
           "enchant": 0,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_011.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
         "wingSkin": {
           "name": "Abyssal Waves Wings",
@@ -2561,7 +2566,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-11-29T12:44:59.556Z"
+        "updatedAt": "2026-11-30T01:40:52.032Z"
       },
       "energy": {
         "value": 290,
@@ -2893,7 +2898,7 @@
         "class": "Gladiator",
         "level": 45,
         "itemLevel": 2205,
-        "combatPower": 106378,
+        "combatPower": 109110,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -5214,7 +5219,7 @@
             "id": 11400000,
             "name": "Lunge Stance",
             "category": "Dp",
-            "level": 12,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_024.png",
             "equip": true,
             "acquired": true
@@ -5336,7 +5341,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-11-29T12:45:14.826Z"
+        "updatedAt": "2026-11-30T01:41:07.079Z"
       },
       "energy": null,
       "ref": {
@@ -5352,8 +5357,8 @@
       "game": {
         "class": "Chanter",
         "level": 45,
-        "itemLevel": 2129,
-        "combatPower": 117242,
+        "itemLevel": 2131,
+        "combatPower": 117387,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7499,7 +7504,7 @@
             "id": 18710000,
             "name": "Blessing of Life",
             "category": "Passive",
-            "level": 12,
+            "level": 13,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_012.png",
             "equip": false,
             "acquired": true
@@ -7720,7 +7725,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-11-29T12:45:29.726Z"
+        "updatedAt": "2026-11-30T01:41:22.001Z"
       },
       "energy": {
         "value": 425,
