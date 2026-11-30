@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-11-30T01:41:52.019Z",
+  "lastFetch": "2026-11-30T14:41:19.402Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3415,
-        "combatPower": 249024,
+        "combatPower": 250067,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -711,7 +711,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "45.6",
+              "soulBind": "70.6",
               "main": [
                 {
                   "name": "Defense",
@@ -728,18 +728,13 @@
               ],
               "sub": [
                 {
-                  "name": "MP",
-                  "value": "79",
+                  "name": "Critical Hit Resist",
+                  "value": "40",
                   "added": false
                 },
                 {
                   "name": "Block",
                   "value": "23",
-                  "added": false
-                },
-                {
-                  "name": "Constitution",
-                  "value": "12",
                   "added": false
                 }
               ],
@@ -748,6 +743,12 @@
                   "name": "Grace of Enhancement",
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
+                  "added": false
+                },
+                {
+                  "name": "Vitality Evaporation",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_008.png",
                   "added": false
                 }
               ],
@@ -1166,7 +1167,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "57.8",
+              "soulBind": "72.1",
               "main": [
                 {
                   "name": "Attack",
@@ -1191,11 +1192,6 @@
                   "name": "Attack",
                   "value": "19",
                   "added": false
-                },
-                {
-                  "name": "Critical Hit Resist",
-                  "value": "41",
-                  "added": false
                 }
               ],
               "subSkills": [
@@ -1209,6 +1205,12 @@
                   "name": "Wish of Concentration",
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_028.png",
+                  "added": false
+                },
+                {
+                  "name": "Firestorm",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_004.png",
                   "added": false
                 }
               ],
@@ -2255,7 +2257,7 @@
             "id": 15040000,
             "name": "Firestorm",
             "category": "Active",
-            "level": 15,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_004.png",
             "equip": true,
             "acquired": true
@@ -2426,7 +2428,7 @@
             "id": 15800000,
             "name": "Vitality Evaporation",
             "category": "Passive",
-            "level": 16,
+            "level": 17,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_008.png",
             "equip": false,
             "acquired": true
@@ -2566,7 +2568,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-11-30T01:40:52.032Z"
+        "updatedAt": "2026-11-30T14:40:23.557Z"
       },
       "energy": {
         "value": 290,
@@ -5357,8 +5359,8 @@
       "game": {
         "class": "Chanter",
         "level": 45,
-        "itemLevel": 2131,
-        "combatPower": 117387,
+        "itemLevel": 2139,
+        "combatPower": 119554,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7450,7 +7452,7 @@
             "id": 18150000,
             "name": "Heat Wave Blow",
             "category": "Active",
-            "level": 12,
+            "level": 14,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_015.png",
             "equip": false,
             "acquired": true
@@ -7621,7 +7623,7 @@
             "id": 18160000,
             "name": "Sprint Mantra",
             "category": "Dp",
-            "level": 14,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_016.png",
             "equip": true,
             "acquired": true
@@ -7725,7 +7727,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-11-30T01:41:22.001Z"
+        "updatedAt": "2026-11-30T14:40:50.569Z"
       },
       "energy": {
         "value": 425,
