@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-11-30T14:41:19.402Z",
+  "lastFetch": "2026-12-01T09:09:13.897Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3415,
-        "combatPower": 250067,
+        "combatPower": 249935,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -266,7 +266,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "35.1",
+              "soulBind": "30.3",
               "main": [
                 {
                   "name": "Defense",
@@ -293,8 +293,8 @@
                   "added": false
                 },
                 {
-                  "name": "Accuracy",
-                  "value": "39",
+                  "name": "Back Defense",
+                  "value": "224",
                   "added": false
                 }
               ],
@@ -2568,7 +2568,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-11-30T14:40:23.557Z"
+        "updatedAt": "2026-12-01T09:08:19.052Z"
       },
       "energy": {
         "value": 290,
@@ -2899,8 +2899,8 @@
       "game": {
         "class": "Gladiator",
         "level": 45,
-        "itemLevel": 2205,
-        "combatPower": 109110,
+        "itemLevel": 2206,
+        "combatPower": 108369,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -3736,6 +3736,68 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
+              "soulBind": "32.7",
+              "main": [
+                {
+                  "name": "Attack",
+                  "value": "111",
+                  "extra": null,
+                  "min": null
+                },
+                {
+                  "name": "Defense",
+                  "value": "265",
+                  "extra": null,
+                  "min": null
+                }
+              ],
+              "sub": [
+                {
+                  "name": "Defense",
+                  "value": "274",
+                  "added": false
+                },
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "47",
+                  "added": false
+                },
+                {
+                  "name": "Natural HP Regen",
+                  "value": "58",
+                  "added": false
+                },
+                {
+                  "name": "Block",
+                  "value": "28",
+                  "added": false
+                }
+              ],
+              "subSkills": [],
+              "subSkillMax": 4,
+              "desc": null,
+              "set": null,
+              "magicSlots": 4,
+              "magicStones": [],
+              "godSlots": 0,
+              "godStones": []
+            }
+          },
+          {
+            "slot": "Earring 2",
+            "slotPos": 12,
+            "id": 310230053,
+            "name": "Enraged Kromede Earrings",
+            "grade": "Unique",
+            "enchant": 0,
+            "exceed": 0,
+            "itemLevel": 86,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
+            "detail": {
+              "category": "Earrings",
+              "equipLevel": 45,
+              "maxEnchant": 15,
+              "maxExceed": 5,
               "soulBind": "42.5",
               "main": [
                 {
@@ -3804,96 +3866,6 @@
                   "value": "+13",
                   "grade": "Legend",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
-                }
-              ],
-              "godSlots": 0,
-              "godStones": []
-            }
-          },
-          {
-            "slot": "Earring 2",
-            "slotPos": 12,
-            "id": 310230052,
-            "name": "Aulamus Earrings",
-            "grade": "Unique",
-            "enchant": 10,
-            "exceed": 0,
-            "itemLevel": 70,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0072.png",
-            "detail": {
-              "category": "Earrings",
-              "equipLevel": 45,
-              "maxEnchant": 15,
-              "maxExceed": 3,
-              "soulBind": "67.8",
-              "main": [
-                {
-                  "name": "Attack",
-                  "value": "90",
-                  "extra": "39",
-                  "min": null
-                },
-                {
-                  "name": "Defense",
-                  "value": "216",
-                  "extra": "99",
-                  "min": null
-                }
-              ],
-              "sub": [
-                {
-                  "name": "Accuracy",
-                  "value": "48",
-                  "added": false
-                },
-                {
-                  "name": "Natural HP Regen",
-                  "value": "44",
-                  "added": false
-                }
-              ],
-              "subSkills": [
-                {
-                  "name": "Experienced Counterstrike",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
-                  "added": false
-                },
-                {
-                  "name": "Destructive Impulse",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
-                  "added": false
-                }
-              ],
-              "subSkillMax": 4,
-              "desc": null,
-              "set": null,
-              "magicSlots": 4,
-              "magicStones": [
-                {
-                  "name": "HP",
-                  "value": "+30",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png"
-                },
-                {
-                  "name": "Evasion Bonus",
-                  "value": "+7",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png"
-                },
-                {
-                  "name": "Block",
-                  "value": "+7",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png"
-                },
-                {
-                  "name": "Evasion Bonus",
-                  "value": "+5",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png"
                 }
               ],
               "godSlots": 0,
@@ -5176,7 +5148,7 @@
             "id": 11770000,
             "name": "Destructive Impulse",
             "category": "Passive",
-            "level": 16,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
             "equip": false,
             "acquired": true
@@ -5185,7 +5157,7 @@
             "id": 11780000,
             "name": "Experienced Counterstrike",
             "category": "Passive",
-            "level": 16,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
             "equip": false,
             "acquired": true
@@ -5343,7 +5315,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-11-30T01:41:07.079Z"
+        "updatedAt": "2026-12-01T09:08:33.637Z"
       },
       "energy": null,
       "ref": {
@@ -5360,7 +5332,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2139,
-        "combatPower": 119554,
+        "combatPower": 121614,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7443,7 +7415,7 @@
             "id": 18300000,
             "name": "Gust Rampage",
             "category": "Active",
-            "level": 6,
+            "level": 14,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_030.png",
             "equip": true,
             "acquired": true
@@ -7452,7 +7424,7 @@
             "id": 18150000,
             "name": "Heat Wave Blow",
             "category": "Active",
-            "level": 14,
+            "level": 6,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_015.png",
             "equip": false,
             "acquired": true
@@ -7614,7 +7586,7 @@
             "id": 18140000,
             "name": "Focused Defense",
             "category": "Dp",
-            "level": 5,
+            "level": 10,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_014.png",
             "equip": true,
             "acquired": true
@@ -7641,9 +7613,9 @@
             "id": 18330000,
             "name": "Marchutan's Wrath",
             "category": "Dp",
-            "level": 10,
+            "level": 0,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_033.png",
-            "equip": true,
+            "equip": false,
             "acquired": true
           },
           {
@@ -7686,9 +7658,9 @@
             "id": 18420000,
             "name": "Guardian Blessing",
             "category": "Dp",
-            "level": 0,
+            "level": 10,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_042.png",
-            "equip": false,
+            "equip": true,
             "acquired": true
           },
           {
@@ -7727,7 +7699,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-11-30T14:40:50.569Z"
+        "updatedAt": "2026-12-01T09:08:48.168Z"
       },
       "energy": {
         "value": 425,
