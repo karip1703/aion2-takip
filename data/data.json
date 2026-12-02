@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-01T09:09:13.897Z",
+  "lastFetch": "2026-12-02T09:38:21.844Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3415,
-        "combatPower": 249935,
+        "combatPower": 250157,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -266,7 +266,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "30.3",
+              "soulBind": "31.5",
               "main": [
                 {
                   "name": "Defense",
@@ -293,8 +293,8 @@
                   "added": false
                 },
                 {
-                  "name": "Back Defense",
-                  "value": "224",
+                  "name": "Accuracy",
+                  "value": "37",
                   "added": false
                 }
               ],
@@ -2568,7 +2568,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-01T09:08:19.052Z"
+        "updatedAt": "2026-12-02T09:37:23.009Z"
       },
       "energy": {
         "value": 290,
@@ -3001,7 +3001,7 @@
               "godStones": [
                 {
                   "name": "Theostone: Feruk's Instinct",
-                  "desc": "Has a 3% chance to deal 0 Bleed damage every 2s for 10s on attack\nEffect Activation Cooldown: 1s\nOnly one Theostone's effect applies when identical Theostones are engraved.",
+                  "desc": "Has a 3% chance to deal 400 Bleed damage every 2s for 10s on attack\nEffect Activation Cooldown: 1s\nOnly one Theostone's effect applies when identical Theostones are engraved.",
                   "grade": "Rare",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Godstone_WP_r_010.png"
                 }
@@ -5315,7 +5315,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-01T09:08:33.637Z"
+        "updatedAt": "2026-12-02T09:37:37.718Z"
       },
       "energy": null,
       "ref": {
