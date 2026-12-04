@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-03T14:00:20.006Z",
+  "lastFetch": "2026-12-04T10:03:16.399Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3449,
-        "combatPower": 256856,
+        "itemLevel": 3455,
+        "combatPower": 255934,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -222,27 +222,27 @@
               "magicStones": [
                 {
                   "name": "Critical Hit",
-                  "value": "+13",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                  "value": "+7",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
                 },
                 {
                   "name": "Evasion Bonus",
-                  "value": "+6",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                },
-                {
-                  "name": "Block",
-                  "value": "+18",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                },
-                {
-                  "name": "Defense",
-                  "value": "+40",
+                  "value": "+7",
                   "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
+                },
+                {
+                  "name": "PvP Evasion",
+                  "value": "+30",
+                  "grade": "Unique",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
+                },
+                {
+                  "name": "PvP Attack",
+                  "value": "+6",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
                 }
               ],
               "godSlots": 1,
@@ -264,7 +264,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "31.5",
+              "soulBind": "74.1",
               "main": [
                 {
                   "name": "Defense",
@@ -286,13 +286,13 @@
                   "added": false
                 },
                 {
-                  "name": "Weapon Damage Tolerance",
-                  "value": "6.3%",
+                  "name": "Critical Hit Resist",
+                  "value": "49",
                   "added": false
                 },
                 {
                   "name": "Accuracy",
-                  "value": "37",
+                  "value": "50",
                   "added": false
                 }
               ],
@@ -345,7 +345,7 @@
             "name": "Nuakum Pauldrons",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 3,
+            "exceed": 4,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
             "detail": {
@@ -2571,7 +2571,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-03T13:59:23.629Z"
+        "updatedAt": "2026-12-04T10:02:18.342Z"
       },
       "energy": {
         "value": 290,
@@ -5308,7 +5308,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 120750,
+        "combatPower": 121058,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7675,7 +7675,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-03T13:59:51.093Z"
+        "updatedAt": "2026-12-04T10:02:47.405Z"
       },
       "energy": {
         "value": 425,
