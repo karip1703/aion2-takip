@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-04T19:59:42.054Z",
+  "lastFetch": "2026-12-05T12:45:32.343Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3445,
-        "combatPower": 247796,
+        "itemLevel": 3455,
+        "combatPower": 257052,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -709,7 +709,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "50.9",
+              "soulBind": "72",
               "main": [
                 {
                   "name": "Defense",
@@ -736,17 +736,19 @@
                   "added": false
                 },
                 {
-                  "name": "Critical Hit Resist",
-                  "value": "36",
-                  "added": false
-                },
-                {
                   "name": "Status Effect Resist",
                   "value": "5.5%",
                   "added": false
                 }
               ],
-              "subSkills": [],
+              "subSkills": [
+                {
+                  "name": "Robe of Cold",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
+                  "added": false
+                }
+              ],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
@@ -885,7 +887,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "71.7",
+              "soulBind": "100",
               "main": [
                 {
                   "name": "Attack",
@@ -903,12 +905,12 @@
               "sub": [
                 {
                   "name": "Attack",
-                  "value": "22",
+                  "value": "32",
                   "added": false
                 },
                 {
                   "name": "Might",
-                  "value": "14",
+                  "value": "16",
                   "added": false
                 }
               ],
@@ -1570,13 +1572,13 @@
           {
             "slot": "Amulet",
             "slotPos": 22,
-            "id": 311030002,
-            "name": "Fierce Battle Amulet",
+            "id": 311030001,
+            "name": "Revelation Amulet",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 10,
             "exceed": 0,
             "itemLevel": 65,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_EB_EmblemD_MI_abyssshop_L_u_003.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
             "detail": {
               "category": "Amulet",
               "equipLevel": 1,
@@ -1587,18 +1589,18 @@
                 {
                   "name": "Penetration",
                   "value": "700",
-                  "extra": null,
+                  "extra": "300",
                   "min": null
                 },
                 {
                   "name": "Power Shard Damage Bonus",
                   "value": "40",
-                  "extra": null,
+                  "extra": "30",
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Boost",
-                  "value": "20%",
+                  "name": "Weapon Damage Boost",
+                  "value": "10%",
                   "extra": "0%",
                   "min": null
                 },
@@ -1612,7 +1614,7 @@
               "sub": [],
               "subSkills": [],
               "subSkillMax": 0,
-              "desc": "An amulet bestowed only upon conquerors forged in the heart of fierce battle.\nCan be enhanced with Amulet Enhance Scrolls acquired through Abyss Shop.",
+              "desc": "An amulet attainable only by those who have truly understood the revelation.\nCan be enhanced with Amulet Enhance Scrolls acquired through Monolith Resonance.",
               "set": null,
               "magicSlots": 0,
               "magicStones": [],
@@ -2401,7 +2403,7 @@
             "id": 15750000,
             "name": "Robe of Cold",
             "category": "Passive",
-            "level": 17,
+            "level": 18,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
             "equip": false,
             "acquired": true
@@ -2552,15 +2554,15 @@
           }
         ],
         "pet": {
-          "name": "Harcon",
+          "name": "Duduka Worker",
           "level": 3,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_KraoElite_03.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Duduka_01.png"
         },
         "wing": {
-          "name": "Talisra Wings",
+          "name": "Abyssal Waves Wings",
           "grade": "Unique",
           "enchant": 0,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_011.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
         "wingSkin": {
           "name": "Abyssal Waves Wings",
@@ -2568,7 +2570,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-04T19:58:45.600Z"
+        "updatedAt": "2026-12-05T12:44:34.716Z"
       },
       "energy": {
         "value": 290,
@@ -2900,7 +2902,7 @@
         "class": "Gladiator",
         "level": 45,
         "itemLevel": 2210,
-        "combatPower": 111989,
+        "combatPower": 114637,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -5175,7 +5177,7 @@
             "id": 11250000,
             "name": "Zikel's Blessing",
             "category": "Dp",
-            "level": 13,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_040.png",
             "equip": true,
             "acquired": true
@@ -5184,7 +5186,7 @@
             "id": 11110000,
             "name": "Focused Block",
             "category": "Dp",
-            "level": 6,
+            "level": 5,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_011.png",
             "equip": true,
             "acquired": true
@@ -5288,7 +5290,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-04T19:58:59.830Z"
+        "updatedAt": "2026-12-05T12:44:48.220Z"
       },
       "energy": null,
       "ref": {
@@ -5305,7 +5307,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 121350,
+        "combatPower": 122318,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7559,7 +7561,7 @@
             "id": 18140000,
             "name": "Focused Defense",
             "category": "Dp",
-            "level": 6,
+            "level": 9,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_014.png",
             "equip": true,
             "acquired": true
@@ -7672,7 +7674,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-04T19:59:14.029Z"
+        "updatedAt": "2026-12-05T12:45:02.961Z"
       },
       "energy": {
         "value": 425,
