@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-05T12:45:32.343Z",
+  "lastFetch": "2026-12-06T01:19:49.043Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3455,
-        "combatPower": 257052,
+        "itemLevel": 3460,
+        "combatPower": 257778,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -620,7 +620,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "82",
+              "soulBind": "69.5",
               "main": [
                 {
                   "name": "Defense",
@@ -637,18 +637,13 @@
               ],
               "sub": [
                 {
-                  "name": "Willpower",
-                  "value": "21",
-                  "added": false
-                },
-                {
                   "name": "Combat Speed",
                   "value": "6.6%",
                   "added": false
                 },
                 {
-                  "name": "Natural MP Regen",
-                  "value": "19",
+                  "name": "Attack",
+                  "value": "12",
                   "added": false
                 }
               ],
@@ -657,6 +652,12 @@
                   "name": "Revitalization Contract",
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
+                  "added": false
+                },
+                {
+                  "name": "Robe of Earth",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_006.png",
                   "added": false
                 }
               ],
@@ -1489,7 +1490,7 @@
             "name": "Nuakum Cloak",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 3,
+            "exceed": 4,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
             "detail": {
@@ -2358,7 +2359,7 @@
             "id": 15720000,
             "name": "Robe of Earth",
             "category": "Passive",
-            "level": 17,
+            "level": 18,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_006.png",
             "equip": false,
             "acquired": true
@@ -2570,7 +2571,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-05T12:44:34.716Z"
+        "updatedAt": "2026-12-06T01:18:53.677Z"
       },
       "energy": {
         "value": 290,
@@ -2901,8 +2902,8 @@
       "game": {
         "class": "Gladiator",
         "level": 45,
-        "itemLevel": 2210,
-        "combatPower": 114637,
+        "itemLevel": 2266,
+        "combatPower": 115500,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -3372,55 +3373,55 @@
           {
             "slot": "Pants",
             "slotPos": 6,
-            "id": 210230052,
-            "name": "Vakron Greaves",
+            "id": 210230053,
+            "name": "Nuakum Greaves",
             "grade": "Unique",
-            "enchant": 5,
+            "enchant": 0,
             "exceed": 0,
-            "itemLevel": 70,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png",
+            "itemLevel": 86,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
             "detail": {
               "category": "Legs",
               "equipLevel": 45,
               "maxEnchant": 15,
-              "maxExceed": 3,
-              "soulBind": "37.1",
+              "maxExceed": 5,
+              "soulBind": "62",
               "main": [
                 {
                   "name": "Defense",
-                  "value": "431",
-                  "extra": "100",
+                  "value": "531",
+                  "extra": null,
                   "min": null
                 },
                 {
                   "name": "HP",
-                  "value": "210",
-                  "extra": "80",
+                  "value": "258",
+                  "extra": null,
                   "min": null
                 }
               ],
               "sub": [
                 {
-                  "name": "Natural HP Regen",
-                  "value": "40",
+                  "name": "Defense",
+                  "value": "271",
                   "added": false
                 },
                 {
-                  "name": "Critical Hit Resist",
-                  "value": "39",
+                  "name": "Attack",
+                  "value": "27",
                   "added": false
                 },
                 {
-                  "name": "Double Resist",
-                  "value": "2.8%",
+                  "name": "HP",
+                  "value": "185",
                   "added": false
                 }
               ],
               "subSkills": [
                 {
-                  "name": "Blood Absorption",
+                  "name": "Destructive Impulse",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_003.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
                   "added": false
                 }
               ],
@@ -3430,26 +3431,26 @@
               "magicSlots": 4,
               "magicStones": [
                 {
-                  "name": "Evasion Bonus",
-                  "value": "+9",
+                  "name": "Critical Hit",
+                  "value": "+6",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Defense",
+                  "value": "+40",
                   "grade": "Rare",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 },
                 {
+                  "name": "MP",
+                  "value": "+23",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
                   "name": "Critical Hit Resist",
-                  "value": "+6",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                },
-                {
-                  "name": "Accuracy Bonus",
-                  "value": "+6",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                },
-                {
-                  "name": "HP",
-                  "value": "+80",
+                  "value": "+9",
                   "grade": "Rare",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 }
@@ -3515,7 +3516,32 @@
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [],
+              "magicStones": [
+                {
+                  "name": "Critical Hit",
+                  "value": "+6",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Defense",
+                  "value": "+40",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Attack",
+                  "value": "+2",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Evasion Bonus",
+                  "value": "+13",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                }
+              ],
               "godSlots": 0,
               "godStones": []
             }
@@ -3753,7 +3779,32 @@
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [],
+              "magicStones": [
+                {
+                  "name": "MP",
+                  "value": "+23",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                },
+                {
+                  "name": "MP",
+                  "value": "+65",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                },
+                {
+                  "name": "Block",
+                  "value": "+9",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                },
+                {
+                  "name": "Critical Hit",
+                  "value": "+9",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                }
+              ],
               "godSlots": 0,
               "godStones": []
             }
@@ -3941,37 +3992,37 @@
           {
             "slot": "Ring 2",
             "slotPos": 14,
-            "id": 310330052,
-            "name": "Aulamus Ring",
+            "id": 310330053,
+            "name": "Enraged Kromede Ring",
             "grade": "Unique",
-            "enchant": 10,
+            "enchant": 0,
             "exceed": 0,
-            "itemLevel": 70,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+            "itemLevel": 86,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
             "detail": {
               "category": "Ring",
               "equipLevel": 45,
               "maxEnchant": 15,
-              "maxExceed": 3,
-              "soulBind": "27.8",
+              "maxExceed": 5,
+              "soulBind": "32.5",
               "main": [
                 {
                   "name": "Attack",
-                  "value": "72",
-                  "extra": "39",
+                  "value": "88",
+                  "extra": null,
                   "min": null
                 },
                 {
                   "name": "Defense",
-                  "value": "172",
-                  "extra": "99",
+                  "value": "212",
+                  "extra": null,
                   "min": null
                 }
               ],
               "sub": [
                 {
-                  "name": "Attack",
-                  "value": "17",
+                  "name": "HP",
+                  "value": "168",
                   "added": false
                 },
                 {
@@ -3980,17 +4031,19 @@
                   "added": false
                 },
                 {
-                  "name": "HP",
-                  "value": "161",
-                  "added": false
-                },
-                {
-                  "name": "Flight Power",
-                  "value": "206",
+                  "name": "Block",
+                  "value": "23",
                   "added": false
                 }
               ],
-              "subSkills": [],
+              "subSkills": [
+                {
+                  "name": "Crushing Wave",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_005.png",
+                  "added": false
+                }
+              ],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
@@ -3998,27 +4051,27 @@
               "magicStones": [
                 {
                   "name": "HP",
-                  "value": "+60",
+                  "value": "+80",
                   "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
                 },
                 {
-                  "name": "Attack",
-                  "value": "+1",
+                  "name": "Critical Hit Resist",
+                  "value": "+6",
                   "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png"
-                },
-                {
-                  "name": "HP",
-                  "value": "+30",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
                 },
                 {
                   "name": "Critical Hit",
-                  "value": "+5",
+                  "value": "+13",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
+                },
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "+6",
                   "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
                 }
               ],
               "godSlots": 0,
@@ -4334,13 +4387,13 @@
           {
             "slot": "Amulet",
             "slotPos": 22,
-            "id": 311040001,
+            "id": 311030001,
             "name": "Revelation Amulet",
-            "grade": "Legend",
-            "enchant": 6,
+            "grade": "Unique",
+            "enchant": 0,
             "exceed": 0,
-            "itemLevel": 36,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv4_01.png",
+            "itemLevel": 65,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
             "detail": {
               "category": "Amulet",
               "equipLevel": 1,
@@ -4350,19 +4403,25 @@
               "main": [
                 {
                   "name": "Penetration",
-                  "value": "400",
-                  "extra": "180",
+                  "value": "700",
+                  "extra": null,
                   "min": null
                 },
                 {
                   "name": "Power Shard Damage Bonus",
-                  "value": "10",
-                  "extra": "18",
+                  "value": "40",
+                  "extra": null,
                   "min": null
                 },
                 {
                   "name": "Weapon Damage Boost",
-                  "value": "7.5%",
+                  "value": "10%",
+                  "extra": "0%",
+                  "min": null
+                },
+                {
+                  "name": "Perfect Chance",
+                  "value": "5%",
                   "extra": "0%",
                   "min": null
                 }
@@ -4370,7 +4429,7 @@
               "sub": [],
               "subSkills": [],
               "subSkillMax": 0,
-              "desc": "An amulet granted only to those who follow the revelation.\nCan be enhanced with Amulet Enhance Scroll acquired through Monolith Resonance.\nCan be upgraded via Substance Morph after enhancing it 10 times.",
+              "desc": "An amulet attainable only by those who have truly understood the revelation.\nCan be enhanced with Amulet Enhance Scrolls acquired through Monolith Resonance.",
               "set": null,
               "magicSlots": 0,
               "magicStones": [],
@@ -5024,7 +5083,7 @@
             "id": 11050000,
             "name": "Crushing Wave",
             "category": "Active",
-            "level": 14,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_005.png",
             "equip": true,
             "acquired": true
@@ -5087,7 +5146,7 @@
             "id": 11730000,
             "name": "Blood Absorption",
             "category": "Passive",
-            "level": 15,
+            "level": 14,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_003.png",
             "equip": false,
             "acquired": true
@@ -5123,7 +5182,7 @@
             "id": 11770000,
             "name": "Destructive Impulse",
             "category": "Passive",
-            "level": 15,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
             "equip": false,
             "acquired": true
@@ -5290,7 +5349,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-05T12:44:48.220Z"
+        "updatedAt": "2026-12-06T01:19:07.737Z"
       },
       "energy": null,
       "ref": {
@@ -5307,7 +5366,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 122318,
+        "combatPower": 122355,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7674,7 +7733,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-05T12:45:02.961Z"
+        "updatedAt": "2026-12-06T01:19:21.594Z"
       },
       "energy": {
         "value": 425,
