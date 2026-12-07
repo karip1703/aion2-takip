@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-07T01:33:09.548Z",
+  "lastFetch": "2026-12-07T14:23:04.411Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -2909,8 +2909,8 @@
       "game": {
         "class": "Gladiator",
         "level": 45,
-        "itemLevel": 2266,
-        "combatPower": 116216,
+        "itemLevel": 2272,
+        "combatPower": 116552,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -3114,86 +3114,63 @@
           {
             "slot": "Helmet",
             "slotPos": 3,
-            "id": 210330052,
-            "name": "Vakron Helm",
+            "id": 210330053,
+            "name": "Nuakum Helm",
             "grade": "Unique",
-            "enchant": 4,
+            "enchant": 0,
             "exceed": 0,
-            "itemLevel": 70,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Helmet.png",
+            "itemLevel": 86,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
             "detail": {
               "category": "Helm",
               "equipLevel": 45,
               "maxEnchant": 15,
-              "maxExceed": 3,
-              "soulBind": "31",
+              "maxExceed": 5,
+              "soulBind": "42.4",
               "main": [
                 {
                   "name": "Defense",
-                  "value": "388",
-                  "extra": "80",
+                  "value": "477",
+                  "extra": null,
                   "min": null
                 },
                 {
                   "name": "HP",
-                  "value": "175",
-                  "extra": "64",
+                  "value": "215",
+                  "extra": null,
                   "min": null
                 }
               ],
               "sub": [
                 {
-                  "name": "Dexterity",
-                  "value": "11",
+                  "name": "Accuracy",
+                  "value": "38",
                   "added": false
                 },
                 {
-                  "name": "Critical Hit Resist",
-                  "value": "36",
+                  "name": "Constitution",
+                  "value": "16",
                   "added": false
                 },
                 {
-                  "name": "Critical Hit",
-                  "value": "30",
-                  "added": false
-                },
-                {
-                  "name": "Critical Damage Defense",
-                  "value": "217",
+                  "name": "Natural MP Regen",
+                  "value": "24",
                   "added": false
                 }
               ],
-              "subSkills": [],
+              "subSkills": [
+                {
+                  "name": "Attack Preparation",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+                  "added": false
+                }
+              ],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [
-                {
-                  "name": "Attack",
-                  "value": "+2",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                },
-                {
-                  "name": "Defense",
-                  "value": "+20",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                },
-                {
-                  "name": "Critical Hit",
-                  "value": "+6",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                },
-                {
-                  "name": "Accuracy Bonus",
-                  "value": "+13",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                }
-              ],
+              "magicStones": [],
               "godSlots": 0,
               "godStones": []
             }
@@ -5171,7 +5148,7 @@
             "id": 11750000,
             "name": "Attack Preparation",
             "category": "Passive",
-            "level": 15,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
             "equip": false,
             "acquired": true
@@ -5356,7 +5333,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-07T01:32:27.870Z"
+        "updatedAt": "2026-12-07T14:22:20.433Z"
       },
       "energy": null,
       "ref": {
@@ -5373,7 +5350,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 124032,
+        "combatPower": 124072,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7740,7 +7717,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-07T01:32:41.866Z"
+        "updatedAt": "2026-12-07T14:22:35.038Z"
       },
       "energy": {
         "value": 425,
