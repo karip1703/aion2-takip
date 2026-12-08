@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-08T06:36:01.483Z",
+  "lastFetch": "2026-12-08T22:43:17.358Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3468,
-        "combatPower": 258766,
+        "itemLevel": 3489,
+        "combatPower": 259298,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -717,7 +717,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "72",
+              "soulBind": "77",
               "main": [
                 {
                   "name": "Defense",
@@ -734,11 +734,6 @@
               ],
               "sub": [
                 {
-                  "name": "Constitution",
-                  "value": "18",
-                  "added": false
-                },
-                {
                   "name": "Critical Hit",
                   "value": "30",
                   "added": false
@@ -754,6 +749,12 @@
                   "name": "Robe of Cold",
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
+                  "added": false
+                },
+                {
+                  "name": "Cold Snap",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
                   "added": false
                 }
               ],
@@ -1164,7 +1165,7 @@
             "name": "Splendent Wise Dragon Lord Ring",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 4,
+            "exceed": 5,
             "itemLevel": 102,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0047.png",
             "detail": {
@@ -2375,7 +2376,7 @@
             "id": 15730000,
             "name": "Cold Snap",
             "category": "Passive",
-            "level": 18,
+            "level": 19,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
             "equip": false,
             "acquired": true
@@ -2578,7 +2579,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-08T06:35:02.447Z"
+        "updatedAt": "2026-12-08T22:42:27.417Z"
       },
       "energy": {
         "value": 290,
@@ -2910,7 +2911,7 @@
         "class": "Gladiator",
         "level": 45,
         "itemLevel": 2272,
-        "combatPower": 118714,
+        "combatPower": 118734,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -5333,7 +5334,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-08T06:35:17.204Z"
+        "updatedAt": "2026-12-08T22:42:38.835Z"
       },
       "energy": null,
       "ref": {
@@ -5350,7 +5351,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 124072,
+        "combatPower": 124081,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7717,7 +7718,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-07T14:22:35.038Z"
+        "updatedAt": "2026-12-08T22:42:51.700Z"
       },
       "energy": {
         "value": 425,
