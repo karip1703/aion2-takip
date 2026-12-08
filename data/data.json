@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-07T14:23:04.411Z",
+  "lastFetch": "2026-12-08T06:36:01.483Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3463,
-        "combatPower": 258017,
+        "itemLevel": 3468,
+        "combatPower": 258766,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -158,7 +158,7 @@
             "name": "Ludra's Heart",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 4,
+            "exceed": 5,
             "itemLevel": 102,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_U_010.png",
             "detail": {
@@ -985,7 +985,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "57.1",
+              "soulBind": "61.2",
               "main": [
                 {
                   "name": "Attack",
@@ -1007,8 +1007,8 @@
                   "added": false
                 },
                 {
-                  "name": "Flight Power",
-                  "value": "256",
+                  "name": "Natural HP Regen",
+                  "value": "50",
                   "added": false
                 }
               ],
@@ -2578,7 +2578,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-07T01:32:13.622Z"
+        "updatedAt": "2026-12-08T06:35:02.447Z"
       },
       "energy": {
         "value": 290,
@@ -2910,7 +2910,7 @@
         "class": "Gladiator",
         "level": 45,
         "itemLevel": 2272,
-        "combatPower": 116552,
+        "combatPower": 118714,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -5049,7 +5049,7 @@
             "id": 11280000,
             "name": "Sword Aura Rampage",
             "category": "Active",
-            "level": 3,
+            "level": 12,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
             "equip": true,
             "acquired": true
@@ -5067,7 +5067,7 @@
             "id": 11050000,
             "name": "Crushing Wave",
             "category": "Active",
-            "level": 15,
+            "level": 6,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_005.png",
             "equip": true,
             "acquired": true
@@ -5274,7 +5274,7 @@
             "id": 11390000,
             "name": "Rage Burst",
             "category": "Dp",
-            "level": 11,
+            "level": 12,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_039.png",
             "equip": true,
             "acquired": true
@@ -5333,7 +5333,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-07T14:22:20.433Z"
+        "updatedAt": "2026-12-08T06:35:17.204Z"
       },
       "energy": null,
       "ref": {
