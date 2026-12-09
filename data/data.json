@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-08T22:43:17.358Z",
+  "lastFetch": "2026-12-09T17:28:45.236Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3489,
-        "combatPower": 259298,
+        "combatPower": 407198,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -209,7 +209,7 @@
                   "added": false
                 },
                 {
-                  "name": "Multi-hit Chance",
+                  "name": "Multi-Hit Chance",
                   "value": "7.7%",
                   "added": true
                 }
@@ -1474,7 +1474,7 @@
                   "min": null
                 },
                 {
-                  "name": "Regeneration",
+                  "name": "Restoration",
                   "value": "5%",
                   "extra": "0%",
                   "min": null
@@ -1661,7 +1661,7 @@
                   "min": null
                 },
                 {
-                  "name": "Multi-hit Chance",
+                  "name": "Multi-Hit Chance",
                   "value": "1%",
                   "extra": "0%",
                   "min": null
@@ -1720,7 +1720,7 @@
                   "min": null
                 },
                 {
-                  "name": "Multi-hit Chance",
+                  "name": "Multi-Hit Chance",
                   "value": "1%",
                   "extra": "0%",
                   "min": null
@@ -2579,7 +2579,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-08T22:42:27.417Z"
+        "updatedAt": "2026-12-09T17:27:52.352Z"
       },
       "energy": {
         "value": 290,
@@ -4262,7 +4262,7 @@
                   "min": null
                 },
                 {
-                  "name": "Regeneration",
+                  "name": "Restoration",
                   "value": "5%",
                   "extra": "0%",
                   "min": null
@@ -4452,7 +4452,7 @@
                   "min": null
                 },
                 {
-                  "name": "Multi-hit Chance",
+                  "name": "Multi-Hit Chance",
                   "value": "1%",
                   "extra": "0%",
                   "min": null
@@ -4511,7 +4511,7 @@
                   "min": null
                 },
                 {
-                  "name": "Multi-hit Chance",
+                  "name": "Multi-Hit Chance",
                   "value": "1%",
                   "extra": "0%",
                   "min": null
@@ -5334,7 +5334,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-08T22:42:38.835Z"
+        "updatedAt": "2026-12-09T17:28:05.825Z"
       },
       "energy": null,
       "ref": {
@@ -5351,7 +5351,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 124081,
+        "combatPower": 124091,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -5400,7 +5400,7 @@
               ],
               "sub": [
                 {
-                  "name": "Multi-hit Chance",
+                  "name": "Multi-Hit Chance",
                   "value": "7.3%",
                   "added": false
                 },
@@ -6019,7 +6019,7 @@
               ],
               "sub": [
                 {
-                  "name": "Regeneration",
+                  "name": "Restoration",
                   "value": "1.8%",
                   "added": false
                 },
@@ -6673,7 +6673,7 @@
                   "min": null
                 },
                 {
-                  "name": "Regeneration",
+                  "name": "Restoration",
                   "value": "5%",
                   "extra": "0%",
                   "min": null
@@ -6860,7 +6860,7 @@
                   "min": null
                 },
                 {
-                  "name": "Multi-hit Chance",
+                  "name": "Multi-Hit Chance",
                   "value": "1%",
                   "extra": "0%",
                   "min": null
@@ -6919,7 +6919,7 @@
                   "min": null
                 },
                 {
-                  "name": "Multi-hit Chance",
+                  "name": "Multi-Hit Chance",
                   "value": "1%",
                   "extra": "0%",
                   "min": null
@@ -7718,7 +7718,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-08T22:42:51.700Z"
+        "updatedAt": "2026-12-09T17:28:18.957Z"
       },
       "energy": {
         "value": 425,
@@ -8628,7 +8628,7 @@
                   "added": false
                 },
                 {
-                  "name": "Multi-hit Chance",
+                  "name": "Multi-Hit Chance",
                   "value": "7.3%",
                   "added": false
                 }
@@ -8806,7 +8806,7 @@
                   "added": false
                 },
                 {
-                  "name": "Regeneration",
+                  "name": "Restoration",
                   "value": "1.6%",
                   "added": false
                 },
@@ -9859,7 +9859,7 @@
                   "min": null
                 },
                 {
-                  "name": "Regeneration",
+                  "name": "Restoration",
                   "value": "5%",
                   "extra": "0%",
                   "min": null
@@ -10049,7 +10049,7 @@
                   "min": null
                 },
                 {
-                  "name": "Multi-hit Chance",
+                  "name": "Multi-Hit Chance",
                   "value": "1%",
                   "extra": "0%",
                   "min": null
@@ -10108,7 +10108,7 @@
                   "min": null
                 },
                 {
-                  "name": "Multi-hit Chance",
+                  "name": "Multi-Hit Chance",
                   "value": "1%",
                   "extra": "0%",
                   "min": null
@@ -10967,7 +10967,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png"
         },
-        "updatedAt": "2026-11-26T02:32:37.420Z"
+        "updatedAt": "2026-12-09T17:28:32.079Z"
       },
       "energy": null,
       "dungeons": [],
