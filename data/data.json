@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-09T17:28:45.236Z",
+  "lastFetch": "2026-12-10T08:39:21.846Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3489,
-        "combatPower": 407198,
+        "combatPower": 259298,
         "race": "Elyos",
         "title": "Divine Skill",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -2579,7 +2579,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-09T17:27:52.352Z"
+        "updatedAt": "2026-12-10T08:38:29.208Z"
       },
       "energy": {
         "value": 290,
