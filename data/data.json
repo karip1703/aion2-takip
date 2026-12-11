@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-10T08:39:21.846Z",
+  "lastFetch": "2026-12-11T04:55:23.653Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,9 +36,9 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3489,
-        "combatPower": 259298,
+        "combatPower": 262037,
         "race": "Elyos",
-        "title": "Divine Skill",
+        "title": "Banner of the Vanguard",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
         "gear": [
           {
@@ -717,7 +717,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "77",
+              "soulBind": "57.4",
               "main": [
                 {
                   "name": "Defense",
@@ -742,19 +742,18 @@
                   "name": "Status Effect Resist",
                   "value": "5.5%",
                   "added": false
+                },
+                {
+                  "name": "Move Speed",
+                  "value": "8.7%",
+                  "added": false
                 }
               ],
               "subSkills": [
                 {
-                  "name": "Robe of Cold",
+                  "name": "Robe of Flame",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
-                  "added": false
-                },
-                {
-                  "name": "Cold Snap",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
                   "added": false
                 }
               ],
@@ -896,7 +895,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "100",
+              "soulBind": "78.2",
               "main": [
                 {
                   "name": "Attack",
@@ -921,6 +920,11 @@
                   "name": "Might",
                   "value": "16",
                   "added": false
+                },
+                {
+                  "name": "MP",
+                  "value": "102",
+                  "added": false
                 }
               ],
               "subSkills": [
@@ -928,12 +932,6 @@
                   "name": "Robe of Cold",
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
-                  "added": false
-                },
-                {
-                  "name": "Absorb Essence",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_001.png",
                   "added": false
                 }
               ],
@@ -986,7 +984,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "61.2",
+              "soulBind": "55",
               "main": [
                 {
                   "name": "Attack",
@@ -1008,8 +1006,8 @@
                   "added": false
                 },
                 {
-                  "name": "Natural HP Regen",
-                  "value": "50",
+                  "name": "Defense",
+                  "value": "262",
                   "added": false
                 }
               ],
@@ -2376,7 +2374,7 @@
             "id": 15730000,
             "name": "Cold Snap",
             "category": "Passive",
-            "level": 19,
+            "level": 18,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
             "equip": false,
             "acquired": true
@@ -2385,7 +2383,7 @@
             "id": 15740000,
             "name": "Robe of Flame",
             "category": "Passive",
-            "level": 20,
+            "level": 21,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
             "equip": false,
             "acquired": true
@@ -2394,7 +2392,7 @@
             "id": 15760000,
             "name": "Absorb Essence",
             "category": "Passive",
-            "level": 8,
+            "level": 7,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_001.png",
             "equip": false,
             "acquired": true
@@ -2412,7 +2410,7 @@
             "id": 15750000,
             "name": "Robe of Cold",
             "category": "Passive",
-            "level": 18,
+            "level": 17,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
             "equip": false,
             "acquired": true
@@ -2579,7 +2577,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-10T08:38:29.208Z"
+        "updatedAt": "2026-12-11T04:54:34.937Z"
       },
       "energy": {
         "value": 290,
