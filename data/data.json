@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-12T04:40:53.843Z",
+  "lastFetch": "2026-12-13T03:26:52.269Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3538,
-        "combatPower": 268784,
+        "itemLevel": 3555,
+        "combatPower": 269641,
         "race": "Elyos",
         "title": "Banner of the Vanguard",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -1063,30 +1063,30 @@
           {
             "slot": "Ring 1",
             "slotPos": 13,
-            "id": 310330053,
-            "name": "Enraged Kromede Ring",
+            "id": 310330121,
+            "name": "Splendent Wise Dragon Lord Ring",
             "grade": "Unique",
             "enchant": 15,
             "exceed": 4,
-            "itemLevel": 86,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
+            "itemLevel": 102,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0047.png",
             "detail": {
               "category": "Ring",
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "100",
+              "soulBind": "87.5",
               "main": [
                 {
                   "name": "Attack",
-                  "value": "88",
-                  "extra": "72",
+                  "value": "105",
+                  "extra": "86",
                   "min": null
                 },
                 {
                   "name": "Defense",
-                  "value": "212",
-                  "extra": "184",
+                  "value": "252",
+                  "extra": "218",
                   "min": null
                 }
               ],
@@ -1095,6 +1095,11 @@
                   "name": "Might",
                   "value": "14",
                   "added": false
+                },
+                {
+                  "name": "Critical Hit",
+                  "value": "31",
+                  "added": true
                 }
               ],
               "subSkills": [
@@ -1117,21 +1122,27 @@
                   "added": false
                 },
                 {
-                  "name": "Winter's Shackles",
+                  "name": "Frost",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_011.png",
-                  "added": true
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_015.png",
+                  "added": false
                 }
               ],
-              "subSkillMax": 4,
+              "subSkillMax": 5,
               "desc": null,
               "set": null,
               "magicSlots": 4,
               "magicStones": [
                 {
-                  "name": "Accuracy Bonus",
-                  "value": "+15",
-                  "grade": "Unique",
+                  "name": "MP",
+                  "value": "+30",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
+                },
+                {
+                  "name": "HP",
+                  "value": "+50",
+                  "grade": "Rare",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
                 },
                 {
@@ -1141,15 +1152,9 @@
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
                 },
                 {
-                  "name": "MP",
-                  "value": "+50",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
-                },
-                {
-                  "name": "HP",
-                  "value": "+100",
-                  "grade": "Legend",
+                  "name": "Evasion Bonus",
+                  "value": "+7",
+                  "grade": "Rare",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
                 }
               ],
@@ -1357,7 +1362,7 @@
             "name": "Ludra's Bracelet",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 2,
+            "exceed": 3,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
             "detail": {
@@ -2308,7 +2313,7 @@
             "id": 15150000,
             "name": "Frost",
             "category": "Active",
-            "level": 12,
+            "level": 13,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_015.png",
             "equip": true,
             "acquired": true
@@ -2317,7 +2322,7 @@
             "id": 15110000,
             "name": "Winter's Shackles",
             "category": "Active",
-            "level": 20,
+            "level": 19,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_011.png",
             "equip": true,
             "acquired": true
@@ -2583,7 +2588,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-12T04:40:03.445Z"
+        "updatedAt": "2026-12-13T03:25:56.494Z"
       },
       "energy": {
         "value": 290,
@@ -2914,8 +2919,8 @@
       "game": {
         "class": "Gladiator",
         "level": 45,
-        "itemLevel": 2292,
-        "combatPower": 120545,
+        "itemLevel": 2349,
+        "combatPower": 122765,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -3175,7 +3180,32 @@
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [],
+              "magicStones": [
+                {
+                  "name": "HP",
+                  "value": "+45",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "HP",
+                  "value": "+80",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "HP",
+                  "value": "+45",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Block",
+                  "value": "+18",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                }
+              ],
               "godSlots": 0,
               "godStones": []
             }
@@ -3237,7 +3267,32 @@
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [],
+              "magicStones": [
+                {
+                  "name": "Defense",
+                  "value": "+75",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Block",
+                  "value": "+9",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Evasion Bonus",
+                  "value": "+6",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Attack",
+                  "value": "+8",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                }
+              ],
               "godSlots": 0,
               "godStones": []
             }
@@ -3301,7 +3356,32 @@
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [],
+              "magicStones": [
+                {
+                  "name": "Defense",
+                  "value": "+40",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Evasion Bonus",
+                  "value": "+6",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Defense",
+                  "value": "+20",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "+13",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                }
+              ],
               "godSlots": 0,
               "godStones": []
             }
@@ -3542,7 +3622,32 @@
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [],
+              "magicStones": [
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "+6",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Critical Hit",
+                  "value": "+13",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "+9",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Attack",
+                  "value": "+4",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                }
+              ],
               "godSlots": 0,
               "godStones": []
             }
@@ -3642,7 +3747,7 @@
             "id": 310230053,
             "name": "Enraged Kromede Earrings",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
@@ -3656,13 +3761,13 @@
                 {
                   "name": "Attack",
                   "value": "111",
-                  "extra": null,
+                  "extra": "22",
                   "min": null
                 },
                 {
                   "name": "Defense",
                   "value": "265",
-                  "extra": null,
+                  "extra": "60",
                   "min": null
                 }
               ],
@@ -3729,7 +3834,7 @@
             "id": 310230053,
             "name": "Enraged Kromede Earrings",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
@@ -3743,13 +3848,13 @@
                 {
                   "name": "Attack",
                   "value": "111",
-                  "extra": null,
+                  "extra": "22",
                   "min": null
                 },
                 {
                   "name": "Defense",
                   "value": "265",
-                  "extra": null,
+                  "extra": "60",
                   "min": null
                 }
               ],
@@ -3818,7 +3923,7 @@
             "id": 310330053,
             "name": "Enraged Kromede Ring",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
@@ -3832,13 +3937,13 @@
                 {
                   "name": "Attack",
                   "value": "88",
-                  "extra": null,
+                  "extra": "22",
                   "min": null
                 },
                 {
                   "name": "Defense",
                   "value": "212",
-                  "extra": null,
+                  "extra": "60",
                   "min": null
                 }
               ],
@@ -3909,7 +4014,7 @@
             "id": 310330053,
             "name": "Enraged Kromede Ring",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
@@ -3923,13 +4028,13 @@
                 {
                   "name": "Attack",
                   "value": "88",
-                  "extra": null,
+                  "extra": "22",
                   "min": null
                 },
                 {
                   "name": "Defense",
                   "value": "212",
-                  "extra": null,
+                  "extra": "60",
                   "min": null
                 }
               ],
@@ -4265,7 +4370,32 @@
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [],
+              "magicStones": [
+                {
+                  "name": "Accuracy Bonus",
+                  "value": "+6",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Accuracy Bonus",
+                  "value": "+9",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "HP",
+                  "value": "+80",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "+9",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                }
+              ],
               "godSlots": 0,
               "godStones": []
             }
@@ -5235,7 +5365,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-12T04:40:16.168Z"
+        "updatedAt": "2026-12-13T03:26:09.377Z"
       },
       "energy": null,
       "ref": {
@@ -5252,7 +5382,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 125761,
+        "combatPower": 125842,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7619,7 +7749,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-12T04:40:28.721Z"
+        "updatedAt": "2026-12-13T03:26:22.343Z"
       },
       "energy": {
         "value": 425,
