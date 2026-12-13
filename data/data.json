@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-13T03:26:52.269Z",
+  "lastFetch": "2026-12-13T18:36:17.779Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3555,
-        "combatPower": 269641,
+        "combatPower": 269738,
         "race": "Elyos",
         "title": "Banner of the Vanguard",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -895,7 +895,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "78.2",
+              "soulBind": "83.3",
               "main": [
                 {
                   "name": "Attack",
@@ -922,8 +922,8 @@
                   "added": false
                 },
                 {
-                  "name": "MP",
-                  "value": "102",
+                  "name": "Critical Hit Resist",
+                  "value": "51",
                   "added": false
                 }
               ],
@@ -2588,7 +2588,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-13T03:25:56.494Z"
+        "updatedAt": "2026-12-13T18:35:25.411Z"
       },
       "energy": {
         "value": 290,
@@ -2920,7 +2920,7 @@
         "class": "Gladiator",
         "level": 45,
         "itemLevel": 2349,
-        "combatPower": 122765,
+        "combatPower": 126136,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -2940,7 +2940,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "61.3",
+              "soulBind": "32.1",
               "main": [
                 {
                   "name": "Attack",
@@ -2977,16 +2977,14 @@
                   "name": "Critical Attack",
                   "value": "92",
                   "added": false
-                }
-              ],
-              "subSkills": [
+                },
                 {
-                  "name": "Rush Strike",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_036.png",
+                  "name": "Critical Hit",
+                  "value": "57",
                   "added": false
                 }
               ],
+              "subSkills": [],
               "subSkillMax": 3,
               "desc": null,
               "set": null,
@@ -3136,7 +3134,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "42.4",
+              "soulBind": "40",
               "main": [
                 {
                   "name": "Defense",
@@ -3153,26 +3151,26 @@
               ],
               "sub": [
                 {
-                  "name": "Accuracy",
-                  "value": "38",
+                  "name": "Incoming Heal",
+                  "value": "15.8%",
                   "added": false
                 },
                 {
-                  "name": "Constitution",
-                  "value": "16",
+                  "name": "Critical Hit Resist",
+                  "value": "40",
                   "added": false
                 },
                 {
-                  "name": "Natural MP Regen",
-                  "value": "24",
+                  "name": "Attack",
+                  "value": "22",
                   "added": false
                 }
               ],
               "subSkills": [
                 {
-                  "name": "Attack Preparation",
+                  "name": "Survival Willpower",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
                   "added": false
                 }
               ],
@@ -3225,7 +3223,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "53.9",
+              "soulBind": "32",
               "main": [
                 {
                   "name": "Defense",
@@ -3242,23 +3240,23 @@
               ],
               "sub": [
                 {
-                  "name": "Accuracy",
-                  "value": "35",
+                  "name": "Critical Damage Defense",
+                  "value": "184",
                   "added": false
                 },
                 {
-                  "name": "Critical Hit Resist",
-                  "value": "34",
+                  "name": "HP",
+                  "value": "136",
                   "added": false
                 },
                 {
-                  "name": "Natural MP Regen",
-                  "value": "21",
+                  "name": "Critical Hit",
+                  "value": "29",
                   "added": false
                 },
                 {
-                  "name": "Status Effect Resist",
-                  "value": "5.1%",
+                  "name": "Double Chance",
+                  "value": "1.5%",
                   "added": false
                 }
               ],
@@ -3490,7 +3488,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "43",
+              "soulBind": "35.8",
               "main": [
                 {
                   "name": "Defense",
@@ -3507,27 +3505,29 @@
               ],
               "sub": [
                 {
-                  "name": "Critical Hit",
-                  "value": "21",
+                  "name": "Attack",
+                  "value": "14",
                   "added": false
                 },
                 {
-                  "name": "Critical Hit Resist",
-                  "value": "30",
+                  "name": "Endurance Penetration",
+                  "value": "1.4%",
                   "added": false
                 },
                 {
                   "name": "Block",
-                  "value": "21",
-                  "added": false
-                },
-                {
-                  "name": "Accuracy",
-                  "value": "30",
+                  "value": "15",
                   "added": false
                 }
               ],
-              "subSkills": [],
+              "subSkills": [
+                {
+                  "name": "Impact Hit",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
+                  "added": false
+                }
+              ],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
@@ -3667,7 +3667,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "39.7",
+              "soulBind": "48.6",
               "main": [
                 {
                   "name": "Attack",
@@ -3694,8 +3694,8 @@
                   "added": false
                 },
                 {
-                  "name": "Natural HP Regen",
-                  "value": "55",
+                  "name": "Attack",
+                  "value": "29",
                   "added": false
                 }
               ],
@@ -3756,7 +3756,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "32.7",
+              "soulBind": "15.1",
               "main": [
                 {
                   "name": "Attack",
@@ -3783,13 +3783,13 @@
                   "added": false
                 },
                 {
-                  "name": "Natural HP Regen",
-                  "value": "58",
+                  "name": "Accuracy",
+                  "value": "46",
                   "added": false
                 },
                 {
-                  "name": "Block",
-                  "value": "28",
+                  "name": "MP",
+                  "value": "102",
                   "added": false
                 }
               ],
@@ -4328,7 +4328,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "28.6",
+              "soulBind": "77.2",
               "main": [
                 {
                   "name": "Defense",
@@ -4345,27 +4345,30 @@
               ],
               "sub": [
                 {
-                  "name": "Natural HP Regen",
-                  "value": "34",
+                  "name": "Critical Hit",
+                  "value": "22",
                   "added": false
                 },
                 {
-                  "name": "Defense",
-                  "value": "180",
-                  "added": false
-                },
-                {
-                  "name": "Accuracy",
-                  "value": "35",
-                  "added": false
-                },
-                {
-                  "name": "Dexterity",
-                  "value": "17",
+                  "name": "Evasion",
+                  "value": "27",
                   "added": false
                 }
               ],
-              "subSkills": [],
+              "subSkills": [
+                {
+                  "name": "Protection Armor",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_002.png",
+                  "added": false
+                },
+                {
+                  "name": "Destructive Impulse",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
+                  "added": false
+                }
+              ],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
@@ -5108,7 +5111,7 @@
             "id": 11360000,
             "name": "Rush Strike",
             "category": "Active",
-            "level": 15,
+            "level": 14,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_036.png",
             "equip": true,
             "acquired": true
@@ -5153,7 +5156,7 @@
             "id": 11720000,
             "name": "Protection Armor",
             "category": "Passive",
-            "level": 12,
+            "level": 13,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_002.png",
             "equip": false,
             "acquired": true
@@ -5180,7 +5183,7 @@
             "id": 11750000,
             "name": "Attack Preparation",
             "category": "Passive",
-            "level": 16,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
             "equip": false,
             "acquired": true
@@ -5189,7 +5192,7 @@
             "id": 11760000,
             "name": "Impact Hit",
             "category": "Passive",
-            "level": 14,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
             "equip": false,
             "acquired": true
@@ -5198,7 +5201,7 @@
             "id": 11770000,
             "name": "Destructive Impulse",
             "category": "Passive",
-            "level": 17,
+            "level": 18,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
             "equip": false,
             "acquired": true
@@ -5216,7 +5219,7 @@
             "id": 11790000,
             "name": "Survival Willpower",
             "category": "Passive",
-            "level": 16,
+            "level": 17,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
             "equip": false,
             "acquired": true
@@ -5243,7 +5246,7 @@
             "id": 11400000,
             "name": "Lunge Stance",
             "category": "Dp",
-            "level": 15,
+            "level": 20,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_024.png",
             "equip": true,
             "acquired": true
@@ -5252,7 +5255,7 @@
             "id": 11250000,
             "name": "Zikel's Blessing",
             "category": "Dp",
-            "level": 15,
+            "level": 10,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_040.png",
             "equip": true,
             "acquired": true
@@ -5306,7 +5309,7 @@
             "id": 11390000,
             "name": "Rage Burst",
             "category": "Dp",
-            "level": 15,
+            "level": 10,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_039.png",
             "equip": true,
             "acquired": true
@@ -5315,7 +5318,7 @@
             "id": 11410000,
             "name": "Wave Armor",
             "category": "Dp",
-            "level": 5,
+            "level": 10,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_041.png",
             "equip": true,
             "acquired": true
@@ -5365,7 +5368,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-13T03:26:09.377Z"
+        "updatedAt": "2026-12-13T18:35:38.659Z"
       },
       "energy": null,
       "ref": {
@@ -5382,7 +5385,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 125842,
+        "combatPower": 125903,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7749,7 +7752,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-13T03:26:22.343Z"
+        "updatedAt": "2026-12-13T18:35:51.644Z"
       },
       "energy": {
         "value": 425,
