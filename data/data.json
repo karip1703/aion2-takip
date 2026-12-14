@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-13T18:36:17.779Z",
+  "lastFetch": "2026-12-14T08:48:52.213Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3555,
-        "combatPower": 269738,
+        "itemLevel": 3567,
+        "combatPower": 270771,
         "race": "Elyos",
         "title": "Banner of the Vanguard",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -798,7 +798,7 @@
             "name": "Enraged Kromede Necklace",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 4,
+            "exceed": 5,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_0053.png",
             "detail": {
@@ -1134,27 +1134,27 @@
               "magicSlots": 4,
               "magicStones": [
                 {
-                  "name": "MP",
-                  "value": "+30",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
-                },
-                {
                   "name": "HP",
                   "value": "+50",
                   "grade": "Rare",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
                 },
                 {
-                  "name": "Accuracy Bonus",
-                  "value": "+10",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
-                },
-                {
                   "name": "Evasion Bonus",
                   "value": "+7",
                   "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
+                },
+                {
+                  "name": "Attack",
+                  "value": "+10",
+                  "grade": "Unique",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
+                },
+                {
+                  "name": "Accuracy Bonus",
+                  "value": "+10",
+                  "grade": "Legend",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
                 }
               ],
@@ -1362,7 +1362,7 @@
             "name": "Ludra's Bracelet",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 3,
+            "exceed": 4,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
             "detail": {
@@ -2588,7 +2588,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-13T18:35:25.411Z"
+        "updatedAt": "2026-12-14T08:48:01.758Z"
       },
       "energy": {
         "value": 290,
@@ -2920,7 +2920,7 @@
         "class": "Gladiator",
         "level": 45,
         "itemLevel": 2349,
-        "combatPower": 126136,
+        "combatPower": 126151,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -5368,7 +5368,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-13T18:35:38.659Z"
+        "updatedAt": "2026-12-14T08:48:14.548Z"
       },
       "energy": null,
       "ref": {
@@ -5385,7 +5385,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 125903,
+        "combatPower": 125928,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7752,7 +7752,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-13T18:35:51.644Z"
+        "updatedAt": "2026-12-14T08:48:26.833Z"
       },
       "energy": {
         "value": 425,
