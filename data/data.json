@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-14T08:48:52.213Z",
+  "lastFetch": "2026-12-15T09:01:24.479Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3567,
-        "combatPower": 270771,
+        "itemLevel": 3587,
+        "combatPower": 275064,
         "race": "Elyos",
         "title": "Banner of the Vanguard",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -538,7 +538,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "55.4",
+              "soulBind": "44.7",
               "main": [
                 {
                   "name": "Defense",
@@ -568,16 +568,14 @@
                   "name": "Attack increase",
                   "value": "2%",
                   "added": false
-                }
-              ],
-              "subSkills": [
+                },
                 {
-                  "name": "Fire Mark",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_002.png",
+                  "name": "Accuracy",
+                  "value": "48",
                   "added": false
                 }
               ],
+              "subSkills": [],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
@@ -887,7 +885,7 @@
             "name": "Enraged Kromede Earrings",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 4,
+            "exceed": 5,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
             "detail": {
@@ -895,7 +893,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "83.3",
+              "soulBind": "76.6",
               "main": [
                 {
                   "name": "Attack",
@@ -922,16 +920,16 @@
                   "added": false
                 },
                 {
-                  "name": "Critical Hit Resist",
-                  "value": "51",
+                  "name": "Accuracy",
+                  "value": "45",
                   "added": false
                 }
               ],
               "subSkills": [
                 {
-                  "name": "Robe of Cold",
+                  "name": "Grace of Enhancement",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
                   "added": false
                 }
               ],
@@ -976,7 +974,7 @@
             "name": "Enraged Kromede Earrings",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 4,
+            "exceed": 5,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
             "detail": {
@@ -984,7 +982,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "79.5",
+              "soulBind": "40.3",
               "main": [
                 {
                   "name": "Attack",
@@ -1004,21 +1002,19 @@
                   "name": "Attack",
                   "value": "23",
                   "added": false
+                },
+                {
+                  "name": "Critical Hit",
+                  "value": "35",
+                  "added": false
+                },
+                {
+                  "name": "Accuracy",
+                  "value": "47",
+                  "added": false
                 }
               ],
               "subSkills": [
-                {
-                  "name": "Cold Snap",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
-                  "added": false
-                },
-                {
-                  "name": "Revitalization Contract",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
-                  "added": false
-                },
                 {
                   "name": "Robe of Earth",
                   "level": 1,
@@ -1067,7 +1063,7 @@
             "name": "Splendent Wise Dragon Lord Ring",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 4,
+            "exceed": 5,
             "itemLevel": 102,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0047.png",
             "detail": {
@@ -1075,7 +1071,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "87.5",
+              "soulBind": "75.3",
               "main": [
                 {
                   "name": "Attack",
@@ -1094,6 +1090,11 @@
                 {
                   "name": "Might",
                   "value": "14",
+                  "added": false
+                },
+                {
+                  "name": "Attack",
+                  "value": "21",
                   "added": false
                 },
                 {
@@ -1119,12 +1120,6 @@
                   "name": "Firestorm",
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_004.png",
-                  "added": false
-                },
-                {
-                  "name": "Frost",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_015.png",
                   "added": false
                 }
               ],
@@ -1362,7 +1357,7 @@
             "name": "Ludra's Bracelet",
             "grade": "Unique",
             "enchant": 15,
-            "exceed": 4,
+            "exceed": 5,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_026.png",
             "detail": {
@@ -1515,7 +1510,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "21",
+              "soulBind": "76.7",
               "main": [
                 {
                   "name": "Defense",
@@ -1532,27 +1527,31 @@
               ],
               "sub": [
                 {
-                  "name": "Defense",
-                  "value": "176",
-                  "added": false
-                },
-                {
                   "name": "Attack increase",
                   "value": "1.4%",
                   "added": false
-                },
+                }
+              ],
+              "subSkills": [
                 {
-                  "name": "Critical Hit Resist",
-                  "value": "38",
+                  "name": "Vitality Evaporation",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_008.png",
                   "added": false
                 },
                 {
-                  "name": "Dexterity",
-                  "value": "16",
+                  "name": "Revitalization Contract",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
+                  "added": false
+                },
+                {
+                  "name": "Fire Mark",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_002.png",
                   "added": false
                 }
               ],
-              "subSkills": [],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
@@ -2304,7 +2303,7 @@
             "id": 15010000,
             "name": "Flame Scattershot",
             "category": "Active",
-            "level": 6,
+            "level": 2,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_001.png",
             "equip": true,
             "acquired": true
@@ -2340,7 +2339,7 @@
             "id": 15310000,
             "name": "Wish of Concentration",
             "category": "Active",
-            "level": 20,
+            "level": 21,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_028.png",
             "equip": true,
             "acquired": true
@@ -2385,7 +2384,7 @@
             "id": 15730000,
             "name": "Cold Snap",
             "category": "Passive",
-            "level": 18,
+            "level": 17,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
             "equip": false,
             "acquired": true
@@ -2403,7 +2402,7 @@
             "id": 15760000,
             "name": "Absorb Essence",
             "category": "Passive",
-            "level": 7,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_001.png",
             "equip": false,
             "acquired": true
@@ -2421,7 +2420,7 @@
             "id": 15750000,
             "name": "Robe of Cold",
             "category": "Passive",
-            "level": 17,
+            "level": 11,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
             "equip": false,
             "acquired": true
@@ -2430,7 +2429,7 @@
             "id": 15780000,
             "name": "Grace of Enhancement",
             "category": "Passive",
-            "level": 14,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
             "equip": false,
             "acquired": true
@@ -2448,7 +2447,7 @@
             "id": 15800000,
             "name": "Vitality Evaporation",
             "category": "Passive",
-            "level": 16,
+            "level": 17,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_008.png",
             "equip": false,
             "acquired": true
@@ -2588,7 +2587,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-14T08:48:01.758Z"
+        "updatedAt": "2026-12-15T09:00:36.212Z"
       },
       "energy": {
         "value": 290,
@@ -2920,7 +2919,7 @@
         "class": "Gladiator",
         "level": 45,
         "itemLevel": 2349,
-        "combatPower": 126151,
+        "combatPower": 126249,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -5368,7 +5367,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-14T08:48:14.548Z"
+        "updatedAt": "2026-12-15T09:00:47.041Z"
       },
       "energy": null,
       "ref": {
@@ -5385,7 +5384,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 125928,
+        "combatPower": 125962,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7752,7 +7751,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-14T08:48:26.833Z"
+        "updatedAt": "2026-12-15T09:00:59.444Z"
       },
       "energy": {
         "value": 425,
