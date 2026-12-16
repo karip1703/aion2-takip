@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-16T05:20:04.665Z",
+  "lastFetch": "2026-12-16T20:30:40.631Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,10 +35,10 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3587,
-        "combatPower": 274888,
+        "itemLevel": 3682,
+        "combatPower": 283575,
         "race": "Elyos",
-        "title": "Banner of the Vanguard",
+        "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
         "gear": [
           {
@@ -1702,7 +1702,7 @@
             "id": 310900001,
             "name": "Clash Rune",
             "grade": "Special",
-            "enchant": 4,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 40,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
@@ -1722,7 +1722,7 @@
                 {
                   "name": "Penetration",
                   "value": "100",
-                  "extra": null,
+                  "extra": "50",
                   "min": null
                 },
                 {
@@ -1734,13 +1734,13 @@
                 {
                   "name": "PvE Damage Boost",
                   "value": "0.5%",
-                  "extra": "1%",
+                  "extra": "1.5%",
                   "min": null
                 },
                 {
                   "name": "PvE Damage Tolerance",
                   "value": "0.5%",
-                  "extra": "2%",
+                  "extra": "2.5%",
                   "min": null
                 }
               ],
@@ -2249,6 +2249,115 @@
               "godSlots": 0,
               "godStones": []
             }
+          },
+          {
+            "slot": "Arcana 6",
+            "slotPos": 46,
+            "id": 810630007,
+            "name": "Scales of Indomitability",
+            "grade": "Unique",
+            "enchant": 1,
+            "exceed": 0,
+            "itemLevel": 90,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PvpSet1.png",
+            "detail": {
+              "category": "Scales",
+              "equipLevel": 45,
+              "maxEnchant": 5,
+              "maxExceed": null,
+              "soulBind": "100",
+              "main": [
+                {
+                  "name": "Life [Yustiel]",
+                  "value": "10",
+                  "extra": "1",
+                  "min": null
+                },
+                {
+                  "name": "Destruction [Zikel]",
+                  "value": "10",
+                  "extra": "1",
+                  "min": null
+                }
+              ],
+              "sub": [],
+              "subSkills": [
+                {
+                  "name": "Bittercold Wind",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_025.png",
+                  "added": false
+                },
+                {
+                  "name": "Robe of Earth",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_006.png",
+                  "added": false
+                },
+                {
+                  "name": "Grace of Enhancement",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
+                  "added": false
+                },
+                {
+                  "name": "Hellfire",
+                  "level": 2,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_006.png",
+                  "added": false
+                }
+              ],
+              "subSkillMax": 4,
+              "desc": null,
+              "set": {
+                "name": "Indomitable Dedication",
+                "equipped": 1,
+                "items": [
+                  {
+                    "name": "Chalice of Indomitability",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Parchment of Indomitability",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Compass of Indomitability",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Bell of Indomitability",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Mirror of Indomitability",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Scales of Indomitability",
+                    "equipped": true
+                  }
+                ],
+                "bonuses": [
+                  {
+                    "degree": 2,
+                    "text": [
+                      "+5% PvP Damage Tolerance"
+                    ]
+                  },
+                  {
+                    "degree": 4,
+                    "text": [
+                      "+50% PvP Damage Tolerance for 5s when afflicted with Stun, Knockdown, Airborne, Grab, Frost, or Fear, +1,000 Critical Hit Resist [Cooldown: 2min 30s]"
+                    ]
+                  }
+                ]
+              },
+              "magicSlots": 0,
+              "magicStones": [],
+              "godSlots": 0,
+              "godStones": []
+            }
           }
         ],
         "skills": [
@@ -2283,7 +2392,7 @@
             "id": 15280000,
             "name": "Bittercold Wind",
             "category": "Active",
-            "level": 14,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_025.png",
             "equip": true,
             "acquired": true
@@ -2346,7 +2455,7 @@
             "id": 15060000,
             "name": "Hellfire",
             "category": "Active",
-            "level": 18,
+            "level": 20,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_006.png",
             "equip": true,
             "acquired": true
@@ -2373,7 +2482,7 @@
             "id": 15720000,
             "name": "Robe of Earth",
             "category": "Passive",
-            "level": 19,
+            "level": 20,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_006.png",
             "equip": false,
             "acquired": true
@@ -2427,7 +2536,7 @@
             "id": 15780000,
             "name": "Grace of Enhancement",
             "category": "Passive",
-            "level": 16,
+            "level": 17,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
             "equip": false,
             "acquired": true
@@ -2463,7 +2572,7 @@
             "id": 15160000,
             "name": "Steel Barrier",
             "category": "Dp",
-            "level": 16,
+            "level": 20,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_016.png",
             "equip": true,
             "acquired": true
@@ -2585,7 +2694,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-16T05:19:08.319Z"
+        "updatedAt": "2026-12-16T20:29:51.527Z"
       },
       "energy": {
         "value": 290,
@@ -7643,10 +7752,10 @@
           },
           {
             "id": 18160000,
-            "name": "Sprint Mantra",
+            "name": "Tempest's Call",
             "category": "Dp",
             "level": 10,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_016.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_026.png",
             "equip": true,
             "acquired": true
           },
@@ -7749,7 +7858,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-16T05:19:36.800Z"
+        "updatedAt": "2026-12-16T20:30:14.805Z"
       },
       "energy": {
         "value": 425,
