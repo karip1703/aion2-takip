@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-15T09:01:24.479Z",
+  "lastFetch": "2026-12-16T05:20:04.665Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3587,
-        "combatPower": 275064,
+        "combatPower": 274888,
         "race": "Elyos",
         "title": "Banner of the Vanguard",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -1510,7 +1510,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "76.7",
+              "soulBind": "39.3",
               "main": [
                 {
                   "name": "Defense",
@@ -1530,21 +1530,19 @@
                   "name": "Attack increase",
                   "value": "1.4%",
                   "added": false
+                },
+                {
+                  "name": "Accuracy",
+                  "value": "30",
+                  "added": false
+                },
+                {
+                  "name": "Critical Damage Defense",
+                  "value": "193",
+                  "added": false
                 }
               ],
               "subSkills": [
-                {
-                  "name": "Vitality Evaporation",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_008.png",
-                  "added": false
-                },
-                {
-                  "name": "Revitalization Contract",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
-                  "added": false
-                },
                 {
                   "name": "Fire Mark",
                   "level": 1,
@@ -2438,7 +2436,7 @@
             "id": 15790000,
             "name": "Revitalization Contract",
             "category": "Passive",
-            "level": 16,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
             "equip": false,
             "acquired": true
@@ -2447,7 +2445,7 @@
             "id": 15800000,
             "name": "Vitality Evaporation",
             "category": "Passive",
-            "level": 17,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_008.png",
             "equip": false,
             "acquired": true
@@ -2587,7 +2585,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-15T09:00:36.212Z"
+        "updatedAt": "2026-12-16T05:19:08.319Z"
       },
       "energy": {
         "value": 290,
@@ -5384,7 +5382,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 125962,
+        "combatPower": 127682,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7647,7 +7645,7 @@
             "id": 18160000,
             "name": "Sprint Mantra",
             "category": "Dp",
-            "level": 15,
+            "level": 10,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_016.png",
             "equip": true,
             "acquired": true
@@ -7701,7 +7699,7 @@
             "id": 18250000,
             "name": "Power of the Storm",
             "category": "Dp",
-            "level": 16,
+            "level": 20,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_025.png",
             "equip": true,
             "acquired": true
@@ -7751,7 +7749,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-15T09:00:59.444Z"
+        "updatedAt": "2026-12-16T05:19:36.800Z"
       },
       "energy": {
         "value": 425,
