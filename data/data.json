@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-17T10:40:21.497Z",
+  "lastFetch": "2026-12-17T17:24:51.523Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3682,
-        "combatPower": 283302,
+        "itemLevel": 3694,
+        "combatPower": 284543,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -881,6 +881,95 @@
           {
             "slot": "Earring 1",
             "slotPos": 11,
+            "id": 310230097,
+            "name": "Afflicted Bakarma Earrings",
+            "grade": "Unique",
+            "enchant": 15,
+            "exceed": 5,
+            "itemLevel": 98,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
+            "detail": {
+              "category": "Earrings",
+              "equipLevel": 45,
+              "maxEnchant": 15,
+              "maxExceed": 5,
+              "soulBind": "30.8",
+              "main": [
+                {
+                  "name": "Attack",
+                  "value": "126",
+                  "extra": "82",
+                  "min": null
+                },
+                {
+                  "name": "Defense",
+                  "value": "303",
+                  "extra": "209",
+                  "min": null
+                }
+              ],
+              "sub": [
+                {
+                  "name": "Attack",
+                  "value": "23",
+                  "added": false
+                },
+                {
+                  "name": "Critical Hit",
+                  "value": "35",
+                  "added": false
+                },
+                {
+                  "name": "Accuracy",
+                  "value": "47",
+                  "added": false
+                }
+              ],
+              "subSkills": [
+                {
+                  "name": "Robe of Earth",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_006.png",
+                  "added": false
+                }
+              ],
+              "subSkillMax": 4,
+              "desc": null,
+              "set": null,
+              "magicSlots": 4,
+              "magicStones": [
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "+7",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
+                },
+                {
+                  "name": "MP",
+                  "value": "+30",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
+                },
+                {
+                  "name": "Attack",
+                  "value": "+10",
+                  "grade": "Unique",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
+                },
+                {
+                  "name": "Evasion Bonus",
+                  "value": "+10",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
+                }
+              ],
+              "godSlots": 0,
+              "godStones": []
+            }
+          },
+          {
+            "slot": "Earring 2",
+            "slotPos": 12,
             "id": 310230053,
             "name": "Enraged Kromede Earrings",
             "grade": "Unique",
@@ -960,95 +1049,6 @@
                   "name": "Attack",
                   "value": "+10",
                   "grade": "Unique",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
-                }
-              ],
-              "godSlots": 0,
-              "godStones": []
-            }
-          },
-          {
-            "slot": "Earring 2",
-            "slotPos": 12,
-            "id": 310230053,
-            "name": "Enraged Kromede Earrings",
-            "grade": "Unique",
-            "enchant": 15,
-            "exceed": 5,
-            "itemLevel": 86,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
-            "detail": {
-              "category": "Earrings",
-              "equipLevel": 45,
-              "maxEnchant": 15,
-              "maxExceed": 5,
-              "soulBind": "40.3",
-              "main": [
-                {
-                  "name": "Attack",
-                  "value": "111",
-                  "extra": "72",
-                  "min": null
-                },
-                {
-                  "name": "Defense",
-                  "value": "265",
-                  "extra": "184",
-                  "min": null
-                }
-              ],
-              "sub": [
-                {
-                  "name": "Attack",
-                  "value": "23",
-                  "added": false
-                },
-                {
-                  "name": "Critical Hit",
-                  "value": "35",
-                  "added": false
-                },
-                {
-                  "name": "Accuracy",
-                  "value": "47",
-                  "added": false
-                }
-              ],
-              "subSkills": [
-                {
-                  "name": "Robe of Earth",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_006.png",
-                  "added": false
-                }
-              ],
-              "subSkillMax": 4,
-              "desc": null,
-              "set": null,
-              "magicSlots": 4,
-              "magicStones": [
-                {
-                  "name": "Accuracy Bonus",
-                  "value": "+7",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
-                },
-                {
-                  "name": "HP",
-                  "value": "+100",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
-                },
-                {
-                  "name": "Critical Hit",
-                  "value": "+15",
-                  "grade": "Unique",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
-                },
-                {
-                  "name": "Evasion Bonus",
-                  "value": "+7",
-                  "grade": "Rare",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_003.png"
                 }
               ],
@@ -2692,7 +2692,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-17T10:39:26.867Z"
+        "updatedAt": "2026-12-17T17:23:53.950Z"
       },
       "energy": {
         "value": 290,
