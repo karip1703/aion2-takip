@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-17T23:13:51.785Z",
+  "lastFetch": "2026-12-18T17:00:19.893Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3782,
-        "combatPower": 290133,
+        "combatPower": 291968,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -2712,7 +2712,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-17T23:12:59.471Z"
+        "updatedAt": "2026-12-18T16:59:28.701Z"
       },
       "energy": {
         "value": 290,
@@ -3044,7 +3044,7 @@
         "class": "Gladiator",
         "level": 45,
         "itemLevel": 2349,
-        "combatPower": 126249,
+        "combatPower": 126453,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -5492,7 +5492,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-15T09:00:47.041Z"
+        "updatedAt": "2026-12-18T16:59:41.669Z"
       },
       "energy": null,
       "ref": {
@@ -5509,7 +5509,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 127682,
+        "combatPower": 127942,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7876,7 +7876,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-16T20:30:14.805Z"
+        "updatedAt": "2026-12-18T16:59:54.748Z"
       },
       "energy": {
         "value": 425,
