@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-18T17:00:19.893Z",
+  "lastFetch": "2026-12-18T23:13:31.269Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3782,
-        "combatPower": 291968,
+        "combatPower": 294315,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -449,7 +449,7 @@
               "equipLevel": 45,
               "maxEnchant": 20,
               "maxExceed": 5,
-              "soulBind": "43.2",
+              "soulBind": "89.7",
               "main": [
                 {
                   "name": "Defense",
@@ -467,18 +467,28 @@
               "sub": [
                 {
                   "name": "Damage Boost",
-                  "value": "6.5%",
+                  "value": "7.5%",
                   "added": false
                 },
                 {
                   "name": "Attack",
-                  "value": "26",
+                  "value": "37",
                   "added": false
                 },
                 {
-                  "name": "Critical Hit",
-                  "value": "40",
+                  "name": "Weapon Damage Tolerance",
+                  "value": "11.8%",
                   "added": false
+                },
+                {
+                  "name": "Status Effect Resist",
+                  "value": "9%",
+                  "added": false
+                },
+                {
+                  "name": "Evasion",
+                  "value": "35",
+                  "added": true
                 }
               ],
               "subSkills": [
@@ -486,12 +496,6 @@
                   "name": "Grace of Enhancement",
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
-                  "added": false
-                },
-                {
-                  "name": "Revitalization Contract",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
                   "added": false
                 }
               ],
@@ -2563,7 +2567,7 @@
             "id": 15790000,
             "name": "Revitalization Contract",
             "category": "Passive",
-            "level": 19,
+            "level": 18,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
             "equip": false,
             "acquired": true
@@ -2712,7 +2716,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-18T16:59:28.701Z"
+        "updatedAt": "2026-12-18T23:12:40.920Z"
       },
       "energy": {
         "value": 290,
@@ -3043,8 +3047,8 @@
       "game": {
         "class": "Gladiator",
         "level": 45,
-        "itemLevel": 2349,
-        "combatPower": 126453,
+        "itemLevel": 2361,
+        "combatPower": 127596,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -3871,7 +3875,7 @@
             "id": 310230053,
             "name": "Enraged Kromede Earrings",
             "grade": "Unique",
-            "enchant": 5,
+            "enchant": 8,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
@@ -3885,13 +3889,13 @@
                 {
                   "name": "Attack",
                   "value": "111",
-                  "extra": "22",
+                  "extra": "37",
                   "min": null
                 },
                 {
                   "name": "Defense",
                   "value": "265",
-                  "extra": "60",
+                  "extra": "96",
                   "min": null
                 }
               ],
@@ -3958,7 +3962,7 @@
             "id": 310230053,
             "name": "Enraged Kromede Earrings",
             "grade": "Unique",
-            "enchant": 5,
+            "enchant": 7,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
@@ -3972,13 +3976,13 @@
                 {
                   "name": "Attack",
                   "value": "111",
-                  "extra": "22",
+                  "extra": "32",
                   "min": null
                 },
                 {
                   "name": "Defense",
                   "value": "265",
-                  "extra": "60",
+                  "extra": "84",
                   "min": null
                 }
               ],
@@ -4047,7 +4051,7 @@
             "id": 310330053,
             "name": "Enraged Kromede Ring",
             "grade": "Unique",
-            "enchant": 5,
+            "enchant": 6,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
@@ -4061,13 +4065,13 @@
                 {
                   "name": "Attack",
                   "value": "88",
-                  "extra": "22",
+                  "extra": "27",
                   "min": null
                 },
                 {
                   "name": "Defense",
                   "value": "212",
-                  "extra": "60",
+                  "extra": "72",
                   "min": null
                 }
               ],
@@ -5379,7 +5383,7 @@
             "id": 11250000,
             "name": "Zikel's Blessing",
             "category": "Dp",
-            "level": 10,
+            "level": 11,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_040.png",
             "equip": true,
             "acquired": true
@@ -5492,7 +5496,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-18T16:59:41.669Z"
+        "updatedAt": "2026-12-18T23:12:55.209Z"
       },
       "energy": null,
       "ref": {
@@ -5509,7 +5513,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2140,
-        "combatPower": 127942,
+        "combatPower": 127948,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7876,7 +7880,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-18T16:59:54.748Z"
+        "updatedAt": "2026-12-18T23:13:08.285Z"
       },
       "energy": {
         "value": 425,
