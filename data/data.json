@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-18T23:13:31.269Z",
+  "lastFetch": "2026-12-19T09:43:37.742Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3782,
-        "combatPower": 294315,
+        "itemLevel": 3791,
+        "combatPower": 295321,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -820,7 +820,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "100",
+              "soulBind": "87.5",
               "main": [
                 {
                   "name": "Attack",
@@ -850,6 +850,11 @@
                   "name": "Combat Speed",
                   "value": "4.4%",
                   "added": false
+                },
+                {
+                  "name": "Defense",
+                  "value": "343",
+                  "added": true
                 }
               ],
               "subSkills": [
@@ -2716,7 +2721,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-18T23:12:40.920Z"
+        "updatedAt": "2026-12-19T09:42:43.897Z"
       },
       "energy": {
         "value": 290,
