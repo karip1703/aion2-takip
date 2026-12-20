@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-20T09:48:22.701Z",
+  "lastFetch": "2026-12-20T16:26:57.060Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3849,
-        "combatPower": 288126,
+        "itemLevel": 3859,
+        "combatPower": 297483,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -271,7 +271,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "62.8",
+              "soulBind": "56.3",
               "main": [
                 {
                   "name": "Defense",
@@ -298,8 +298,8 @@
                   "added": false
                 },
                 {
-                  "name": "Critical Hit",
-                  "value": "31",
+                  "name": "Front Defense",
+                  "value": "226",
                   "added": false
                 }
               ],
@@ -466,7 +466,7 @@
               "equipLevel": 45,
               "maxEnchant": 20,
               "maxExceed": 5,
-              "soulBind": "69.2",
+              "soulBind": "76.9",
               "main": [
                 {
                   "name": "Defense",
@@ -508,8 +508,8 @@
                   "added": false
                 },
                 {
-                  "name": "MP",
-                  "value": "121",
+                  "name": "Constitution",
+                  "value": "31",
                   "added": true
                 }
               ],
@@ -1623,13 +1623,13 @@
           {
             "slot": "Amulet",
             "slotPos": 22,
-            "id": 311030002,
-            "name": "Fierce Battle Amulet",
+            "id": 311030001,
+            "name": "Revelation Amulet",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 10,
             "exceed": 0,
             "itemLevel": 65,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_EB_EmblemD_MI_abyssshop_L_u_003.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
             "detail": {
               "category": "Amulet",
               "equipLevel": 1,
@@ -1640,18 +1640,18 @@
                 {
                   "name": "Penetration",
                   "value": "700",
-                  "extra": null,
+                  "extra": "300",
                   "min": null
                 },
                 {
                   "name": "Power Shard Damage Bonus",
                   "value": "40",
-                  "extra": null,
+                  "extra": "30",
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Boost",
-                  "value": "20%",
+                  "name": "Weapon Damage Boost",
+                  "value": "10%",
                   "extra": "0%",
                   "min": null
                 },
@@ -1665,7 +1665,7 @@
               "sub": [],
               "subSkills": [],
               "subSkillMax": 0,
-              "desc": "An amulet bestowed only upon conquerors forged in the heart of fierce battle.\nCan be enhanced with Amulet Enhance Scrolls acquired through Abyss Shop.",
+              "desc": "An amulet attainable only by those who have truly understood the revelation.\nCan be enhanced with Amulet Enhance Scrolls acquired through Monolith Resonance.",
               "set": null,
               "magicSlots": 0,
               "magicStones": [],
@@ -2638,18 +2638,18 @@
             "id": 15140000,
             "name": "Curse: Tree",
             "category": "Dp",
-            "level": 0,
+            "level": 20,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_014.png",
-            "equip": false,
+            "equip": true,
             "acquired": true
           },
           {
             "id": 15230000,
             "name": "Arctic Armor",
             "category": "Dp",
-            "level": 20,
+            "level": 0,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_021.png",
-            "equip": true,
+            "equip": false,
             "acquired": true
           },
           {
@@ -2726,15 +2726,15 @@
           }
         ],
         "pet": {
-          "name": "Duduka Worker",
+          "name": "Manduri Trebuchet Worker",
           "level": 3,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Duduka_01.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_ManduriRng_01.png"
         },
         "wing": {
-          "name": "Talisra Wings",
+          "name": "Abyssal Waves Wings",
           "grade": "Unique",
           "enchant": 0,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_011.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
         "wingSkin": {
           "name": "Abyssal Waves Wings",
@@ -2742,7 +2742,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-20T09:47:32.273Z"
+        "updatedAt": "2026-12-20T16:26:05.914Z"
       },
       "energy": {
         "value": 290,
@@ -3074,7 +3074,7 @@
         "class": "Gladiator",
         "level": 45,
         "itemLevel": 2361,
-        "combatPower": 127596,
+        "combatPower": 127598,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -5522,7 +5522,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-18T23:12:55.209Z"
+        "updatedAt": "2026-12-20T16:26:18.844Z"
       },
       "energy": null,
       "ref": {
@@ -5539,7 +5539,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2435,
-        "combatPower": 135862,
+        "combatPower": 136262,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -7971,7 +7971,7 @@
             "id": 18160000,
             "name": "Tempest's Call",
             "category": "Dp",
-            "level": 11,
+            "level": 12,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_026.png",
             "equip": true,
             "acquired": true
@@ -8075,7 +8075,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-20T09:47:57.300Z"
+        "updatedAt": "2026-12-20T16:26:31.517Z"
       },
       "energy": {
         "value": 425,
