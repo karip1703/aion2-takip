@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-20T16:26:57.060Z",
+  "lastFetch": "2026-12-20T22:56:27.600Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3859,
-        "combatPower": 297483,
+        "combatPower": 297485,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -271,7 +271,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "56.3",
+              "soulBind": "64",
               "main": [
                 {
                   "name": "Defense",
@@ -299,7 +299,7 @@
                 },
                 {
                   "name": "Front Defense",
-                  "value": "226",
+                  "value": "239",
                   "added": false
                 }
               ],
@@ -2742,7 +2742,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-20T16:26:05.914Z"
+        "updatedAt": "2026-12-20T22:55:32.059Z"
       },
       "energy": {
         "value": 290,
@@ -3073,8 +3073,8 @@
       "game": {
         "class": "Gladiator",
         "level": 45,
-        "itemLevel": 2361,
-        "combatPower": 127598,
+        "itemLevel": 2436,
+        "combatPower": 128598,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -3279,7 +3279,7 @@
             "id": 210330053,
             "name": "Nuakum Helm",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
@@ -3293,13 +3293,13 @@
                 {
                   "name": "Defense",
                   "value": "477",
-                  "extra": null,
+                  "extra": "125",
                   "min": null
                 },
                 {
                   "name": "HP",
                   "value": "215",
-                  "extra": null,
+                  "extra": "100",
                   "min": null
                 }
               ],
@@ -3368,7 +3368,7 @@
             "id": 210430053,
             "name": "Nuakum Pauldrons",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
@@ -3382,13 +3382,13 @@
                 {
                   "name": "Defense",
                   "value": "477",
-                  "extra": null,
+                  "extra": "125",
                   "min": null
                 },
                 {
                   "name": "HP",
                   "value": "215",
-                  "extra": null,
+                  "extra": "100",
                   "min": null
                 }
               ],
@@ -3455,7 +3455,7 @@
             "id": 210130053,
             "name": "Nuakum Breastplate",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
@@ -3469,13 +3469,13 @@
                 {
                   "name": "Defense",
                   "value": "637",
-                  "extra": null,
+                  "extra": "125",
                   "min": null
                 },
                 {
                   "name": "HP",
                   "value": "344",
-                  "extra": null,
+                  "extra": "100",
                   "min": null
                 }
               ],
@@ -3544,7 +3544,7 @@
             "id": 210230053,
             "name": "Nuakum Greaves",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
@@ -3558,13 +3558,13 @@
                 {
                   "name": "Defense",
                   "value": "531",
-                  "extra": null,
+                  "extra": "125",
                   "min": null
                 },
                 {
                   "name": "HP",
                   "value": "258",
-                  "extra": null,
+                  "extra": "100",
                   "min": null
                 }
               ],
@@ -3633,7 +3633,7 @@
             "id": 210530053,
             "name": "Nuakum Gloves",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
@@ -3647,13 +3647,13 @@
                 {
                   "name": "Defense",
                   "value": "424",
-                  "extra": null,
+                  "extra": "125",
                   "min": null
                 },
                 {
                   "name": "HP",
                   "value": "172",
-                  "extra": null,
+                  "extra": "100",
                   "min": null
                 }
               ],
@@ -3722,7 +3722,7 @@
             "id": 210630053,
             "name": "Nuakum Boots",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
@@ -3736,13 +3736,13 @@
                 {
                   "name": "Defense",
                   "value": "424",
-                  "extra": null,
+                  "extra": "125",
                   "min": null
                 },
                 {
                   "name": "HP",
                   "value": "172",
-                  "extra": null,
+                  "extra": "100",
                   "min": null
                 }
               ],
@@ -4473,7 +4473,7 @@
             "id": 210730053,
             "name": "Nuakum Cloak",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 86,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
@@ -4487,13 +4487,13 @@
                 {
                   "name": "Defense",
                   "value": "424",
-                  "extra": null,
+                  "extra": "125",
                   "min": null
                 },
                 {
                   "name": "HP",
                   "value": "172",
-                  "extra": null,
+                  "extra": "100",
                   "min": null
                 }
               ],
@@ -4830,23 +4830,23 @@
           {
             "slot": "Arcana 2",
             "slotPos": 42,
-            "id": 810240001,
+            "id": 810230001,
             "name": "Parchment of Vigor",
-            "grade": "Legend",
+            "grade": "Unique",
             "enchant": 0,
             "exceed": 0,
-            "itemLevel": 60,
+            "itemLevel": 80,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
             "detail": {
               "category": "Parchment",
               "equipLevel": 45,
-              "maxEnchant": 4,
+              "maxEnchant": 5,
               "maxExceed": null,
               "soulBind": "100",
               "main": [
                 {
                   "name": "Life [Yustiel]",
-                  "value": "16",
+                  "value": "20",
                   "extra": null,
                   "min": null
                 }
@@ -4860,9 +4860,9 @@
                   "added": false
                 },
                 {
-                  "name": "Aerial Snare",
+                  "name": "Ankle Slice",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_020.png",
                   "added": false
                 },
                 {
@@ -4870,9 +4870,15 @@
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
                   "added": false
+                },
+                {
+                  "name": "Aerial Snare",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
+                  "added": false
                 }
               ],
-              "subSkillMax": 3,
+              "subSkillMax": 4,
               "desc": null,
               "set": {
                 "name": "Primal Vigor",
@@ -5097,23 +5103,23 @@
           {
             "slot": "Arcana 5",
             "slotPos": 45,
-            "id": 810540001,
+            "id": 810530001,
             "name": "Mirror of Vigor",
-            "grade": "Legend",
+            "grade": "Unique",
             "enchant": 0,
             "exceed": 0,
-            "itemLevel": 60,
+            "itemLevel": 80,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_PveSet2.png",
             "detail": {
               "category": "Mirror",
               "equipLevel": 45,
-              "maxEnchant": 4,
+              "maxEnchant": 5,
               "maxExceed": null,
               "soulBind": "100",
               "main": [
                 {
                   "name": "Illusion [Kaisinel]",
-                  "value": "16",
+                  "value": "20",
                   "extra": null,
                   "min": null
                 }
@@ -5121,15 +5127,21 @@
               "sub": [],
               "subSkills": [
                 {
-                  "name": "Protection Armor",
+                  "name": "Impact Hit",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_002.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
                   "added": false
                 },
                 {
-                  "name": "Murderous Burst",
+                  "name": "Experienced Counterstrike",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_010.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
+                  "added": false
+                },
+                {
+                  "name": "Protection Armor",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_002.png",
                   "added": false
                 },
                 {
@@ -5139,7 +5151,7 @@
                   "added": false
                 }
               ],
-              "subSkillMax": 3,
+              "subSkillMax": 4,
               "desc": null,
               "set": {
                 "name": "Primal Vigor",
@@ -5247,7 +5259,7 @@
             "id": 11200000,
             "name": "Ankle Slice",
             "category": "Active",
-            "level": 3,
+            "level": 4,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_020.png",
             "equip": true,
             "acquired": true
@@ -5346,7 +5358,7 @@
             "id": 11760000,
             "name": "Impact Hit",
             "category": "Passive",
-            "level": 15,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
             "equip": false,
             "acquired": true
@@ -5364,7 +5376,7 @@
             "id": 11780000,
             "name": "Experienced Counterstrike",
             "category": "Passive",
-            "level": 15,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_008.png",
             "equip": false,
             "acquired": true
@@ -5382,7 +5394,7 @@
             "id": 11800000,
             "name": "Murderous Burst",
             "category": "Passive",
-            "level": 15,
+            "level": 14,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_010.png",
             "equip": false,
             "acquired": true
@@ -5522,7 +5534,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-20T16:26:18.844Z"
+        "updatedAt": "2026-12-20T22:55:45.584Z"
       },
       "energy": null,
       "ref": {
