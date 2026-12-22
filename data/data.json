@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-22T10:54:22.693Z",
+  "lastFetch": "2026-12-22T18:26:34.007Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3859,
-        "combatPower": 298035,
+        "combatPower": 301627,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -930,7 +930,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "35",
+              "soulBind": "100",
               "main": [
                 {
                   "name": "Attack",
@@ -948,17 +948,17 @@
               "sub": [
                 {
                   "name": "Attack",
-                  "value": "23",
+                  "value": "33",
                   "added": false
                 },
                 {
                   "name": "Precision",
-                  "value": "8",
+                  "value": "16",
                   "added": false
                 },
                 {
-                  "name": "Accuracy",
-                  "value": "49",
+                  "name": "Might",
+                  "value": "16",
                   "added": false
                 }
               ],
@@ -968,6 +968,12 @@
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
                   "added": false
+                },
+                {
+                  "name": "Grace of Resistance",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_038.png",
+                  "added": true
                 }
               ],
               "subSkillMax": 4,
@@ -1019,7 +1025,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "74.3",
+              "soulBind": "100",
               "main": [
                 {
                   "name": "Attack",
@@ -1037,7 +1043,7 @@
               "sub": [
                 {
                   "name": "Attack",
-                  "value": "32",
+                  "value": "33",
                   "added": false
                 },
                 {
@@ -1046,9 +1052,14 @@
                   "added": false
                 },
                 {
-                  "name": "Accuracy",
-                  "value": "47",
+                  "name": "Move Speed",
+                  "value": "6.5%",
                   "added": false
+                },
+                {
+                  "name": "MP",
+                  "value": "129",
+                  "added": true
                 }
               ],
               "subSkills": [
@@ -2567,7 +2578,7 @@
             "id": 15770000,
             "name": "Grace of Resistance",
             "category": "Passive",
-            "level": 17,
+            "level": 18,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_038.png",
             "equip": false,
             "acquired": true
@@ -2743,7 +2754,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-22T10:53:29.877Z"
+        "updatedAt": "2026-12-22T18:25:41.112Z"
       },
       "energy": {
         "value": 290,
@@ -5570,7 +5581,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2449,
-        "combatPower": 139403,
+        "combatPower": 139432,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -8083,7 +8094,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-22T10:53:56.263Z"
+        "updatedAt": "2026-12-22T18:26:07.816Z"
       },
       "energy": {
         "value": 425,
