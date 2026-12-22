@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-21T20:31:00.511Z",
+  "lastFetch": "2026-12-22T10:54:22.693Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -38,7 +38,7 @@
         "itemLevel": 3859,
         "combatPower": 298035,
         "race": "Elyos",
-        "title": "Nightmare [Season 1] Diamond",
+        "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
         "gear": [
           {
@@ -2743,7 +2743,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-21T20:30:06.490Z"
+        "updatedAt": "2026-12-22T10:53:29.877Z"
       },
       "energy": {
         "value": 290,
@@ -3074,8 +3074,8 @@
       "game": {
         "class": "Gladiator",
         "level": 45,
-        "itemLevel": 2436,
-        "combatPower": 128598,
+        "itemLevel": 2502,
+        "combatPower": 128197,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -4796,11 +4796,11 @@
                   },
                   {
                     "name": "Compass of Vigor",
-                    "equipped": true
+                    "equipped": false
                   },
                   {
                     "name": "Bell of Vigor",
-                    "equipped": false
+                    "equipped": true
                   },
                   {
                     "name": "Mirror of Vigor",
@@ -4834,7 +4834,7 @@
             "id": 810230001,
             "name": "Parchment of Vigor",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 1,
             "exceed": 0,
             "itemLevel": 80,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
@@ -4848,12 +4848,18 @@
                 {
                   "name": "Life [Yustiel]",
                   "value": "20",
-                  "extra": null,
+                  "extra": "1",
                   "min": null
                 }
               ],
               "sub": [],
               "subSkills": [
+                {
+                  "name": "Keen Strike",
+                  "level": 2,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_002.png",
+                  "added": false
+                },
                 {
                   "name": "Ruinous Blow",
                   "level": 1,
@@ -4861,21 +4867,15 @@
                   "added": false
                 },
                 {
-                  "name": "Ankle Slice",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_020.png",
-                  "added": false
-                },
-                {
-                  "name": "Overhead Slam",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
-                  "added": false
-                },
-                {
                   "name": "Aerial Snare",
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
+                  "added": false
+                },
+                {
+                  "name": "Leaping Slam",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_019.png",
                   "added": false
                 }
               ],
@@ -4895,11 +4895,11 @@
                   },
                   {
                     "name": "Compass of Vigor",
-                    "equipped": true
+                    "equipped": false
                   },
                   {
                     "name": "Bell of Vigor",
-                    "equipped": false
+                    "equipped": true
                   },
                   {
                     "name": "Mirror of Vigor",
@@ -4930,130 +4930,55 @@
           {
             "slot": "Arcana 3",
             "slotPos": 43,
-            "id": 810350001,
-            "name": "Compass of Vigor",
-            "grade": "Rare",
+            "id": 810330002,
+            "name": "Compass of Magic",
+            "grade": "Unique",
             "enchant": 0,
             "exceed": 0,
-            "itemLevel": 40,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
+            "itemLevel": 80,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_DefenceSet2.png",
             "detail": {
               "category": "Compass",
               "equipLevel": 45,
-              "maxEnchant": 3,
+              "maxEnchant": 5,
               "maxExceed": null,
               "soulBind": "100",
               "main": [
                 {
-                  "name": "Freedom [Vaizel]",
-                  "value": "12",
+                  "name": "Death [Triniel]",
+                  "value": "20",
                   "extra": null,
                   "min": null
                 }
               ],
               "sub": [],
               "subSkills": [
-                {
-                  "name": "Sword Aura Rampage",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
-                  "added": false
-                },
                 {
                   "name": "Defiance",
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
                   "added": false
-                }
-              ],
-              "subSkillMax": 2,
-              "desc": null,
-              "set": {
-                "name": "Primal Vigor",
-                "equipped": 4,
-                "items": [
-                  {
-                    "name": "Chalice of Vigor",
-                    "equipped": true
-                  },
-                  {
-                    "name": "Parchment of Vigor",
-                    "equipped": true
-                  },
-                  {
-                    "name": "Compass of Vigor",
-                    "equipped": true
-                  },
-                  {
-                    "name": "Bell of Vigor",
-                    "equipped": false
-                  },
-                  {
-                    "name": "Mirror of Vigor",
-                    "equipped": true
-                  }
-                ],
-                "bonuses": [
-                  {
-                    "degree": 2,
-                    "text": [
-                      "+60 PvE Attack when HP is 70% or more"
-                    ]
-                  },
-                  {
-                    "degree": 4,
-                    "text": [
-                      "+150 PvE Attack when HP is 70% or more"
-                    ]
-                  }
-                ]
-              },
-              "magicSlots": 0,
-              "magicStones": [],
-              "godSlots": 0,
-              "godStones": []
-            }
-          },
-          {
-            "slot": "Arcana 4",
-            "slotPos": 44,
-            "id": 810450002,
-            "name": "Bell of Magic",
-            "grade": "Rare",
-            "enchant": 0,
-            "exceed": 0,
-            "itemLevel": 40,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
-            "detail": {
-              "category": "Bell",
-              "equipLevel": 45,
-              "maxEnchant": 3,
-              "maxExceed": null,
-              "soulBind": "100",
-              "main": [
+                },
                 {
-                  "name": "Destruction [Zikel]",
-                  "value": "12",
-                  "extra": null,
-                  "min": null
-                }
-              ],
-              "sub": [],
-              "subSkills": [
-                {
-                  "name": "Survival Willpower",
+                  "name": "Crushing Wave",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_005.png",
                   "added": false
                 },
                 {
-                  "name": "Destructive Impulse",
+                  "name": "Rending Blow",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
+                  "added": false
+                },
+                {
+                  "name": "Mocking Blade",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_028.png",
                   "added": false
                 }
               ],
-              "subSkillMax": 2,
+              "subSkillMax": 4,
               "desc": null,
               "set": {
                 "name": "Magic Armor",
@@ -5069,11 +4994,11 @@
                   },
                   {
                     "name": "Compass of Magic",
-                    "equipped": false
+                    "equipped": true
                   },
                   {
                     "name": "Bell of Magic",
-                    "equipped": true
+                    "equipped": false
                   },
                   {
                     "name": "Mirror of Magic",
@@ -5091,6 +5016,99 @@
                     "degree": 4,
                     "text": [
                       "+1,000 PvE Defense when MP is 50% or more"
+                    ]
+                  }
+                ]
+              },
+              "magicSlots": 0,
+              "magicStones": [],
+              "godSlots": 0,
+              "godStones": []
+            }
+          },
+          {
+            "slot": "Arcana 4",
+            "slotPos": 44,
+            "id": 810440001,
+            "name": "Bell of Vigor",
+            "grade": "Legend",
+            "enchant": 0,
+            "exceed": 0,
+            "itemLevel": 60,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet2.png",
+            "detail": {
+              "category": "Bell",
+              "equipLevel": 45,
+              "maxEnchant": 4,
+              "maxExceed": null,
+              "soulBind": "100",
+              "main": [
+                {
+                  "name": "Justice [Nezekan]",
+                  "value": "16",
+                  "extra": null,
+                  "min": null
+                }
+              ],
+              "sub": [],
+              "subSkills": [
+                {
+                  "name": "Destructive Impulse",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
+                  "added": false
+                },
+                {
+                  "name": "Survival Willpower",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
+                  "added": false
+                },
+                {
+                  "name": "Attack Preparation",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
+                  "added": false
+                }
+              ],
+              "subSkillMax": 3,
+              "desc": null,
+              "set": {
+                "name": "Primal Vigor",
+                "equipped": 4,
+                "items": [
+                  {
+                    "name": "Chalice of Vigor",
+                    "equipped": true
+                  },
+                  {
+                    "name": "Parchment of Vigor",
+                    "equipped": true
+                  },
+                  {
+                    "name": "Compass of Vigor",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Bell of Vigor",
+                    "equipped": true
+                  },
+                  {
+                    "name": "Mirror of Vigor",
+                    "equipped": true
+                  }
+                ],
+                "bonuses": [
+                  {
+                    "degree": 2,
+                    "text": [
+                      "+60 PvE Attack when HP is 70% or more"
+                    ]
+                  },
+                  {
+                    "degree": 4,
+                    "text": [
+                      "+150 PvE Attack when HP is 70% or more"
                     ]
                   }
                 ]
@@ -5168,11 +5186,11 @@
                   },
                   {
                     "name": "Compass of Vigor",
-                    "equipped": true
+                    "equipped": false
                   },
                   {
                     "name": "Bell of Vigor",
-                    "equipped": false
+                    "equipped": true
                   },
                   {
                     "name": "Mirror of Vigor",
@@ -5206,7 +5224,7 @@
             "id": 11020000,
             "name": "Keen Strike",
             "category": "Active",
-            "level": 14,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_002.png",
             "equip": true,
             "acquired": true
@@ -5215,7 +5233,7 @@
             "id": 11010000,
             "name": "Rending Blow",
             "category": "Active",
-            "level": 13,
+            "level": 14,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
             "equip": true,
             "acquired": true
@@ -5224,7 +5242,7 @@
             "id": 11190000,
             "name": "Leaping Slam",
             "category": "Active",
-            "level": 12,
+            "level": 13,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_019.png",
             "equip": true,
             "acquired": true
@@ -5233,7 +5251,7 @@
             "id": 11290000,
             "name": "Mocking Blade",
             "category": "Active",
-            "level": 12,
+            "level": 13,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_028.png",
             "equip": true,
             "acquired": true
@@ -5242,7 +5260,7 @@
             "id": 11170000,
             "name": "Overhead Slam",
             "category": "Active",
-            "level": 16,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
             "equip": true,
             "acquired": true
@@ -5251,7 +5269,7 @@
             "id": 11280000,
             "name": "Sword Aura Rampage",
             "category": "Active",
-            "level": 16,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
             "equip": true,
             "acquired": true
@@ -5260,7 +5278,7 @@
             "id": 11200000,
             "name": "Ankle Slice",
             "category": "Active",
-            "level": 4,
+            "level": 3,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_020.png",
             "equip": true,
             "acquired": true
@@ -5269,7 +5287,7 @@
             "id": 11050000,
             "name": "Crushing Wave",
             "category": "Active",
-            "level": 2,
+            "level": 3,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_005.png",
             "equip": true,
             "acquired": true
@@ -5350,7 +5368,7 @@
             "id": 11750000,
             "name": "Attack Preparation",
             "category": "Passive",
-            "level": 15,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
             "equip": false,
             "acquired": true
@@ -5535,7 +5553,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-20T22:55:45.584Z"
+        "updatedAt": "2026-12-22T10:53:42.971Z"
       },
       "energy": null,
       "ref": {
@@ -5551,8 +5569,8 @@
       "game": {
         "class": "Chanter",
         "level": 45,
-        "itemLevel": 2435,
-        "combatPower": 136266,
+        "itemLevel": 2449,
+        "combatPower": 139403,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -6521,86 +6539,63 @@
           {
             "slot": "Ring 1",
             "slotPos": 13,
-            "id": 310330052,
-            "name": "Aulamus Ring",
+            "id": 310330053,
+            "name": "Enraged Kromede Ring",
             "grade": "Unique",
-            "enchant": 5,
+            "enchant": 0,
             "exceed": 0,
-            "itemLevel": 70,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0072.png",
+            "itemLevel": 86,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
             "detail": {
               "category": "Ring",
               "equipLevel": 45,
               "maxEnchant": 15,
-              "maxExceed": 3,
-              "soulBind": "11.7",
+              "maxExceed": 5,
+              "soulBind": "48.5",
               "main": [
                 {
                   "name": "Attack",
-                  "value": "72",
-                  "extra": "19",
+                  "value": "88",
+                  "extra": null,
                   "min": null
                 },
                 {
                   "name": "Defense",
-                  "value": "172",
-                  "extra": "49",
+                  "value": "212",
+                  "extra": null,
                   "min": null
                 }
               ],
               "sub": [
                 {
-                  "name": "Natural MP Regen",
-                  "value": "19",
-                  "added": false
-                },
-                {
-                  "name": "Natural HP Regen",
-                  "value": "36",
+                  "name": "HP",
+                  "value": "176",
                   "added": false
                 },
                 {
                   "name": "Defense",
-                  "value": "205",
+                  "value": "224",
                   "added": false
                 },
                 {
-                  "name": "MP",
-                  "value": "76",
+                  "name": "Intelligence",
+                  "value": "14",
                   "added": false
                 }
               ],
-              "subSkills": [],
+              "subSkills": [
+                {
+                  "name": "Spinning Strike",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_029.png",
+                  "added": false
+                }
+              ],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [
-                {
-                  "name": "MP",
-                  "value": "+40",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
-                },
-                {
-                  "name": "MP",
-                  "value": "+65",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
-                },
-                {
-                  "name": "MP",
-                  "value": "+23",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
-                },
-                {
-                  "name": "HP",
-                  "value": "+45",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png"
-                }
-              ],
+              "magicStones": [],
               "godSlots": 0,
               "godStones": []
             }
@@ -7849,7 +7844,7 @@
             "id": 18290000,
             "name": "Spinning Strike",
             "category": "Active",
-            "level": 14,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_029.png",
             "equip": true,
             "acquired": true
@@ -7984,7 +7979,7 @@
             "id": 18160000,
             "name": "Tempest's Call",
             "category": "Dp",
-            "level": 12,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_026.png",
             "equip": true,
             "acquired": true
@@ -8047,7 +8042,7 @@
             "id": 18420000,
             "name": "Guardian Blessing",
             "category": "Dp",
-            "level": 5,
+            "level": 6,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_042.png",
             "equip": true,
             "acquired": true
@@ -8088,7 +8083,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-21T20:30:30.575Z"
+        "updatedAt": "2026-12-22T10:53:56.263Z"
       },
       "energy": {
         "value": 425,
