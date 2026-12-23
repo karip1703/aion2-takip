@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-23T00:01:01.056Z",
+  "lastFetch": "2026-12-23T11:01:24.127Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3859,
-        "combatPower": 301706,
+        "combatPower": 292635,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -1633,13 +1633,13 @@
           {
             "slot": "Amulet",
             "slotPos": 22,
-            "id": 311030001,
-            "name": "Revelation Amulet",
+            "id": 311030002,
+            "name": "Fierce Battle Amulet",
             "grade": "Unique",
             "enchant": 10,
             "exceed": 0,
             "itemLevel": 65,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_EB_EmblemD_MI_abyssshop_L_u_003.png",
             "detail": {
               "category": "Amulet",
               "equipLevel": 1,
@@ -1660,8 +1660,8 @@
                   "min": null
                 },
                 {
-                  "name": "Weapon Damage Boost",
-                  "value": "10%",
+                  "name": "PvP Damage Boost",
+                  "value": "20%",
                   "extra": "0%",
                   "min": null
                 },
@@ -1675,7 +1675,7 @@
               "sub": [],
               "subSkills": [],
               "subSkillMax": 0,
-              "desc": "An amulet attainable only by those who have truly understood the revelation.\nCan be enhanced with Amulet Enhance Scrolls acquired through Monolith Resonance.",
+              "desc": "An amulet bestowed only upon conquerors forged in the heart of fierce battle.\nCan be enhanced with Amulet Enhance Scrolls acquired through Abyss Shop.",
               "set": null,
               "magicSlots": 0,
               "magicStones": [],
@@ -2741,10 +2741,10 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_ManduriRng_01.png"
         },
         "wing": {
-          "name": "Abyssal Waves Wings",
+          "name": "Talisra Wings",
           "grade": "Unique",
           "enchant": 0,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_011.png"
         },
         "wingSkin": {
           "name": "Abyssal Waves Wings",
@@ -2752,7 +2752,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-23T00:00:09.823Z"
+        "updatedAt": "2026-12-23T11:00:33.789Z"
       },
       "energy": {
         "value": 290,
