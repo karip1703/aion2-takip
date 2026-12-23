@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-22T18:26:34.007Z",
+  "lastFetch": "2026-12-23T00:01:01.056Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3859,
-        "combatPower": 301627,
+        "combatPower": 301706,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -658,7 +658,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "48.6",
+              "soulBind": "31.9",
               "main": [
                 {
                   "name": "Defense",
@@ -688,16 +688,14 @@
                   "name": "Status Effect Resist",
                   "value": "4%",
                   "added": false
-                }
-              ],
-              "subSkills": [
+                },
                 {
-                  "name": "Fire Mark",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_002.png",
+                  "name": "Natural HP Regen",
+                  "value": "30",
                   "added": false
                 }
               ],
+              "subSkills": [],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
@@ -1025,7 +1023,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "100",
+              "soulBind": "84.6",
               "main": [
                 {
                   "name": "Attack",
@@ -1057,8 +1055,8 @@
                   "added": false
                 },
                 {
-                  "name": "MP",
-                  "value": "129",
+                  "name": "Critical Hit",
+                  "value": "37",
                   "added": true
                 }
               ],
@@ -2533,7 +2531,7 @@
             "id": 15710000,
             "name": "Fire Mark",
             "category": "Passive",
-            "level": 7,
+            "level": 6,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_002.png",
             "equip": false,
             "acquired": true
@@ -2754,7 +2752,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-22T18:25:41.112Z"
+        "updatedAt": "2026-12-23T00:00:09.823Z"
       },
       "energy": {
         "value": 290,
