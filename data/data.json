@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-24T18:00:21.284Z",
+  "lastFetch": "2026-12-24T23:50:32.677Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3920,
-        "combatPower": 311462,
+        "itemLevel": 3950,
+        "combatPower": 314664,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -166,7 +166,7 @@
               "equipLevel": 45,
               "maxEnchant": 20,
               "maxExceed": 5,
-              "soulBind": "87.7",
+              "soulBind": "100",
               "main": [
                 {
                   "name": "Attack",
@@ -214,8 +214,8 @@
                   "added": false
                 },
                 {
-                  "name": "Back Attack",
-                  "value": "80",
+                  "name": "Multi-Hit Chance",
+                  "value": "8.8%",
                   "added": true
                 }
               ],
@@ -669,7 +669,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "13.2",
+              "soulBind": "18.2",
               "main": [
                 {
                   "name": "Defense",
@@ -701,8 +701,8 @@
                   "added": false
                 },
                 {
-                  "name": "Willpower",
-                  "value": "13",
+                  "name": "Natural MP Regen",
+                  "value": "16",
                   "added": false
                 }
               ],
@@ -1815,13 +1815,13 @@
           {
             "slot": "Arcana 1",
             "slotPos": 41,
-            "id": 810130001,
-            "name": "Chalice of Vigor",
+            "id": 810130006,
+            "name": "Chalice of Protection",
             "grade": "Unique",
             "enchant": 5,
             "exceed": 0,
-            "itemLevel": 80,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
+            "itemLevel": 90,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_CureSet1.png",
             "detail": {
               "category": "Chalice",
               "equipLevel": 45,
@@ -1832,7 +1832,7 @@
                 {
                   "name": "Time [Siel]",
                   "value": "20",
-                  "extra": "5",
+                  "extra": "10",
                   "min": null
                 }
               ],
@@ -1840,53 +1840,57 @@
               "subSkills": [
                 {
                   "name": "Hellfire",
-                  "level": 1,
+                  "level": 3,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_006.png",
                   "added": false
                 },
                 {
                   "name": "Wish of Concentration",
-                  "level": 3,
+                  "level": 2,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_028.png",
                   "added": false
                 },
                 {
-                  "name": "Winter's Shackles",
+                  "name": "Firestorm",
                   "level": 3,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_011.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_004.png",
                   "added": false
                 },
                 {
-                  "name": "Flame Arrow",
-                  "level": 2,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_020.png",
+                  "name": "Robe of Flame",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
                   "added": false
                 }
               ],
               "subSkillMax": 4,
               "desc": null,
               "set": {
-                "name": "Primal Vigor",
+                "name": "Protected Soul",
                 "equipped": 2,
                 "items": [
                   {
-                    "name": "Chalice of Vigor",
+                    "name": "Chalice of Protection",
                     "equipped": true
                   },
                   {
-                    "name": "Parchment of Vigor",
+                    "name": "Parchment of Protection",
                     "equipped": true
                   },
                   {
-                    "name": "Compass of Vigor",
+                    "name": "Compass of Protection",
                     "equipped": false
                   },
                   {
-                    "name": "Bell of Vigor",
+                    "name": "Bell of Protection",
                     "equipped": false
                   },
                   {
-                    "name": "Mirror of Vigor",
+                    "name": "Mirror of Protection",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Scales of Protection",
                     "equipped": false
                   }
                 ],
@@ -1894,13 +1898,13 @@
                   {
                     "degree": 2,
                     "text": [
-                      "+60 PvE Attack when HP is 70% or more"
+                      "+5% Restoration"
                     ]
                   },
                   {
                     "degree": 4,
                     "text": [
-                      "+150 PvE Attack when HP is 70% or more"
+                      "+10% Status Effect Resist, grants a Protective Shield that blocks 10,000 damage for 5s when HP is 30% or less [Cooldown: 2min]"
                     ]
                   }
                 ]
@@ -1914,13 +1918,13 @@
           {
             "slot": "Arcana 2",
             "slotPos": 42,
-            "id": 810230001,
-            "name": "Parchment of Vigor",
+            "id": 810230006,
+            "name": "Parchment of Protection",
             "grade": "Unique",
             "enchant": 5,
             "exceed": 0,
-            "itemLevel": 80,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PveSet2.png",
+            "itemLevel": 90,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_CureSet1.png",
             "detail": {
               "category": "Parchment",
               "equipLevel": 45,
@@ -1931,24 +1935,12 @@
                 {
                   "name": "Life [Yustiel]",
                   "value": "20",
-                  "extra": "5",
+                  "extra": "10",
                   "min": null
                 }
               ],
               "sub": [],
               "subSkills": [
-                {
-                  "name": "Hellfire",
-                  "level": 3,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_006.png",
-                  "added": false
-                },
-                {
-                  "name": "Blaze",
-                  "level": 2,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_005.png",
-                  "added": false
-                },
                 {
                   "name": "Flame Arrow",
                   "level": 2,
@@ -1956,36 +1948,52 @@
                   "added": false
                 },
                 {
+                  "name": "Hellfire",
+                  "level": 3,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_006.png",
+                  "added": false
+                },
+                {
                   "name": "Wish of Concentration",
                   "level": 2,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_028.png",
+                  "added": false
+                },
+                {
+                  "name": "Firestorm",
+                  "level": 2,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_004.png",
                   "added": false
                 }
               ],
               "subSkillMax": 4,
               "desc": null,
               "set": {
-                "name": "Primal Vigor",
+                "name": "Protected Soul",
                 "equipped": 2,
                 "items": [
                   {
-                    "name": "Chalice of Vigor",
+                    "name": "Chalice of Protection",
                     "equipped": true
                   },
                   {
-                    "name": "Parchment of Vigor",
+                    "name": "Parchment of Protection",
                     "equipped": true
                   },
                   {
-                    "name": "Compass of Vigor",
+                    "name": "Compass of Protection",
                     "equipped": false
                   },
                   {
-                    "name": "Bell of Vigor",
+                    "name": "Bell of Protection",
                     "equipped": false
                   },
                   {
-                    "name": "Mirror of Vigor",
+                    "name": "Mirror of Protection",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Scales of Protection",
                     "equipped": false
                   }
                 ],
@@ -1993,13 +2001,13 @@
                   {
                     "degree": 2,
                     "text": [
-                      "+60 PvE Attack when HP is 70% or more"
+                      "+5% Restoration"
                     ]
                   },
                   {
                     "degree": 4,
                     "text": [
-                      "+150 PvE Attack when HP is 70% or more"
+                      "+10% Status Effect Resist, grants a Protective Shield that blocks 10,000 damage for 5s when HP is 30% or less [Cooldown: 2min]"
                     ]
                   }
                 ]
@@ -2037,27 +2045,27 @@
               "sub": [],
               "subSkills": [
                 {
+                  "name": "Defiance",
+                  "level": 2,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+                  "added": false
+                },
+                {
                   "name": "Bittercold Wind",
                   "level": 2,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_025.png",
                   "added": false
                 },
                 {
-                  "name": "Flame Scattershot",
-                  "level": 3,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_001.png",
-                  "added": false
-                },
-                {
                   "name": "Winter's Shackles",
-                  "level": 1,
+                  "level": 3,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_011.png",
                   "added": false
                 },
                 {
-                  "name": "Defiance",
-                  "level": 2,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+                  "name": "Ice Chain",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_009.png",
                   "added": false
                 }
               ],
@@ -2065,7 +2073,7 @@
               "desc": null,
               "set": {
                 "name": "Punishing Overture",
-                "equipped": 3,
+                "equipped": 4,
                 "items": [
                   {
                     "name": "Chalice of Punishment",
@@ -2089,7 +2097,7 @@
                   },
                   {
                     "name": "Scales of Punishment",
-                    "equipped": false
+                    "equipped": true
                   }
                 ],
                 "bonuses": [
@@ -2168,7 +2176,7 @@
               "desc": null,
               "set": {
                 "name": "Punishing Overture",
-                "equipped": 3,
+                "equipped": 4,
                 "items": [
                   {
                     "name": "Chalice of Punishment",
@@ -2192,7 +2200,7 @@
                   },
                   {
                     "name": "Scales of Punishment",
-                    "equipped": false
+                    "equipped": true
                   }
                 ],
                 "bonuses": [
@@ -2271,7 +2279,7 @@
               "desc": null,
               "set": {
                 "name": "Punishing Overture",
-                "equipped": 3,
+                "equipped": 4,
                 "items": [
                   {
                     "name": "Chalice of Punishment",
@@ -2295,7 +2303,7 @@
                   },
                   {
                     "name": "Scales of Punishment",
-                    "equipped": false
+                    "equipped": true
                   }
                 ],
                 "bonuses": [
@@ -2322,13 +2330,13 @@
           {
             "slot": "Arcana 6",
             "slotPos": 46,
-            "id": 810630007,
-            "name": "Scales of Indomitability",
+            "id": 810630005,
+            "name": "Scales of Punishment",
             "grade": "Unique",
-            "enchant": 1,
+            "enchant": 3,
             "exceed": 0,
             "itemLevel": 90,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PvpSet1.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PveSet1.png",
             "detail": {
               "category": "Scales",
               "equipLevel": 45,
@@ -2337,73 +2345,73 @@
               "soulBind": "100",
               "main": [
                 {
-                  "name": "Life [Yustiel]",
+                  "name": "Destruction [Zikel]",
                   "value": "10",
-                  "extra": "1",
+                  "extra": "3",
                   "min": null
                 },
                 {
-                  "name": "Destruction [Zikel]",
+                  "name": "Destiny [Marchutan]",
                   "value": "10",
-                  "extra": "1",
+                  "extra": "3",
                   "min": null
                 }
               ],
               "sub": [],
               "subSkills": [
                 {
-                  "name": "Bittercold Wind",
+                  "name": "Blaze",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_025.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_005.png",
                   "added": false
                 },
                 {
-                  "name": "Robe of Earth",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_006.png",
+                  "name": "Robe of Cold",
+                  "level": 3,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
                   "added": false
                 },
                 {
-                  "name": "Grace of Enhancement",
+                  "name": "Cold Snap",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
                   "added": false
                 },
                 {
-                  "name": "Hellfire",
+                  "name": "Grace of Resistance",
                   "level": 2,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_006.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_038.png",
                   "added": false
                 }
               ],
               "subSkillMax": 4,
               "desc": null,
               "set": {
-                "name": "Indomitable Dedication",
-                "equipped": 1,
+                "name": "Punishing Overture",
+                "equipped": 4,
                 "items": [
                   {
-                    "name": "Chalice of Indomitability",
+                    "name": "Chalice of Punishment",
                     "equipped": false
                   },
                   {
-                    "name": "Parchment of Indomitability",
+                    "name": "Parchment of Punishment",
                     "equipped": false
                   },
                   {
-                    "name": "Compass of Indomitability",
-                    "equipped": false
+                    "name": "Compass of Punishment",
+                    "equipped": true
                   },
                   {
-                    "name": "Bell of Indomitability",
-                    "equipped": false
+                    "name": "Bell of Punishment",
+                    "equipped": true
                   },
                   {
-                    "name": "Mirror of Indomitability",
-                    "equipped": false
+                    "name": "Mirror of Punishment",
+                    "equipped": true
                   },
                   {
-                    "name": "Scales of Indomitability",
+                    "name": "Scales of Punishment",
                     "equipped": true
                   }
                 ],
@@ -2411,13 +2419,13 @@
                   {
                     "degree": 2,
                     "text": [
-                      "+5% PvP Damage Tolerance"
+                      "+5% PvE Damage Tolerance"
                     ]
                   },
                   {
                     "degree": 4,
                     "text": [
-                      "+50% PvP Damage Tolerance for 5s when afflicted with Stun, Knockdown, Airborne, Grab, Frost, or Fear, +1,000 Critical Hit Resist [Cooldown: 2min 30s]"
+                      "+100 PvE Attack, +5% Boss Damage Boost when HP is 70% or more"
                     ]
                   }
                 ]
@@ -2434,7 +2442,7 @@
             "id": 15210000,
             "name": "Flame Arrow",
             "category": "Active",
-            "level": 18,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_020.png",
             "equip": true,
             "acquired": true
@@ -2443,7 +2451,7 @@
             "id": 15090000,
             "name": "Ice Chain",
             "category": "Active",
-            "level": 14,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_009.png",
             "equip": true,
             "acquired": true
@@ -2452,7 +2460,7 @@
             "id": 15040000,
             "name": "Firestorm",
             "category": "Active",
-            "level": 16,
+            "level": 21,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_004.png",
             "equip": true,
             "acquired": true
@@ -2461,7 +2469,7 @@
             "id": 15280000,
             "name": "Bittercold Wind",
             "category": "Active",
-            "level": 17,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_025.png",
             "equip": true,
             "acquired": true
@@ -2470,7 +2478,7 @@
             "id": 15050000,
             "name": "Blaze",
             "category": "Active",
-            "level": 18,
+            "level": 17,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_005.png",
             "equip": true,
             "acquired": true
@@ -2479,7 +2487,7 @@
             "id": 15010000,
             "name": "Flame Scattershot",
             "category": "Active",
-            "level": 4,
+            "level": 1,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_001.png",
             "equip": true,
             "acquired": true
@@ -2497,7 +2505,7 @@
             "id": 15110000,
             "name": "Winter's Shackles",
             "category": "Active",
-            "level": 18,
+            "level": 17,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_011.png",
             "equip": true,
             "acquired": true
@@ -2515,7 +2523,7 @@
             "id": 15310000,
             "name": "Wish of Concentration",
             "category": "Active",
-            "level": 21,
+            "level": 20,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_028.png",
             "equip": true,
             "acquired": true
@@ -2551,7 +2559,7 @@
             "id": 15720000,
             "name": "Robe of Earth",
             "category": "Passive",
-            "level": 16,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_006.png",
             "equip": false,
             "acquired": true
@@ -2560,7 +2568,7 @@
             "id": 15730000,
             "name": "Cold Snap",
             "category": "Passive",
-            "level": 14,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
             "equip": false,
             "acquired": true
@@ -2569,7 +2577,7 @@
             "id": 15740000,
             "name": "Robe of Flame",
             "category": "Passive",
-            "level": 24,
+            "level": 25,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
             "equip": false,
             "acquired": true
@@ -2587,7 +2595,7 @@
             "id": 15770000,
             "name": "Grace of Resistance",
             "category": "Passive",
-            "level": 18,
+            "level": 20,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_038.png",
             "equip": false,
             "acquired": true
@@ -2596,7 +2604,7 @@
             "id": 15750000,
             "name": "Robe of Cold",
             "category": "Passive",
-            "level": 10,
+            "level": 13,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
             "equip": false,
             "acquired": true
@@ -2605,7 +2613,7 @@
             "id": 15780000,
             "name": "Grace of Enhancement",
             "category": "Passive",
-            "level": 19,
+            "level": 18,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
             "equip": false,
             "acquired": true
@@ -2763,7 +2771,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-24T11:00:31.691Z"
+        "updatedAt": "2026-12-24T23:49:42.125Z"
       },
       "energy": {
         "value": 290,
