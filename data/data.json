@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-24T11:01:23.766Z",
+  "lastFetch": "2026-12-24T18:00:21.284Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -5590,7 +5590,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2449,
-        "combatPower": 139432,
+        "combatPower": 139445,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -8103,7 +8103,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-22T18:26:07.816Z"
+        "updatedAt": "2026-12-24T17:59:54.783Z"
       },
       "energy": {
         "value": 425,
