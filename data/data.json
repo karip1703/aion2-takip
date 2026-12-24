@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-23T23:54:15.740Z",
+  "lastFetch": "2026-12-24T11:01:23.766Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3883,
-        "combatPower": 309575,
+        "itemLevel": 3920,
+        "combatPower": 311462,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -158,7 +158,7 @@
             "name": "Ancient Spirit Guard",
             "grade": "Epic",
             "enchant": 20,
-            "exceed": 2,
+            "exceed": 3,
             "itemLevel": 110,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_E_001.png",
             "detail": {
@@ -226,38 +226,45 @@
               "magicSlots": 5,
               "magicStones": [
                 {
-                  "name": "Damage Boost",
-                  "value": "+30",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
-                },
-                {
-                  "name": "Evasion Bonus",
-                  "value": "+7",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
-                },
-                {
-                  "name": "HP",
-                  "value": "+100",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
-                },
-                {
                   "name": "MP",
                   "value": "+50",
                   "grade": "Legend",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
                 },
                 {
-                  "name": "HP",
-                  "value": "+50",
-                  "grade": "Rare",
+                  "name": "Attack",
+                  "value": "+10",
+                  "grade": "Unique",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "Critical Hit",
+                  "value": "+10",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "+10",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "Attack",
+                  "value": "+5",
+                  "grade": "Legend",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
                 }
               ],
               "godSlots": 1,
-              "godStones": []
+              "godStones": [
+                {
+                  "name": "Theostone: Heladrir's Chains",
+                  "desc": "Has a 2% chance to inflict Root for 3s on attack\nEffect Activation Cooldown: 5s\nOnly one Theostone's effect applies when identical Theostones are engraved.",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Godstone_WP_r_004.png"
+                }
+              ]
             }
           },
           {
@@ -704,7 +711,32 @@
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [],
+              "magicStones": [
+                {
+                  "name": "Attack",
+                  "value": "+10",
+                  "grade": "Unique",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "Block",
+                  "value": "+20",
+                  "grade": "Unique",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "HP",
+                  "value": "+160",
+                  "grade": "Unique",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "MP",
+                  "value": "+80",
+                  "grade": "Unique",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                }
+              ],
               "godSlots": 0,
               "godStones": []
             }
@@ -768,7 +800,32 @@
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [],
+              "magicStones": [
+                {
+                  "name": "Evasion Bonus",
+                  "value": "+10",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "MP",
+                  "value": "+50",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "Accuracy Bonus",
+                  "value": "+7",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "HP",
+                  "value": "+50",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                }
+              ],
               "godSlots": 0,
               "godStones": []
             }
@@ -2629,10 +2686,10 @@
             "id": 15200000,
             "name": "Cold Storm",
             "category": "Dp",
-            "level": 0,
+            "level": 10,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_019.png",
             "equip": true,
-            "acquired": false
+            "acquired": true
           },
           {
             "id": 15390000,
@@ -2647,9 +2704,9 @@
             "id": 15300000,
             "name": "Lumiel's Space",
             "category": "Dp",
-            "level": 10,
+            "level": 0,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_027.png",
-            "equip": true,
+            "equip": false,
             "acquired": true
           },
           {
@@ -2706,7 +2763,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-23T23:53:22.906Z"
+        "updatedAt": "2026-12-24T11:00:31.691Z"
       },
       "energy": {
         "value": 290,
