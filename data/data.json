@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-24T23:50:32.677Z",
+  "lastFetch": "2026-12-25T11:12:56.689Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 3950,
-        "combatPower": 314664,
+        "combatPower": 314670,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -2771,7 +2771,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-24T23:49:42.125Z"
+        "updatedAt": "2026-12-25T11:12:03.293Z"
       },
       "energy": {
         "value": 290,
@@ -3102,8 +3102,8 @@
       "game": {
         "class": "Gladiator",
         "level": 45,
-        "itemLevel": 2502,
-        "combatPower": 128197,
+        "itemLevel": 2542,
+        "combatPower": 129052,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -3212,24 +3212,24 @@
           {
             "slot": "Sub Hand",
             "slotPos": 2,
-            "id": 115030052,
-            "name": "Vakron Guard",
+            "id": 115030053,
+            "name": "Nuakum Guard",
             "grade": "Unique",
-            "enchant": 5,
+            "enchant": 10,
             "exceed": 0,
-            "itemLevel": 70,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_U_003.png",
+            "itemLevel": 86,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
             "detail": {
               "category": "Guard",
               "equipLevel": 45,
               "maxEnchant": 15,
-              "maxExceed": 3,
-              "soulBind": "17.4",
+              "maxExceed": 5,
+              "soulBind": "34.7",
               "main": [
                 {
                   "name": "Attack",
-                  "value": "144",
-                  "extra": "39",
+                  "value": "177",
+                  "extra": "96",
                   "min": null
                 },
                 {
@@ -3247,27 +3247,29 @@
               ],
               "sub": [
                 {
-                  "name": "Might",
-                  "value": "16",
-                  "added": false
-                },
-                {
-                  "name": "Critical Hit",
-                  "value": "40",
+                  "name": "Block",
+                  "value": "38",
                   "added": false
                 },
                 {
                   "name": "Precision",
-                  "value": "17",
+                  "value": "16",
                   "added": false
                 },
                 {
-                  "name": "Accuracy",
-                  "value": "56",
+                  "name": "Front Attack",
+                  "value": "63",
                   "added": false
                 }
               ],
-              "subSkills": [],
+              "subSkills": [
+                {
+                  "name": "Aerial Snare",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
+                  "added": false
+                }
+              ],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
@@ -3281,19 +3283,19 @@
                 },
                 {
                   "name": "MP",
-                  "value": "+40",
-                  "grade": "Rare",
+                  "value": "+23",
+                  "grade": "Common",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 },
                 {
-                  "name": "MP",
-                  "value": "+40",
-                  "grade": "Rare",
+                  "name": "Attack",
+                  "value": "+8",
+                  "grade": "Legend",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 },
                 {
-                  "name": "Accuracy Bonus",
-                  "value": "+6",
+                  "name": "Attack",
+                  "value": "+2",
                   "grade": "Common",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 }
@@ -4763,7 +4765,7 @@
             "id": 810130001,
             "name": "Chalice of Vigor",
             "grade": "Unique",
-            "enchant": 0,
+            "enchant": 1,
             "exceed": 0,
             "itemLevel": 80,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
@@ -4777,7 +4779,7 @@
                 {
                   "name": "Time [Siel]",
                   "value": "20",
-                  "extra": null,
+                  "extra": "1",
                   "min": null
                 }
               ],
@@ -4785,7 +4787,7 @@
               "subSkills": [
                 {
                   "name": "Overhead Slam",
-                  "level": 1,
+                  "level": 2,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
                   "added": false
                 },
@@ -5288,7 +5290,7 @@
             "id": 11170000,
             "name": "Overhead Slam",
             "category": "Active",
-            "level": 15,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_017.png",
             "equip": true,
             "acquired": true
@@ -5333,7 +5335,7 @@
             "id": 11300000,
             "name": "Aerial Snare",
             "category": "Active",
-            "level": 3,
+            "level": 4,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
             "equip": true,
             "acquired": true
@@ -5450,9 +5452,9 @@
             "id": 11240000,
             "name": "Wrath Wave",
             "category": "Dp",
-            "level": 0,
+            "level": 6,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_007.png",
-            "equip": false,
+            "equip": true,
             "acquired": true
           },
           {
@@ -5468,7 +5470,7 @@
             "id": 11250000,
             "name": "Zikel's Blessing",
             "category": "Dp",
-            "level": 11,
+            "level": 12,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_040.png",
             "equip": true,
             "acquired": true
@@ -5498,7 +5500,7 @@
             "level": 0,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_008.png",
             "equip": false,
-            "acquired": false
+            "acquired": true
           },
           {
             "id": 11380000,
@@ -5581,7 +5583,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-22T10:53:42.971Z"
+        "updatedAt": "2026-12-25T11:12:17.137Z"
       },
       "energy": null,
       "ref": {
@@ -5598,7 +5600,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2449,
-        "combatPower": 139445,
+        "combatPower": 140845,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -8025,9 +8027,9 @@
             "id": 18330000,
             "name": "Marchutan's Wrath",
             "category": "Dp",
-            "level": 0,
+            "level": 8,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_033.png",
-            "equip": false,
+            "equip": true,
             "acquired": true
           },
           {
@@ -8070,19 +8072,19 @@
             "id": 18420000,
             "name": "Guardian Blessing",
             "category": "Dp",
-            "level": 6,
+            "level": 0,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_042.png",
-            "equip": true,
+            "equip": false,
             "acquired": true
           },
           {
             "id": 18700000,
             "name": "Assault Shock",
             "category": "Dp",
-            "level": 0,
+            "level": 5,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
-            "equip": false,
-            "acquired": false
+            "equip": true,
+            "acquired": true
           },
           {
             "id": 18440000,
@@ -8111,7 +8113,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-24T17:59:54.783Z"
+        "updatedAt": "2026-12-25T11:12:30.364Z"
       },
       "energy": {
         "value": 425,
