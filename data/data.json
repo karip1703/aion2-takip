@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-25T23:37:16.493Z",
+  "lastFetch": "2026-12-26T17:03:07.160Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3973,
-        "combatPower": 303650,
+        "itemLevel": 3989,
+        "combatPower": 317421,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -680,7 +680,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "15.7",
+              "soulBind": "18.2",
               "main": [
                 {
                   "name": "Defense",
@@ -712,8 +712,8 @@
                   "added": false
                 },
                 {
-                  "name": "Block",
-                  "value": "17",
+                  "name": "Constitution",
+                  "value": "15",
                   "added": false
                 }
               ],
@@ -1566,37 +1566,37 @@
           {
             "slot": "Cape",
             "slotPos": 19,
-            "id": 210730053,
-            "name": "Nuakum Cloak",
+            "id": 210730093,
+            "name": "Durvati Cloak",
             "grade": "Unique",
             "enchant": 15,
             "exceed": 4,
-            "itemLevel": 86,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
+            "itemLevel": 98,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Cape.png",
             "detail": {
               "category": "Cloak",
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "63.6",
+              "soulBind": "46.7",
               "main": [
                 {
                   "name": "Defense",
-                  "value": "424",
-                  "extra": "375",
+                  "value": "484",
+                  "extra": "427",
                   "min": null
                 },
                 {
                   "name": "HP",
-                  "value": "172",
-                  "extra": "304",
+                  "value": "196",
+                  "extra": "346",
                   "min": null
                 }
               ],
               "sub": [
                 {
                   "name": "Attack increase",
-                  "value": "1.4%",
+                  "value": "1.5%",
                   "added": false
                 },
                 {
@@ -1624,28 +1624,28 @@
               "magicSlots": 4,
               "magicStones": [
                 {
-                  "name": "MP",
-                  "value": "+30",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                  "name": "Critical Hit",
+                  "value": "+6",
+                  "grade": "Common",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 },
                 {
                   "name": "Accuracy Bonus",
-                  "value": "+7",
+                  "value": "+9",
                   "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 },
                 {
-                  "name": "HP",
-                  "value": "+160",
-                  "grade": "Unique",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                  "name": "Attack",
+                  "value": "+8",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 },
                 {
                   "name": "Critical Hit Resist",
-                  "value": "+7",
+                  "value": "+9",
                   "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 }
               ],
               "godSlots": 0,
@@ -1655,13 +1655,13 @@
           {
             "slot": "Amulet",
             "slotPos": 22,
-            "id": 311030002,
-            "name": "Fierce Battle Amulet",
+            "id": 311030001,
+            "name": "Revelation Amulet",
             "grade": "Unique",
             "enchant": 10,
             "exceed": 0,
             "itemLevel": 65,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_EB_EmblemD_MI_abyssshop_L_u_003.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
             "detail": {
               "category": "Amulet",
               "equipLevel": 1,
@@ -1682,8 +1682,8 @@
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Boost",
-                  "value": "20%",
+                  "name": "Weapon Damage Boost",
+                  "value": "10%",
                   "extra": "0%",
                   "min": null
                 },
@@ -1697,7 +1697,7 @@
               "sub": [],
               "subSkills": [],
               "subSkillMax": 0,
-              "desc": "An amulet bestowed only upon conquerors forged in the heart of fierce battle.\nCan be enhanced with Amulet Enhance Scrolls acquired through Abyss Shop.",
+              "desc": "An amulet attainable only by those who have truly understood the revelation.\nCan be enhanced with Amulet Enhance Scrolls acquired through Monolith Resonance.",
               "set": null,
               "magicSlots": 0,
               "magicStones": [],
@@ -1708,13 +1708,13 @@
           {
             "slot": "Rune 1",
             "slotPos": 23,
-            "id": 310900002,
-            "name": "Devotion Rune",
+            "id": 310900001,
+            "name": "Clash Rune",
             "grade": "Special",
-            "enchant": 2,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 40,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_004.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
             "detail": {
               "category": "Rune",
               "equipLevel": 10,
@@ -1731,7 +1731,7 @@
                 {
                   "name": "Penetration",
                   "value": "100",
-                  "extra": null,
+                  "extra": "50",
                   "min": null
                 },
                 {
@@ -1741,15 +1741,15 @@
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Boost",
+                  "name": "PvE Damage Boost",
                   "value": "0.5%",
-                  "extra": "0%",
+                  "extra": "1.5%",
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Tolerance",
+                  "name": "PvE Damage Tolerance",
                   "value": "0.5%",
-                  "extra": "1%",
+                  "extra": "2.5%",
                   "min": null
                 }
               ],
@@ -1767,13 +1767,13 @@
           {
             "slot": "Rune 2",
             "slotPos": 24,
-            "id": 310900002,
-            "name": "Devotion Rune",
+            "id": 310900001,
+            "name": "Clash Rune",
             "grade": "Special",
-            "enchant": 2,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 40,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_004.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
             "detail": {
               "category": "Rune",
               "equipLevel": 10,
@@ -1790,7 +1790,7 @@
                 {
                   "name": "Penetration",
                   "value": "100",
-                  "extra": null,
+                  "extra": "50",
                   "min": null
                 },
                 {
@@ -1800,15 +1800,15 @@
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Boost",
+                  "name": "PvE Damage Boost",
                   "value": "0.5%",
-                  "extra": "0%",
+                  "extra": "1.5%",
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Tolerance",
+                  "name": "PvE Damage Tolerance",
                   "value": "0.5%",
-                  "extra": "1%",
+                  "extra": "2.5%",
                   "min": null
                 }
               ],
@@ -2263,19 +2263,19 @@
               "subSkills": [
                 {
                   "name": "Grace of Enhancement",
-                  "level": 3,
+                  "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
                   "added": false
                 },
                 {
                   "name": "Absorb Essence",
-                  "level": 1,
+                  "level": 2,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_001.png",
                   "added": false
                 },
                 {
                   "name": "Robe of Flame",
-                  "level": 3,
+                  "level": 4,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
                   "added": false
                 },
@@ -2588,7 +2588,7 @@
             "id": 15740000,
             "name": "Robe of Flame",
             "category": "Passive",
-            "level": 25,
+            "level": 26,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
             "equip": false,
             "acquired": true
@@ -2597,7 +2597,7 @@
             "id": 15760000,
             "name": "Absorb Essence",
             "category": "Passive",
-            "level": 15,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_001.png",
             "equip": false,
             "acquired": true
@@ -2624,7 +2624,7 @@
             "id": 15780000,
             "name": "Grace of Enhancement",
             "category": "Passive",
-            "level": 18,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
             "equip": false,
             "acquired": true
@@ -2766,15 +2766,15 @@
           }
         ],
         "pet": {
-          "name": "Moon",
+          "name": "Addicted Shulak Cart Worker",
           "level": 3,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Pajama_01.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_AddShulack_03.png"
         },
         "wing": {
-          "name": "Springflower Butterfly Wings",
+          "name": "Abyssal Waves Wings",
           "grade": "Unique",
           "enchant": 0,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_005.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
         "wingSkin": {
           "name": "Abyssal Waves Wings",
@@ -2782,7 +2782,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-25T23:36:23.239Z"
+        "updatedAt": "2026-12-26T17:02:14.105Z"
       },
       "energy": {
         "value": 290,
