@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-26T17:03:07.160Z",
+  "lastFetch": "2026-12-26T23:13:03.566Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 3989,
-        "combatPower": 317421,
+        "itemLevel": 4009,
+        "combatPower": 332693,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -44,25 +44,25 @@
           {
             "slot": "Main Hand",
             "slotPos": 1,
-            "id": 110530104,
-            "name": "Splendent Wise Dragon Lord Spellbook",
-            "grade": "Unique",
-            "enchant": 15,
-            "exceed": 5,
-            "itemLevel": 102,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MB_0100_T06.png",
+            "id": 110520023,
+            "name": "Splendent Noble Dragon Lord Spellbook",
+            "grade": "Epic",
+            "enchant": 20,
+            "exceed": 3,
+            "itemLevel": 126,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_MB_0110_T05.png",
             "detail": {
-              "category": "Spellbook",
+              "category": "Spellbook(Extend)",
               "equipLevel": 45,
-              "maxEnchant": 15,
+              "maxEnchant": 20,
               "maxExceed": 5,
-              "soulBind": "99.1",
+              "soulBind": "85.1",
               "main": [
                 {
                   "name": "Attack",
-                  "value": "525",
-                  "extra": "174",
-                  "min": "473"
+                  "value": "650",
+                  "extra": "304",
+                  "min": "585"
                 },
                 {
                   "name": "Accuracy",
@@ -80,32 +80,32 @@
               "sub": [
                 {
                   "name": "Might",
-                  "value": "32",
+                  "value": "42",
                   "added": false
                 },
                 {
                   "name": "Combat Speed",
-                  "value": "13%",
+                  "value": "14.5%",
                   "added": false
                 },
                 {
                   "name": "Damage Boost",
-                  "value": "7.3%",
+                  "value": "8.7%",
                   "added": false
                 },
                 {
                   "name": "Weapon Damage Boost",
-                  "value": "9.6%",
+                  "value": "11.6%",
                   "added": false
                 },
                 {
                   "name": "Precision",
-                  "value": "32",
+                  "value": "42",
                   "added": false
                 },
                 {
                   "name": "Status Effect Chance",
-                  "value": "25.4%",
+                  "value": "24.9%",
                   "added": true
                 }
               ],
@@ -113,42 +113,41 @@
               "subSkillMax": 5,
               "desc": null,
               "set": null,
-              "magicSlots": 4,
+              "magicSlots": 5,
               "magicStones": [
                 {
-                  "name": "Critical Hit",
-                  "value": "+10",
+                  "name": "Critical Hit Resist",
+                  "value": "+7",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "Critical Hit Resist",
+                  "value": "+7",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "Attack",
+                  "value": "+3",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "Defense",
+                  "value": "+50",
                   "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
                 },
                 {
-                  "name": "Critical Damage Boost",
-                  "value": "+100",
+                  "name": "Attack",
+                  "value": "+10",
                   "grade": "Unique",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
-                },
-                {
-                  "name": "Back Attack Damage Boost",
-                  "value": "+100",
-                  "grade": "Unique",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
-                },
-                {
-                  "name": "Block",
-                  "value": "+20",
-                  "grade": "Unique",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
                 }
               ],
               "godSlots": 1,
-              "godStones": [
-                {
-                  "name": "Theostone: Sif's Knowledge",
-                  "desc": "Has a 2% chance to deal 5000 Water damage to a single target on attack\nEffect Activation Cooldown: 1s\nOnly one Theostone's effect applies when identical Theostones are engraved.",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Godstone_WP_r_012.png"
-                }
-              ]
+              "godStones": []
             }
           },
           {
@@ -544,31 +543,31 @@
               "magicSlots": 5,
               "magicStones": [
                 {
-                  "name": "Block",
-                  "value": "+10",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
-                },
-                {
                   "name": "MP",
                   "value": "+30",
                   "grade": "Rare",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
                 },
                 {
-                  "name": "Critical Hit",
-                  "value": "+15",
-                  "grade": "Unique",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
-                },
-                {
-                  "name": "Block",
-                  "value": "+20",
-                  "grade": "Unique",
+                  "name": "HP",
+                  "value": "+50",
+                  "grade": "Rare",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
                 },
                 {
                   "name": "Critical Hit",
+                  "value": "+7",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "HP",
+                  "value": "+50",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                },
+                {
+                  "name": "Evasion Bonus",
                   "value": "+10",
                   "grade": "Legend",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
@@ -581,84 +580,97 @@
           {
             "slot": "Pants",
             "slotPos": 6,
-            "id": 210230053,
-            "name": "Nuakum Greaves",
-            "grade": "Unique",
-            "enchant": 15,
-            "exceed": 4,
-            "itemLevel": 86,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
+            "id": 210220011,
+            "name": "Ancient Spirit Greaves",
+            "grade": "Epic",
+            "enchant": 20,
+            "exceed": 0,
+            "itemLevel": 110,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Pants.png",
             "detail": {
               "category": "Legs",
               "equipLevel": 45,
-              "maxEnchant": 15,
+              "maxEnchant": 20,
               "maxExceed": 5,
-              "soulBind": "44.7",
+              "soulBind": "21.1",
               "main": [
                 {
                   "name": "Defense",
-                  "value": "531",
-                  "extra": "375",
+                  "value": "681",
+                  "extra": "640",
                   "min": null
                 },
                 {
                   "name": "HP",
-                  "value": "258",
-                  "extra": "304",
+                  "value": "330",
+                  "extra": "517",
                   "min": null
                 }
               ],
               "sub": [
                 {
                   "name": "Status Effect Resist",
-                  "value": "6.3%",
+                  "value": "7.2%",
                   "added": false
                 },
                 {
                   "name": "Damage Tolerance",
-                  "value": "10.7%",
+                  "value": "11.4%",
                   "added": false
                 },
                 {
                   "name": "Attack increase",
-                  "value": "2%",
+                  "value": "2.5%",
                   "added": false
                 },
                 {
-                  "name": "Accuracy",
-                  "value": "48",
+                  "name": "Back Defense",
+                  "value": "299",
                   "added": false
                 }
               ],
-              "subSkills": [],
-              "subSkillMax": 4,
+              "subSkills": [
+                {
+                  "name": "Robe of Flame",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
+                  "added": false
+                }
+              ],
+              "subSkillMax": 5,
               "desc": null,
               "set": null,
-              "magicSlots": 4,
+              "magicSlots": 5,
               "magicStones": [
                 {
-                  "name": "Defense",
+                  "name": "PvP Attack",
+                  "value": "+6",
+                  "grade": "Rare",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
+                },
+                {
+                  "name": "Weapon Damage Boost",
                   "value": "+100",
                   "grade": "Unique",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
                 },
                 {
-                  "name": "Defense",
-                  "value": "+30",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                  "name": "HP",
+                  "value": "+100",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
                 },
                 {
-                  "name": "MP",
-                  "value": "+30",
+                  "name": "PvP Critical Hit",
+                  "value": "+14",
                   "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
                 },
                 {
-                  "name": "Evasion Bonus",
-                  "value": "+7",
+                  "name": "Attack",
+                  "value": "+3",
                   "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png"
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_Abyss_A_r_003.png"
                 }
               ],
               "godSlots": 0,
@@ -680,7 +692,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "18.2",
+              "soulBind": "100",
               "main": [
                 {
                   "name": "Defense",
@@ -698,22 +710,22 @@
               "sub": [
                 {
                   "name": "Combat Speed",
-                  "value": "6.6%",
+                  "value": "7.3%",
                   "added": false
                 },
                 {
                   "name": "Attack",
-                  "value": "13",
+                  "value": "22",
                   "added": false
                 },
                 {
                   "name": "Status Effect Resist",
-                  "value": "4.2%",
+                  "value": "4.9%",
                   "added": false
                 },
                 {
                   "name": "Constitution",
-                  "value": "15",
+                  "value": "22",
                   "added": false
                 }
               ],
@@ -1139,7 +1151,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "75.3",
+              "soulBind": "100",
               "main": [
                 {
                   "name": "Attack",
@@ -1162,12 +1174,12 @@
                 },
                 {
                   "name": "Attack",
-                  "value": "21",
+                  "value": "29",
                   "added": false
                 },
                 {
                   "name": "Critical Hit",
-                  "value": "31",
+                  "value": "40",
                   "added": true
                 }
               ],
@@ -2588,7 +2600,7 @@
             "id": 15740000,
             "name": "Robe of Flame",
             "category": "Passive",
-            "level": 26,
+            "level": 27,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
             "equip": false,
             "acquired": true
@@ -2782,7 +2794,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-26T17:02:14.105Z"
+        "updatedAt": "2026-12-26T23:12:11.697Z"
       },
       "energy": {
         "value": 290,
