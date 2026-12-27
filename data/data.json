@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-27T17:35:34.936Z",
+  "lastFetch": "2026-12-27T23:22:39.023Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 4014,
-        "combatPower": 333528,
+        "combatPower": 333792,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -288,7 +288,7 @@
               "equipLevel": 45,
               "maxEnchant": 20,
               "maxExceed": 5,
-              "soulBind": "38.5",
+              "soulBind": "28.6",
               "main": [
                 {
                   "name": "Defense",
@@ -310,8 +310,8 @@
                   "added": false
                 },
                 {
-                  "name": "Front Defense",
-                  "value": "299",
+                  "name": "Critical Hit",
+                  "value": "34",
                   "added": false
                 },
                 {
@@ -2807,7 +2807,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-27T10:47:08.650Z"
+        "updatedAt": "2026-12-27T23:21:47.627Z"
       },
       "energy": {
         "value": 290,
