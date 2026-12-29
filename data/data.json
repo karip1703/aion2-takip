@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-29T02:40:43.730Z",
+  "lastFetch": "2026-12-29T11:48:46.679Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 4011,
-        "combatPower": 334047,
+        "itemLevel": 4005,
+        "combatPower": 319707,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -1680,13 +1680,13 @@
           {
             "slot": "Amulet",
             "slotPos": 22,
-            "id": 311030001,
-            "name": "Revelation Amulet",
+            "id": 311030002,
+            "name": "Fierce Battle Amulet",
             "grade": "Unique",
             "enchant": 10,
             "exceed": 0,
             "itemLevel": 65,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_EB_EmblemD_MI_abyssshop_L_u_003.png",
             "detail": {
               "category": "Amulet",
               "equipLevel": 1,
@@ -1707,8 +1707,8 @@
                   "min": null
                 },
                 {
-                  "name": "Weapon Damage Boost",
-                  "value": "10%",
+                  "name": "PvP Damage Boost",
+                  "value": "20%",
                   "extra": "0%",
                   "min": null
                 },
@@ -1722,7 +1722,7 @@
               "sub": [],
               "subSkills": [],
               "subSkillMax": 0,
-              "desc": "An amulet attainable only by those who have truly understood the revelation.\nCan be enhanced with Amulet Enhance Scrolls acquired through Monolith Resonance.",
+              "desc": "An amulet bestowed only upon conquerors forged in the heart of fierce battle.\nCan be enhanced with Amulet Enhance Scrolls acquired through Abyss Shop.",
               "set": null,
               "magicSlots": 0,
               "magicStones": [],
@@ -1733,13 +1733,13 @@
           {
             "slot": "Rune 1",
             "slotPos": 23,
-            "id": 310900001,
-            "name": "Clash Rune",
+            "id": 310900002,
+            "name": "Devotion Rune",
             "grade": "Special",
-            "enchant": 5,
+            "enchant": 2,
             "exceed": 0,
             "itemLevel": 40,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_004.png",
             "detail": {
               "category": "Rune",
               "equipLevel": 10,
@@ -1756,7 +1756,7 @@
                 {
                   "name": "Penetration",
                   "value": "100",
-                  "extra": "50",
+                  "extra": null,
                   "min": null
                 },
                 {
@@ -1766,15 +1766,15 @@
                   "min": null
                 },
                 {
-                  "name": "PvE Damage Boost",
+                  "name": "PvP Damage Boost",
                   "value": "0.5%",
-                  "extra": "1.5%",
+                  "extra": "0%",
                   "min": null
                 },
                 {
-                  "name": "PvE Damage Tolerance",
+                  "name": "PvP Damage Tolerance",
                   "value": "0.5%",
-                  "extra": "2.5%",
+                  "extra": "1%",
                   "min": null
                 }
               ],
@@ -1792,13 +1792,13 @@
           {
             "slot": "Rune 2",
             "slotPos": 24,
-            "id": 310900001,
-            "name": "Clash Rune",
+            "id": 310900002,
+            "name": "Devotion Rune",
             "grade": "Special",
-            "enchant": 5,
+            "enchant": 2,
             "exceed": 0,
             "itemLevel": 40,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_004.png",
             "detail": {
               "category": "Rune",
               "equipLevel": 10,
@@ -1815,7 +1815,7 @@
                 {
                   "name": "Penetration",
                   "value": "100",
-                  "extra": "50",
+                  "extra": null,
                   "min": null
                 },
                 {
@@ -1825,15 +1825,15 @@
                   "min": null
                 },
                 {
-                  "name": "PvE Damage Boost",
+                  "name": "PvP Damage Boost",
                   "value": "0.5%",
-                  "extra": "1.5%",
+                  "extra": "0%",
                   "min": null
                 },
                 {
-                  "name": "PvE Damage Tolerance",
+                  "name": "PvP Damage Tolerance",
                   "value": "0.5%",
-                  "extra": "2.5%",
+                  "extra": "1%",
                   "min": null
                 }
               ],
@@ -2796,10 +2796,10 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_AddShulack_03.png"
         },
         "wing": {
-          "name": "Abyssal Waves Wings",
+          "name": "Springflower Butterfly Wings",
           "grade": "Unique",
           "enchant": 0,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_005.png"
         },
         "wingSkin": {
           "name": "Abyssal Waves Wings",
@@ -2807,7 +2807,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-29T02:39:54.761Z"
+        "updatedAt": "2026-12-29T11:47:54.474Z"
       },
       "energy": {
         "value": 290,
