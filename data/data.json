@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-30T11:24:40.554Z",
+  "lastFetch": "2026-12-30T18:49:04.350Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -35,8 +35,8 @@
       "game": {
         "class": "Sorcerer",
         "level": 45,
-        "itemLevel": 4005,
-        "combatPower": 322967,
+        "itemLevel": 4027,
+        "combatPower": 339019,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -288,7 +288,7 @@
               "equipLevel": 45,
               "maxEnchant": 20,
               "maxExceed": 5,
-              "soulBind": "27.6",
+              "soulBind": "25.6",
               "main": [
                 {
                   "name": "Defense",
@@ -315,13 +315,13 @@
                   "added": false
                 },
                 {
-                  "name": "Status Effect Resist",
-                  "value": "6.8%",
+                  "name": "Weapon Damage Tolerance",
+                  "value": "8.3%",
                   "added": false
                 },
                 {
-                  "name": "HP",
-                  "value": "203",
+                  "name": "Critical Hit Resist",
+                  "value": "48",
                   "added": false
                 }
               ],
@@ -1680,13 +1680,13 @@
           {
             "slot": "Amulet",
             "slotPos": 22,
-            "id": 311030002,
-            "name": "Fierce Battle Amulet",
+            "id": 311030001,
+            "name": "Revelation Amulet",
             "grade": "Unique",
             "enchant": 10,
             "exceed": 0,
             "itemLevel": 65,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_EB_EmblemD_MI_abyssshop_L_u_003.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Craft_Conversion_Crystal_L_lv5_01.png",
             "detail": {
               "category": "Amulet",
               "equipLevel": 1,
@@ -1707,8 +1707,8 @@
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Boost",
-                  "value": "20%",
+                  "name": "Weapon Damage Boost",
+                  "value": "10%",
                   "extra": "0%",
                   "min": null
                 },
@@ -1722,7 +1722,7 @@
               "sub": [],
               "subSkills": [],
               "subSkillMax": 0,
-              "desc": "An amulet bestowed only upon conquerors forged in the heart of fierce battle.\nCan be enhanced with Amulet Enhance Scrolls acquired through Abyss Shop.",
+              "desc": "An amulet attainable only by those who have truly understood the revelation.\nCan be enhanced with Amulet Enhance Scrolls acquired through Monolith Resonance.",
               "set": null,
               "magicSlots": 0,
               "magicStones": [],
@@ -1733,13 +1733,13 @@
           {
             "slot": "Rune 1",
             "slotPos": 23,
-            "id": 310900002,
-            "name": "Devotion Rune",
+            "id": 310900001,
+            "name": "Clash Rune",
             "grade": "Special",
-            "enchant": 2,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 40,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_004.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
             "detail": {
               "category": "Rune",
               "equipLevel": 10,
@@ -1756,7 +1756,7 @@
                 {
                   "name": "Penetration",
                   "value": "100",
-                  "extra": null,
+                  "extra": "50",
                   "min": null
                 },
                 {
@@ -1766,15 +1766,15 @@
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Boost",
+                  "name": "PvE Damage Boost",
                   "value": "0.5%",
-                  "extra": "0%",
+                  "extra": "1.5%",
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Tolerance",
+                  "name": "PvE Damage Tolerance",
                   "value": "0.5%",
-                  "extra": "1%",
+                  "extra": "2.5%",
                   "min": null
                 }
               ],
@@ -1792,13 +1792,13 @@
           {
             "slot": "Rune 2",
             "slotPos": 24,
-            "id": 310900002,
-            "name": "Devotion Rune",
+            "id": 310900001,
+            "name": "Clash Rune",
             "grade": "Special",
-            "enchant": 2,
+            "enchant": 5,
             "exceed": 0,
             "itemLevel": 40,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_004.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
             "detail": {
               "category": "Rune",
               "equipLevel": 10,
@@ -1815,7 +1815,7 @@
                 {
                   "name": "Penetration",
                   "value": "100",
-                  "extra": null,
+                  "extra": "50",
                   "min": null
                 },
                 {
@@ -1825,15 +1825,15 @@
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Boost",
+                  "name": "PvE Damage Boost",
                   "value": "0.5%",
-                  "extra": "0%",
+                  "extra": "1.5%",
                   "min": null
                 },
                 {
-                  "name": "PvP Damage Tolerance",
+                  "name": "PvE Damage Tolerance",
                   "value": "0.5%",
-                  "extra": "1%",
+                  "extra": "2.5%",
                   "min": null
                 }
               ],
@@ -2791,15 +2791,15 @@
           }
         ],
         "pet": {
-          "name": "Addicted Shulak Cart Worker",
+          "name": "Fungie",
           "level": 3,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_AddShulack_03.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Vehicle_Portrait_Fungy_01.png"
         },
         "wing": {
-          "name": "Springflower Butterfly Wings",
+          "name": "Abyssal Waves Wings",
           "grade": "Unique",
           "enchant": 0,
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingD_005.png"
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
         "wingSkin": {
           "name": "Abyssal Waves Wings",
@@ -2807,7 +2807,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-30T11:23:53.096Z"
+        "updatedAt": "2026-12-30T18:48:13.933Z"
       },
       "energy": {
         "value": 290,
@@ -5636,7 +5636,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2508,
-        "combatPower": 143731,
+        "combatPower": 143732,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -8197,7 +8197,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-30T11:24:15.439Z"
+        "updatedAt": "2026-12-30T18:48:39.241Z"
       },
       "energy": {
         "value": 425,
