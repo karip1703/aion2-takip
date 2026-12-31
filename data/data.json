@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-31T00:43:44.264Z",
+  "lastFetch": "2026-12-31T11:43:25.188Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 4027,
-        "combatPower": 338880,
+        "combatPower": 338895,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -288,7 +288,7 @@
               "equipLevel": 45,
               "maxEnchant": 20,
               "maxExceed": 5,
-              "soulBind": "24.7",
+              "soulBind": "23.8",
               "main": [
                 {
                   "name": "Defense",
@@ -320,8 +320,8 @@
                   "added": false
                 },
                 {
-                  "name": "Natural MP Regen",
-                  "value": "23",
+                  "name": "MP",
+                  "value": "101",
                   "added": false
                 }
               ],
@@ -2807,7 +2807,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-31T00:42:50.862Z"
+        "updatedAt": "2026-12-31T11:42:32.951Z"
       },
       "energy": {
         "value": 290,
