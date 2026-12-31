@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2026-12-30T18:49:04.350Z",
+  "lastFetch": "2026-12-31T00:43:44.264Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 4027,
-        "combatPower": 339019,
+        "combatPower": 338880,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -288,7 +288,7 @@
               "equipLevel": 45,
               "maxEnchant": 20,
               "maxExceed": 5,
-              "soulBind": "25.6",
+              "soulBind": "24.7",
               "main": [
                 {
                   "name": "Defense",
@@ -320,8 +320,8 @@
                   "added": false
                 },
                 {
-                  "name": "Critical Hit Resist",
-                  "value": "48",
+                  "name": "Natural MP Regen",
+                  "value": "23",
                   "added": false
                 }
               ],
@@ -2396,27 +2396,27 @@
               "sub": [],
               "subSkills": [
                 {
-                  "name": "Blaze",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_005.png",
-                  "added": false
-                },
-                {
-                  "name": "Robe of Cold",
-                  "level": 3,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
-                  "added": false
-                },
-                {
                   "name": "Cold Snap",
-                  "level": 2,
+                  "level": 3,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
                   "added": false
                 },
                 {
-                  "name": "Grace of Resistance",
+                  "name": "Winter's Shackles",
                   "level": 2,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_038.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_011.png",
+                  "added": false
+                },
+                {
+                  "name": "Hellfire",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_006.png",
+                  "added": false
+                },
+                {
+                  "name": "Fire Mark",
+                  "level": 2,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_002.png",
                   "added": false
                 }
               ],
@@ -2514,7 +2514,7 @@
             "id": 15050000,
             "name": "Blaze",
             "category": "Active",
-            "level": 17,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_005.png",
             "equip": true,
             "acquired": true
@@ -2541,7 +2541,7 @@
             "id": 15110000,
             "name": "Winter's Shackles",
             "category": "Active",
-            "level": 17,
+            "level": 19,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_011.png",
             "equip": true,
             "acquired": true
@@ -2568,7 +2568,7 @@
             "id": 15060000,
             "name": "Hellfire",
             "category": "Active",
-            "level": 20,
+            "level": 21,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_006.png",
             "equip": true,
             "acquired": true
@@ -2586,7 +2586,7 @@
             "id": 15710000,
             "name": "Fire Mark",
             "category": "Passive",
-            "level": 7,
+            "level": 9,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_002.png",
             "equip": false,
             "acquired": true
@@ -2604,7 +2604,7 @@
             "id": 15730000,
             "name": "Cold Snap",
             "category": "Passive",
-            "level": 16,
+            "level": 17,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_003.png",
             "equip": false,
             "acquired": true
@@ -2631,7 +2631,7 @@
             "id": 15770000,
             "name": "Grace of Resistance",
             "category": "Passive",
-            "level": 21,
+            "level": 19,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_038.png",
             "equip": false,
             "acquired": true
@@ -2640,7 +2640,7 @@
             "id": 15750000,
             "name": "Robe of Cold",
             "category": "Passive",
-            "level": 13,
+            "level": 10,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_005.png",
             "equip": false,
             "acquired": true
@@ -2807,7 +2807,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2026-12-30T18:48:13.933Z"
+        "updatedAt": "2026-12-31T00:42:50.862Z"
       },
       "energy": {
         "value": 290,
@@ -5636,7 +5636,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2508,
-        "combatPower": 143732,
+        "combatPower": 143932,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -8084,7 +8084,7 @@
             "id": 18140000,
             "name": "Focused Defense",
             "category": "Dp",
-            "level": 7,
+            "level": 8,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_014.png",
             "equip": true,
             "acquired": true
@@ -8197,7 +8197,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-30T18:48:39.241Z"
+        "updatedAt": "2026-12-31T00:43:17.827Z"
       },
       "energy": {
         "value": 425,
