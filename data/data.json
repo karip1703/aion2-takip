@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2027-01-01T01:00:45.800Z",
+  "lastFetch": "2027-01-01T11:56:43.842Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -3145,7 +3145,7 @@
         "class": "Gladiator",
         "level": 45,
         "itemLevel": 2542,
-        "combatPower": 129776,
+        "combatPower": 130875,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -5625,7 +5625,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-30T11:24:02.824Z"
+        "updatedAt": "2027-01-01T11:56:04.946Z"
       },
       "energy": null,
       "ref": {
@@ -5642,7 +5642,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2508,
-        "combatPower": 143932,
+        "combatPower": 143732,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -8090,7 +8090,7 @@
             "id": 18140000,
             "name": "Focused Defense",
             "category": "Dp",
-            "level": 8,
+            "level": 5,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_014.png",
             "equip": true,
             "acquired": true
@@ -8099,7 +8099,7 @@
             "id": 18160000,
             "name": "Tempest's Call",
             "category": "Dp",
-            "level": 15,
+            "level": 18,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_026.png",
             "equip": true,
             "acquired": true
@@ -8117,7 +8117,7 @@
             "id": 18330000,
             "name": "Marchutan's Wrath",
             "category": "Dp",
-            "level": 10,
+            "level": 5,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_033.png",
             "equip": true,
             "acquired": true
@@ -8203,7 +8203,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2026-12-31T00:43:17.827Z"
+        "updatedAt": "2027-01-01T11:56:17.732Z"
       },
       "energy": {
         "value": 425,
