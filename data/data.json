@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2027-01-01T11:56:43.842Z",
+  "lastFetch": "2027-01-01T19:13:57.119Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 4047,
-        "combatPower": 341026,
+        "combatPower": 342368,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -288,7 +288,7 @@
               "equipLevel": 45,
               "maxEnchant": 20,
               "maxExceed": 5,
-              "soulBind": "87.7",
+              "soulBind": "73.6",
               "main": [
                 {
                   "name": "Defense",
@@ -323,6 +323,11 @@
                   "name": "Accuracy",
                   "value": "47",
                   "added": false
+                },
+                {
+                  "name": "Critical Hit",
+                  "value": "35",
+                  "added": true
                 }
               ],
               "subSkills": [
@@ -331,12 +336,6 @@
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_004.png",
                   "added": false
-                },
-                {
-                  "name": "Grace of Enhancement",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
-                  "added": true
                 }
               ],
               "subSkillMax": 5,
@@ -711,7 +710,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "100",
+              "soulBind": "85.1",
               "main": [
                 {
                   "name": "Defense",
@@ -743,8 +742,8 @@
                   "added": false
                 },
                 {
-                  "name": "Constitution",
-                  "value": "22",
+                  "name": "HP",
+                  "value": "134",
                   "added": false
                 }
               ],
@@ -1609,7 +1608,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "46.7",
+              "soulBind": "38.3",
               "main": [
                 {
                   "name": "Defense",
@@ -1636,8 +1635,8 @@
                   "added": false
                 },
                 {
-                  "name": "Status Effect Resist",
-                  "value": "5.1%",
+                  "name": "Critical Damage Tolerance",
+                  "value": "11.3%",
                   "added": false
                 }
               ],
@@ -2655,7 +2654,7 @@
             "id": 15780000,
             "name": "Grace of Enhancement",
             "category": "Passive",
-            "level": 17,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_SO_SKILL_Passive_007.png",
             "equip": false,
             "acquired": true
@@ -2813,7 +2812,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2027-01-01T00:59:54.906Z"
+        "updatedAt": "2027-01-01T19:13:06.909Z"
       },
       "energy": {
         "value": 290,
@@ -5642,7 +5641,7 @@
         "class": "Chanter",
         "level": 45,
         "itemLevel": 2508,
-        "combatPower": 143732,
+        "combatPower": 144132,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -8117,7 +8116,7 @@
             "id": 18330000,
             "name": "Marchutan's Wrath",
             "category": "Dp",
-            "level": 5,
+            "level": 7,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_033.png",
             "equip": true,
             "acquired": true
@@ -8203,7 +8202,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2027-01-01T11:56:17.732Z"
+        "updatedAt": "2027-01-01T19:13:31.034Z"
       },
       "energy": {
         "value": 425,
