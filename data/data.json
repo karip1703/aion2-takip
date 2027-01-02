@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2027-01-02T00:58:24.066Z",
+  "lastFetch": "2027-01-02T17:38:33.389Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -5755,8 +5755,8 @@
       "game": {
         "class": "Chanter",
         "level": 45,
-        "itemLevel": 2530,
-        "combatPower": 147313,
+        "itemLevel": 2532,
+        "combatPower": 147112,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -6216,86 +6216,64 @@
           {
             "slot": "Pants",
             "slotPos": 6,
-            "id": 210230052,
-            "name": "Vakron Greaves",
+            "id": 210230053,
+            "name": "Nuakum Greaves",
             "grade": "Unique",
-            "enchant": 5,
+            "enchant": 0,
             "exceed": 0,
-            "itemLevel": 70,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_0028_T05_Pants.png",
+            "itemLevel": 86,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
             "detail": {
               "category": "Legs",
               "equipLevel": 45,
               "maxEnchant": 15,
-              "maxExceed": 3,
-              "soulBind": "12.7",
+              "maxExceed": 5,
+              "soulBind": "66.5",
               "main": [
                 {
                   "name": "Defense",
-                  "value": "431",
-                  "extra": "100",
+                  "value": "531",
+                  "extra": null,
                   "min": null
                 },
                 {
                   "name": "HP",
-                  "value": "210",
-                  "extra": "80",
+                  "value": "258",
+                  "extra": null,
                   "min": null
                 }
               ],
               "sub": [
                 {
-                  "name": "Damage Tolerance",
-                  "value": "8.8%",
+                  "name": "Attack",
+                  "value": "20",
                   "added": false
                 },
                 {
-                  "name": "Critical Damage Defense",
-                  "value": "228",
-                  "added": false
-                },
-                {
-                  "name": "HP",
-                  "value": "170",
-                  "added": false
-                },
-                {
-                  "name": "Endurance",
-                  "value": "2.8%",
+                  "name": "Accuracy",
+                  "value": "48",
                   "added": false
                 }
               ],
-              "subSkills": [],
+              "subSkills": [
+                {
+                  "name": "Earth's Promise",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_008.png",
+                  "added": false
+                },
+                {
+                  "name": "Survival Willpower",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_009.png",
+                  "added": false
+                }
+              ],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
               "magicSlots": 4,
-              "magicStones": [
-                {
-                  "name": "Evasion Bonus",
-                  "value": "+6",
-                  "grade": "Common",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                },
-                {
-                  "name": "Evasion Bonus",
-                  "value": "+13",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                },
-                {
-                  "name": "Evasion Bonus",
-                  "value": "+13",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                },
-                {
-                  "name": "Block",
-                  "value": "+13",
-                  "grade": "Rare",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                }
-              ],
+              "magicStones": [],
               "godSlots": 0,
               "godStones": []
             }
@@ -8154,7 +8132,7 @@
             "id": 18780000,
             "name": "Earth's Promise",
             "category": "Passive",
-            "level": 12,
+            "level": 13,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CH_SKILL_Passive_010.png",
             "equip": false,
             "acquired": true
@@ -8163,7 +8141,7 @@
             "id": 18790000,
             "name": "Survival Willpower",
             "category": "Passive",
-            "level": 14,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
             "equip": false,
             "acquired": true
@@ -8312,7 +8290,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2027-01-02T00:57:58.928Z"
+        "updatedAt": "2027-01-02T17:38:07.500Z"
       },
       "energy": {
         "value": 425,
