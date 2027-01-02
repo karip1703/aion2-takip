@@ -26,7 +26,7 @@
     },
     "nearFullHours": 3
   },
-  "lastFetch": "2027-01-01T19:13:57.119Z",
+  "lastFetch": "2027-01-02T00:58:24.066Z",
   "characters": [
     {
       "id": "kyrakia",
@@ -36,7 +36,7 @@
         "class": "Sorcerer",
         "level": 45,
         "itemLevel": 4047,
-        "combatPower": 342368,
+        "combatPower": 342703,
         "race": "Elyos",
         "title": "Abyss [Season 1] 5-Star Officer",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700801654",
@@ -499,7 +499,7 @@
               "equipLevel": 45,
               "maxEnchant": 20,
               "maxExceed": 5,
-              "soulBind": "91.6",
+              "soulBind": "85.1",
               "main": [
                 {
                   "name": "Defense",
@@ -536,8 +536,8 @@
                   "added": false
                 },
                 {
-                  "name": "Constitution",
-                  "value": "31",
+                  "name": "Defense",
+                  "value": "322",
                   "added": true
                 }
               ],
@@ -2812,7 +2812,7 @@
           "enchant": 0,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_021.png"
         },
-        "updatedAt": "2027-01-01T19:13:06.909Z"
+        "updatedAt": "2027-01-02T00:57:33.004Z"
       },
       "energy": {
         "value": 290,
@@ -3143,8 +3143,8 @@
       "game": {
         "class": "Gladiator",
         "level": 45,
-        "itemLevel": 2542,
-        "combatPower": 130875,
+        "itemLevel": 2652,
+        "combatPower": 137128,
         "race": "Elyos",
         "title": "Empty Closet",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700849139",
@@ -3164,7 +3164,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "32.1",
+              "soulBind": "46.9",
               "main": [
                 {
                   "name": "Attack",
@@ -3198,17 +3198,19 @@
                   "added": false
                 },
                 {
-                  "name": "Critical Attack",
-                  "value": "92",
-                  "added": false
-                },
-                {
-                  "name": "Critical Hit",
-                  "value": "57",
+                  "name": "Multi-Hit Chance",
+                  "value": "8.3%",
                   "added": false
                 }
               ],
-              "subSkills": [],
+              "subSkills": [
+                {
+                  "name": "Sword Aura Rampage",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
+                  "added": false
+                }
+              ],
               "subSkillMax": 3,
               "desc": null,
               "set": null,
@@ -3265,7 +3267,7 @@
               "equipLevel": 45,
               "maxEnchant": 15,
               "maxExceed": 5,
-              "soulBind": "34.7",
+              "soulBind": "33",
               "main": [
                 {
                   "name": "Attack",
@@ -3288,8 +3290,8 @@
               ],
               "sub": [
                 {
-                  "name": "Block",
-                  "value": "38",
+                  "name": "Critical Attack",
+                  "value": "66",
                   "added": false
                 },
                 {
@@ -3298,19 +3300,17 @@
                   "added": false
                 },
                 {
-                  "name": "Front Attack",
-                  "value": "63",
+                  "name": "Might",
+                  "value": "17",
                   "added": false
-                }
-              ],
-              "subSkills": [
+                },
                 {
-                  "name": "Aerial Snare",
-                  "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
+                  "name": "MP",
+                  "value": "155",
                   "added": false
                 }
               ],
+              "subSkills": [],
               "subSkillMax": 4,
               "desc": null,
               "set": null,
@@ -5100,23 +5100,23 @@
           {
             "slot": "Arcana 4",
             "slotPos": 44,
-            "id": 810440001,
+            "id": 810430001,
             "name": "Bell of Vigor",
-            "grade": "Legend",
+            "grade": "Unique",
             "enchant": 0,
             "exceed": 0,
-            "itemLevel": 60,
+            "itemLevel": 80,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_PveSet2.png",
             "detail": {
               "category": "Bell",
               "equipLevel": 45,
-              "maxEnchant": 4,
+              "maxEnchant": 5,
               "maxExceed": null,
               "soulBind": "100",
               "main": [
                 {
                   "name": "Justice [Nezekan]",
-                  "value": "16",
+                  "value": "20",
                   "extra": null,
                   "min": null
                 }
@@ -5124,15 +5124,15 @@
               "sub": [],
               "subSkills": [
                 {
-                  "name": "Destructive Impulse",
+                  "name": "Blood Absorption",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_003.png",
                   "added": false
                 },
                 {
-                  "name": "Survival Willpower",
+                  "name": "Destructive Impulse",
                   "level": 1,
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_007.png",
                   "added": false
                 },
                 {
@@ -5140,9 +5140,15 @@
                   "level": 1,
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_005.png",
                   "added": false
+                },
+                {
+                  "name": "Survival Stance",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+                  "added": false
                 }
               ],
-              "subSkillMax": 3,
+              "subSkillMax": 4,
               "desc": null,
               "set": {
                 "name": "Primal Vigor",
@@ -5288,6 +5294,115 @@
               "godSlots": 0,
               "godStones": []
             }
+          },
+          {
+            "slot": "Arcana 6",
+            "slotPos": 46,
+            "id": 810630007,
+            "name": "Scales of Indomitability",
+            "grade": "Unique",
+            "enchant": 0,
+            "exceed": 0,
+            "itemLevel": 90,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PvpSet1.png",
+            "detail": {
+              "category": "Scales",
+              "equipLevel": 45,
+              "maxEnchant": 5,
+              "maxExceed": null,
+              "soulBind": "100",
+              "main": [
+                {
+                  "name": "Life [Yustiel]",
+                  "value": "10",
+                  "extra": null,
+                  "min": null
+                },
+                {
+                  "name": "Destruction [Zikel]",
+                  "value": "10",
+                  "extra": null,
+                  "min": null
+                }
+              ],
+              "sub": [],
+              "subSkills": [
+                {
+                  "name": "Rending Blow",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
+                  "added": false
+                },
+                {
+                  "name": "Survival Stance",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
+                  "added": false
+                },
+                {
+                  "name": "Impact Hit",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
+                  "added": false
+                },
+                {
+                  "name": "Aerial Snare",
+                  "level": 1,
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_015.png",
+                  "added": false
+                }
+              ],
+              "subSkillMax": 4,
+              "desc": null,
+              "set": {
+                "name": "Indomitable Dedication",
+                "equipped": 1,
+                "items": [
+                  {
+                    "name": "Chalice of Indomitability",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Parchment of Indomitability",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Compass of Indomitability",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Bell of Indomitability",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Mirror of Indomitability",
+                    "equipped": false
+                  },
+                  {
+                    "name": "Scales of Indomitability",
+                    "equipped": true
+                  }
+                ],
+                "bonuses": [
+                  {
+                    "degree": 2,
+                    "text": [
+                      "+5% PvP Damage Tolerance"
+                    ]
+                  },
+                  {
+                    "degree": 4,
+                    "text": [
+                      "+50% PvP Damage Tolerance for 5s when afflicted with Stun, Knockdown, Airborne, Grab, Frost, or Fear, +1,000 Critical Hit Resist [Cooldown: 2min 30s]"
+                    ]
+                  }
+                ]
+              },
+              "magicSlots": 0,
+              "magicStones": [],
+              "godSlots": 0,
+              "godStones": []
+            }
           }
         ],
         "skills": [
@@ -5304,7 +5419,7 @@
             "id": 11010000,
             "name": "Rending Blow",
             "category": "Active",
-            "level": 14,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_001.png",
             "equip": true,
             "acquired": true
@@ -5340,7 +5455,7 @@
             "id": 11280000,
             "name": "Sword Aura Rampage",
             "category": "Active",
-            "level": 15,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_TE_SKILL_034.png",
             "equip": true,
             "acquired": true
@@ -5403,7 +5518,7 @@
             "id": 11710000,
             "name": "Survival Stance",
             "category": "Passive",
-            "level": 13,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_001.png",
             "equip": false,
             "acquired": true
@@ -5421,7 +5536,7 @@
             "id": 11730000,
             "name": "Blood Absorption",
             "category": "Passive",
-            "level": 14,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_003.png",
             "equip": false,
             "acquired": true
@@ -5448,7 +5563,7 @@
             "id": 11760000,
             "name": "Impact Hit",
             "category": "Passive",
-            "level": 16,
+            "level": 17,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_006.png",
             "equip": false,
             "acquired": true
@@ -5475,7 +5590,7 @@
             "id": 11790000,
             "name": "Survival Willpower",
             "category": "Passive",
-            "level": 17,
+            "level": 16,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_Passive_009.png",
             "equip": false,
             "acquired": true
@@ -5493,7 +5608,7 @@
             "id": 11240000,
             "name": "Wrath Wave",
             "category": "Dp",
-            "level": 8,
+            "level": 5,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_007.png",
             "equip": true,
             "acquired": true
@@ -5511,7 +5626,7 @@
             "id": 11250000,
             "name": "Zikel's Blessing",
             "category": "Dp",
-            "level": 12,
+            "level": 15,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_GL_SKILL_040.png",
             "equip": true,
             "acquired": true
@@ -5624,7 +5739,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2027-01-01T11:56:04.946Z"
+        "updatedAt": "2027-01-02T00:57:46.007Z"
       },
       "energy": null,
       "ref": {
@@ -5640,8 +5755,8 @@
       "game": {
         "class": "Chanter",
         "level": 45,
-        "itemLevel": 2508,
-        "combatPower": 144132,
+        "itemLevel": 2530,
+        "combatPower": 147313,
         "race": "Elyos",
         "title": "Unbound by Genus",
         "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=1301&charKey=366198944700864403",
@@ -5649,25 +5764,25 @@
           {
             "slot": "Main Hand",
             "slotPos": 1,
-            "id": 110830050,
-            "name": "Aulamus Staff",
+            "id": 110830051,
+            "name": "Enraged Kromede Rod",
             "grade": "Unique",
-            "enchant": 8,
+            "enchant": 10,
             "exceed": 0,
-            "itemLevel": 70,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_ST_0028_T05.png",
+            "itemLevel": 86,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_ST_0041_T06.png",
             "detail": {
-              "category": "Staff",
+              "category": "Staff(Extend)",
               "equipLevel": 45,
               "maxEnchant": 15,
-              "maxExceed": 3,
-              "soulBind": "26.8",
+              "maxExceed": 5,
+              "soulBind": "26.4",
               "main": [
                 {
                   "name": "Attack",
-                  "value": "395",
-                  "extra": "63",
-                  "min": "287"
+                  "value": "486",
+                  "extra": "96",
+                  "min": "354"
                 },
                 {
                   "name": "Accuracy",
@@ -5690,38 +5805,27 @@
               ],
               "sub": [
                 {
-                  "name": "Multi-Hit Chance",
-                  "value": "7.3%",
+                  "name": "Might",
+                  "value": "21",
                   "added": false
                 },
                 {
-                  "name": "Accuracy",
-                  "value": "72",
+                  "name": "Damage Boost",
+                  "value": "6.1%",
                   "added": false
                 },
                 {
-                  "name": "Back Attack",
-                  "value": "79",
-                  "added": false
-                },
-                {
-                  "name": "Front Attack",
-                  "value": "77",
+                  "name": "Attack",
+                  "value": "42",
                   "added": false
                 }
               ],
               "subSkills": [],
-              "subSkillMax": 4,
+              "subSkillMax": 3,
               "desc": null,
               "set": null,
               "magicSlots": 4,
               "magicStones": [
-                {
-                  "name": "Critical Hit",
-                  "value": "+13",
-                  "grade": "Legend",
-                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
-                },
                 {
                   "name": "HP",
                   "value": "+45",
@@ -5729,15 +5833,21 @@
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 },
                 {
-                  "name": "Block",
-                  "value": "+9",
+                  "name": "Attack",
+                  "value": "+2",
                   "grade": "Common",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 },
                 {
-                  "name": "Defense",
-                  "value": "+20",
-                  "grade": "Common",
+                  "name": "Critical Hit",
+                  "value": "+13",
+                  "grade": "Legend",
+                  "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
+                },
+                {
+                  "name": "Accuracy Bonus",
+                  "value": "+13",
+                  "grade": "Legend",
                   "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png"
                 }
               ],
@@ -8202,7 +8312,7 @@
           "enchant": 0,
           "icon": null
         },
-        "updatedAt": "2027-01-01T19:13:31.034Z"
+        "updatedAt": "2027-01-02T00:57:58.928Z"
       },
       "energy": {
         "value": 425,
